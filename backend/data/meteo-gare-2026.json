@@ -1,6 +1,6 @@
 {
   "anno": 2026,
-  "aggiornatoIl": "2026-11-12",
+  "aggiornatoIl": "2026-11-22",
   "fonte": "OpenF1 /weather (rainfall)",
   "metodo": "Bagnata se almeno un campione della sessione ha rainfall=1.",
   "edizioni": [
@@ -262,6 +262,19 @@
       "fonti": [
         "https://api.openf1.org/v1/weather?session_key=11412",
         "https://api.openf1.org/v1/weather?session_key=11408"
+      ]
+    },
+    {
+      "raceId": 1170,
+      "anno": 2026,
+      "round": 21,
+      "circuitId": "las-vegas",
+      "pioggia": false,
+      "pioggiaQualifica": false,
+      "campioniGara": 148,
+      "fonti": [
+        "https://api.openf1.org/v1/weather?session_key=11420",
+        "https://api.openf1.org/v1/weather?session_key=11416"
       ]
     }
   ]

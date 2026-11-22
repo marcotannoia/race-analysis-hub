@@ -61,6 +61,7 @@ async function main(){
    }
    piano.runtime={...runtime,evidenze,revisione:report};
    await require('../services/aggiornaPrevisioniFuture').aggiornaPrevisioniFuture({piano,documents,gare,refs});
+   require('../services/nomineGommeFinale2026').aggiornaNomine(piano,gare);
    console.log('Verifica finale FIA');
    const prove=[];
    for(const g of gare.filter(g=>g.stato==='conclusa'&&g.ordineCalendario===runtime.campioni.ultimoRoundIncluso))

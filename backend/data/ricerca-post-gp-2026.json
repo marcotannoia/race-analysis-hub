@@ -204,5 +204,115 @@
       "aggiornamentiTecnici": "In attesa dei documenti FIA.",
       "iscritti": "Haas ha escluso Ocon per il resto della stagione. Il secondo posto Haas resta da confermare per Las Vegas; la previsione mostra i 21 piloti presenti nel catalogo del GP dopo l’esclusione."
     }
+  },
+  "21": {
+    "verificatoIl": "2026-11-22",
+    "garaConclusa": "usa-las-vegas",
+    "prossimaGara": "qatar-lusail",
+    "fonti": [
+      {
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_final_race_classification.pdf",
+        "pubblicatoIl": "2026-11-22",
+        "tipo": "risultati_ufficiali",
+        "stato": "verificato_confronto_FIA_F1DB",
+        "sintesi": "Doc 65: Verstappen, Norris e Piastri sul podio. Câmara 16º. La classifica finale include la penalità di Hadjar.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas"
+      },
+      {
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_infringement_-_car_11_-_causing_a_collision_with_car_51.pdf",
+        "pubblicatoIl": "2026-11-22",
+        "tipo": "decisione_ufficiale",
+        "stato": "verificato_documento_FIA",
+        "sintesi": "Pérez responsabile del contatto con Câmara. Cinque posizioni di penalità alla prossima gara; da riportare al Qatar.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas"
+      },
+      {
+        "url": "https://press.pirelli.com/verstappen-wins-overtaking-spectacle-on-the-strip/",
+        "pubblicatoIl": "2026-11-22",
+        "tipo": "analisi_gomme_ufficiale",
+        "stato": "dichiarazione_attribuita",
+        "sintesi": "I tre piloti sul podio passano da Soft a Medium durante la Safety Car al giro 19. Pirelli riferisce basso degrado e gestione termica delicata; queste dichiarazioni non misurano usura fisica.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas"
+      },
+      {
+        "url": "https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season",
+        "pubblicatoIl": "2026-11-13",
+        "tipo": "nomina_mescole_ufficiale",
+        "stato": "confermato",
+        "sintesi": "Las Vegas e Abu Dhabi C3/C4/C5; Qatar C1/C2/C3. La nomina non dimostra un vantaggio prestazionale.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas"
+      },
+      {
+        "url": "https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj",
+        "pubblicatoIl": "2026-11-22T18:03:00Z",
+        "tipo": "partecipazione_ufficiale",
+        "stato": "confermato_da_Haas_tramite_Formula1",
+        "sintesi": "Haas conferma Câmara per Qatar e Abu Dhabi dopo le presenze in Brasile e a Las Vegas. Supera la precedente ipotesi editoriale Hirakawa; nessuno storico personale è trasferito.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "finale-stagione-2026"
+      },
+      {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG",
+        "pubblicatoIl": null,
+        "tipo": "programma_ufficiale",
+        "stato": "confermato_soggetto_a_revisioni",
+        "sintesi": "Qatar 27–29 novembre, senza sprint F1. Qualifica sabato 18:00 UTC, gara domenica 16:00 UTC, 57 giri.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.grandprix.com/races/las-vegas-gp-2026-race-analysis.html",
+        "pubblicatoIl": "2026-11-22",
+        "tipo": "stampa_indipendente",
+        "stato": "contesto_da_incrociare_con_FIA_e_giri",
+        "sintesi": "Analisi delle variazioni finali e del duello in testa; non attribuisce automaticamente gli scarti del modello al passo puro.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas"
+      },
+      {
+        "url": "https://www.reddit.com/r/DestinationFormula1/comments/1y2lv3w/how_the_lap19_safety_car_decided_las_vegas/",
+        "pubblicatoIl": "2026-11-22",
+        "tipo": "forum",
+        "stato": "spunti_non_verificati",
+        "sintesi": "Ipotesi sul vantaggio strategico della neutralizzazione al giro 19: verificare sui pit e sugli stint, senza trattarla come misura causale.",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas"
+      },
+      {
+        "url": "https://www.formula1.com/en/latest/article/fp1-wet-conditions-limit-running-in-first-practice-at-las-vegas-grand-prix.7H085JgIW1k8jM3ysejVqJ",
+        "pubblicatoIl": "2026-11-20",
+        "acquisitoIl": "2026-11-22",
+        "evento": "usa-las-vegas",
+        "tipo": "resoconto_sessione_ufficiale",
+        "stato": "confermato",
+        "sintesi": "La FP1 bagnata si conclude senza giri cronometrati. Non esiste una classifica cronometrata da importare; non si inventano posizioni o tempi."
+      }
+    ],
+    "prossimoGp": {
+      "garaUtc": "2026-11-29T16:00:00Z",
+      "qualificaUtc": "2026-11-28T18:00:00Z",
+      "proveLibereUtc": [
+        "2026-11-27T13:30:00Z",
+        "2026-11-27T17:00:00Z",
+        "2026-11-28T14:30:00Z"
+      ],
+      "giri": 57,
+      "mescole": "C1/C2/C3",
+      "iscritti": "Câmara confermato da Haas al fianco di Bearman; 22 piloti nella previsione.",
+      "penalita": "Pérez: cinque posizioni alla prossima gara, decisione FIA Doc 61 di Las Vegas.",
+      "meteo": "Previsione oraria Open-Meteo aggiornata durante la consultazione; soggetta a variazioni.",
+      "aggiornamentiTecnici": "Da verificare sui documenti del weekend del Qatar. Nessun vantaggio cronometrico inferito.",
+      "qualifica": null,
+      "risultato": null
+    },
+    "ipotesiDaVerificare": [
+      "Separare effetto della Safety Car, traffico e gestione energetica dal passo misurato.",
+      "Non trasferire la bassa deriva tempi osservata a Las Vegas al Qatar, circuito con richieste e mescole diverse.",
+      "Errori e prestazioni sul bagnato richiedono annotazioni strutturate distinte dai risultati finali."
+    ]
   }
 }
