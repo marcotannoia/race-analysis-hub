@@ -1,6 +1,6 @@
 {
   "anno": 2026,
-  "aggiornatoIl": "2026-11-22",
+  "aggiornatoIl": "2026-11-30",
   "fonte": "OpenF1 /weather (rainfall)",
   "metodo": "Bagnata se almeno un campione della sessione ha rainfall=1.",
   "edizioni": [
@@ -275,6 +275,19 @@
       "fonti": [
         "https://api.openf1.org/v1/weather?session_key=11420",
         "https://api.openf1.org/v1/weather?session_key=11416"
+      ]
+    },
+    {
+      "raceId": 1171,
+      "anno": 2026,
+      "round": 22,
+      "circuitId": "lusail",
+      "pioggia": false,
+      "pioggiaQualifica": false,
+      "campioniGara": 144,
+      "fonti": [
+        "https://api.openf1.org/v1/weather?session_key=11428",
+        "https://api.openf1.org/v1/weather?session_key=11424"
       ]
     }
   ]

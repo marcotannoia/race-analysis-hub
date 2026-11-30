@@ -314,5 +314,125 @@
       "Non trasferire la bassa deriva tempi osservata a Las Vegas al Qatar, circuito con richieste e mescole diverse.",
       "Errori e prestazioni sul bagnato richiedono annotazioni strutturate distinte dai risultati finali."
     ]
+  },
+  "22": {
+    "verificatoIl": "2026-11-30",
+    "garaConclusa": "qatar-lusail",
+    "prossimaGara": "abu-dhabi-yas-marina",
+    "fonti": [
+      {
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf",
+        "pubblicatoIl": "2026-11-29",
+        "tipo": "risultati_ufficiali",
+        "stato": "verificato_confronto_FIA_F1DB",
+        "sintesi": "Doc 50: Antonelli, Russell e Piastri sul podio; 19 classificati. Ritirati Alonso (batteria), Stroll (problema fisico) e Lindblad (danni da collisione). SHA-256 b352e624…8168 confrontato con F1DB v2026.22.0.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
+        "pubblicatoIl": "2026-11-29",
+        "tipo": "resoconto_gara_ufficiale",
+        "stato": "confermato",
+        "sintesi": "Russell parte dalla pole ma perde la testa per danni alla vettura dopo i detriti del primo giro; Antonelli vince con 31,5 s di margine. Il danno spiega parte dello scarto di Russell e non è un indice di passo.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://press.pirelli.com/antonelli-claims-tenth-win-of-the-season-in-qatar/",
+        "pubblicatoIl": "2026-11-29",
+        "tipo": "analisi_gomme_ufficiale",
+        "stato": "dichiarazione_attribuita",
+        "sintesi": "In gara usate solo Medium e Hard, con stint massimo di 27 giri per set concordato con la FIA; la strategia più rapida indicata da Pirelli è su due set di Hard. Dichiarazione del fornitore, non misura dell’usura fisica.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy",
+        "pubblicatoIl": "2026-11-28",
+        "tipo": "analisi_gomme_ufficiale",
+        "stato": "dichiarazione_attribuita",
+        "sintesi": "Prima fila Mercedes: Russell in pole, Antonelli secondo. Pirelli attende una gara condizionata dall’usura; il limite di 27 giri resta quello comunicato.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
+        "pubblicatoIl": "2026-11-28",
+        "tipo": "stampa_su_decisione_FIA",
+        "stato": "riportato_da_stampa_documento_FIA_da_consultare",
+        "sintesi": "Câmara: tre posizioni di penalità per ostruzione a Bortoleto in Q2, da 15º a 18º in griglia. Scontata in Qatar; nessun riporto ad Abu Dhabi.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.gpfans.com/en/f1-news/1093495/fia-announce-sergio-perez-penalty-verdict-qatar-gp-f1-star-blames-insurance/",
+        "pubblicatoIl": "2026-11-28",
+        "tipo": "stampa_su_decisione_FIA",
+        "stato": "riportato_da_stampa_documento_FIA_da_consultare",
+        "sintesi": "Pérez convocato per il ritardo a un impegno media: nessuna reprimenda. Le cinque posizioni da Las Vegas sono state scontate in Qatar (partenza 22º secondo F1DB).",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.gpfans.com/en/f1-news/1093594/fia-f1-qatar-grand-prix-2026-aston-martin-penalty-lance-stroll-pit-stop/",
+        "pubblicatoIl": "2026-11-29",
+        "tipo": "stampa_su_decisione_FIA",
+        "stato": "riportato_da_stampa_documento_FIA_da_consultare",
+        "sintesi": "Aston Martin multata per rilascio non sicuro di Stroll con il cric ancora attaccato; sanzione economica, nessuna penalità sportiva per il prossimo GP.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/",
+        "pubblicatoIl": "2026-11-30",
+        "tipo": "stampa_indipendente",
+        "stato": "provvisorio_non_confermato_dal_team",
+        "sintesi": "Stroll in dubbio per Abu Dhabi dopo il dolore alla schiena accusato dalle FP2. Aston Martin non ha annunciato sostituti; Crawford è citato dalla stampa come opzione. La previsione mantiene Stroll fino a una conferma ufficiale.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "abu-dhabi-yas-marina"
+      },
+      {
+        "url": "https://bvmsports.com/2026/11/30/lindblad-calls-lawsons-qatar-gp-move-rude-after-crash/",
+        "pubblicatoIl": "2026-11-30",
+        "tipo": "stampa_indipendente",
+        "stato": "contesto_da_incrociare_con_FIA_e_giri",
+        "sintesi": "Contatto Lawson–Lindblad alla curva 2 del primo giro, senza penalità dei commissari; Lindblad si ritira al giro 12. Non va letto come errore del pilota misurato.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "qatar-lusail"
+      },
+      {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq",
+        "pubblicatoIl": null,
+        "tipo": "programma_ufficiale",
+        "stato": "confermato_soggetto_a_revisioni",
+        "sintesi": "Abu Dhabi 4–6 dicembre, senza sprint. Qualifica sabato 14:00 UTC, gara domenica 13:00 UTC; orari coincidenti con le sessioni OpenF1 11432 e 11436.",
+        "acquisitoIl": "2026-11-30",
+        "evento": "abu-dhabi-yas-marina"
+      }
+    ],
+    "prossimoGp": {
+      "garaUtc": "2026-12-06T13:00:00Z",
+      "qualificaUtc": "2026-12-05T14:00:00Z",
+      "proveLibereUtc": [
+        "2026-12-04T09:30:00Z",
+        "2026-12-04T13:00:00Z",
+        "2026-12-05T10:30:00Z"
+      ],
+      "giri": 58,
+      "mescole": "C3/C4/C5",
+      "iscritti": "22 piloti nella previsione, con Câmara confermato da Haas. Stroll in dubbio per un problema alla schiena: nessuna sostituzione annunciata da Aston Martin al 30 novembre.",
+      "penalita": "Nessuna penalità di griglia riportata dal Qatar secondo le decisioni note; la penalità di Pérez da Las Vegas è stata scontata in Qatar.",
+      "meteo": "Previsione oraria Open-Meteo aggiornata durante la consultazione; soggetta a variazioni.",
+      "aggiornamentiTecnici": "Da verificare sui documenti FIA del weekend di Abu Dhabi. Nessun vantaggio cronometrico inferito.",
+      "qualifica": null,
+      "risultato": null
+    },
+    "ipotesiDaVerificare": [
+      "Separare il danno di Russell (detriti al primo giro) dal passo misurato prima di confrontarlo con Antonelli.",
+      "Il limite di 27 giri per set ha vincolato le strategie del Qatar: non trasferire la deriva tempi di Lusail ad Abu Dhabi, con mescole più morbide.",
+      "Verificare la partecipazione di Stroll prima delle FP1 e aggiornare il roster solo con una conferma ufficiale.",
+      "Errori e prestazioni sul bagnato richiedono annotazioni strutturate distinte dai risultati finali."
+    ]
   }
 }
