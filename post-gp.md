@@ -141,6 +141,11 @@ un confronto con il modello pubblico e un intervallo mai usato per selezionare
 il candidato. Un miglioramento retrospettivo su una singola gara non basta.
 Il comando aggiorna gli input; **non cambia automaticamente i pesi del modello**.
 
+A calendario completato, l'ultimo GP resta quello attuale per la consultazione.
+La revisione verifica comunque il suo round importato con la classifica FIA e non
+lo include tra i prossimi GP. Non avviare automaticamente la stagione successiva
+senza un calendario e un corpus verificati per il nuovo anno.
+
 Misurare il modello con `node backend/scripts/backtestModelloDinamico.js` (runtime
 online, solo dati anteriori a ogni GP; riferimenti mondiale e qualifica del GP).
 Dopo una modifica ai calcoli degli overall, `node backend/scripts/ricalcolaOverallV2.js`

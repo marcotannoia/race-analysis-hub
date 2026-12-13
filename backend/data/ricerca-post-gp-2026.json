@@ -434,5 +434,67 @@
       "Verificare la partecipazione di Stroll prima delle FP1 e aggiornare il roster solo con una conferma ufficiale.",
       "Errori e prestazioni sul bagnato richiedono annotazioni strutturate distinte dai risultati finali."
     ]
+  },
+  "23": {
+    "verificatoIl": "2026-12-13",
+    "garaConclusa": "abu-dhabi-yas-marina",
+    "prossimaGara": null,
+    "fonti": [
+      {
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf",
+        "pubblicatoIl": "2026-12-06",
+        "acquisitoIl": "2026-12-13",
+        "evento": "abu-dhabi-yas-marina",
+        "tipo": "risultati_ufficiali",
+        "stato": "confermato",
+        "sintesi": "Doc 63, 22:45: Verstappen, Piastri e Antonelli sul podio; Russell quarto e Norris quinto nella classifica finale. Usare il risultato finale e non quello al traguardo."
+      },
+      {
+        "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
+        "pubblicatoIl": "2026-12-06",
+        "acquisitoIl": "2026-12-13",
+        "evento": "abu-dhabi-yas-marina",
+        "tipo": "dichiarazioni_team_e_Pirelli",
+        "stato": "dichiarazione_attribuita",
+        "sintesi": "Mercedes riferisce difficolta nel traffico e differenze fra Medium e Soft. Pirelli attribuisce alla C5 un vantaggio nelle fasi decisive; non e una misura fisica di usura ne una prova causale della forza della vettura."
+      },
+      {
+        "url": "https://www.mclaren.com/racing/formula-1/2026/abu-dhabi-grand-prix/race-report/",
+        "pubblicatoIl": "2026-12-06",
+        "acquisitoIl": "2026-12-13",
+        "evento": "abu-dhabi-yas-marina",
+        "tipo": "comunicato_team",
+        "stato": "dichiarazione_attribuita",
+        "sintesi": "Resoconto McLaren del podio e della penalita finale. Le valutazioni della squadra sulla penalita restano opinioni attribuite, separate dalla classifica FIA."
+      },
+      {
+        "url": "https://as.com/motor/formula_1/red-bull-adelanta-a-mclaren-con-una-sancion-de-ultima-hora-f202612-n/",
+        "pubblicatoIl": "2026-12-06",
+        "acquisitoIl": "2026-12-13",
+        "evento": "abu-dhabi-yas-marina",
+        "tipo": "stampa_indipendente",
+        "stato": "contesto_da_incrociare_con_FIA",
+        "sintesi": "La stampa descrive il cambio di posizione Norris-Russell dopo la gara e le conseguenze nella classifica costruttori; prevalgono classifiche e decisioni FIA."
+      },
+      {
+        "url": "https://www.reddit.com/r/formula1/comments/1yekxyx/abu_dhabi_grand_prix_race_strategy_performance/",
+        "pubblicatoIl": "2026-12-06",
+        "acquisitoIl": "2026-12-13",
+        "evento": "abu-dhabi-yas-marina",
+        "tipo": "forum",
+        "stato": "ipotesi_non_verificata",
+        "sintesi": "Discussioni su finestre di sosta, traffico e risposta Mercedes alla strategia Red Bull. Utili come domande di ricerca, non come dati o cause dimostrate."
+      }
+    ],
+    "prossimoGp": null,
+    "lacune": [
+      "Calendario 2026 completato: nessun prossimo GP 2026. Il passaggio al 2027 richiede calendario e corpus della nuova stagione verificati.",
+      "Errori pilota, prestazioni sul bagnato, telemetria privata e usura fisica non sono derivabili dalla sola classifica.",
+      "Pacchetti tecnici e causalita delle strategie richiedono ulteriori verifiche prima di introdurre nuovi fattori."
+    ],
+    "ipotesiDaVerificare": [
+      "Separare mescola, eta gomme e traffico dal passo; confrontare stint omogenei.",
+      "Valutare gli errori in ordine cronologico mantenendo congelati i pesi: nessuna modifica per un solo risultato."
+    ]
   }
 }

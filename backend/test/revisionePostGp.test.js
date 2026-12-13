@@ -2,6 +2,12 @@ const test=require('node:test'),assert=require('node:assert/strict');
 const {creaRevisione,similarita,aggiornaPasso}=require('../services/revisionePostGp');
 const campioni=require('../data/campioni-previsionali-2026.json'),evidenze=require('../data/evidenze-giri-2023-2026.json');
 const gare=require('../data/dati-iniziali.json').gare;
+test('il GP attuale gia importato non compare tra i prossimi GP',()=>{
+ const gg=structuredClone(gare);
+ for(const g of gg)g.stato=g.ordineCalendario<campioni.ultimoRoundIncluso?'conclusa':g.ordineCalendario===campioni.ultimoRoundIncluso?'attuale':'futura';
+ const report=creaRevisione({campioni,evidenze,gare:gg});
+ assert.ok(report.prossimiGp.every(g=>g.round>campioni.ultimoRoundIncluso));
+});
 test('la revisione esclude esiti futuri e non confonde osservazioni con eventi',()=>{
  const cc=structuredClone(campioni),gg=structuredClone(gare);
  for(const g of gg)g.stato=g.ordineCalendario<=cc.ultimoRoundIncluso?'conclusa':'futura';

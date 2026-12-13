@@ -18,7 +18,7 @@ function creaRevisione({campioni,evidenze,gare,adesso=new Date()}){
  const previsione=ordinaRecenti(fattoriRecenti({campioni,evidenze,gara:ultimo,partecipanti:reali,parametri:modello.parametri}),pesi);
  const riferimento=ordinaRecenti(fattoriRecenti({campioni,evidenze,gara:ultimo,partecipanti:reali,parametri:modello.parametri}),[0,0,0,100]);
  const regolari=new Set(reali.filter(regolare).map(r=>r.driverId));
- const futuri=gare.filter(g=>g.stato!=='conclusa').sort((a,b)=>a.ordineCalendario-b.ordineCalendario).map(g=>{
+ const futuri=gare.filter(g=>g.stato!=='conclusa'&&g.ordineCalendario>campioni.ultimoRoundIncluso).sort((a,b)=>a.ordineCalendario-b.ordineCalendario).map(g=>{
    const profilo=tecnici.circuiti[g.slug];
    const simili=gare.filter(x=>x.ordineCalendario<g.ordineCalendario&&x.ordineCalendario<=campioni.ultimoRoundIncluso&&tecnici.circuiti[x.slug])
      .map(x=>({gara:x.slug,round:x.ordineCalendario,circuitId:circuitiStorici[x.slug],similaritaPercentuale:similarita(profilo.richieste,tecnici.circuiti[x.slug].richieste)}))

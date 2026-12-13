@@ -64,7 +64,7 @@ async function main(){
    require('../services/nomineGommeFinale2026').aggiornaNomine(piano,gare);
    console.log('Verifica finale FIA');
    const prove=[];
-   for(const g of gare.filter(g=>g.stato==='conclusa'&&g.ordineCalendario===runtime.campioni.ultimoRoundIncluso))
+   for(const g of gare.filter(g=>g.stagione===2026&&g.ordineCalendario===runtime.campioni.ultimoRoundIncluso))
      prove.push({gara:g.slug,...await fonti.verificaFinale(g.slug,runtime.campioni.risultati.filter(r=>r.year===g.stagione&&r.round===g.ordineCalendario))});
    if(!prove.length)throw new Error('Classifica finale di riferimento assente');
    client=await pool.connect();
