@@ -1,5 +1,17 @@
 # Changelog
 
+## Race archive, tyre-set ratings and 2027 outlook — 2026-12-26
+
+- Add per-driver ratings for every 2023–2026 race on the 2027 circuits plus the whole 2026
+  season, the 2027 calendar and line-up, and a driver-by-circuit outlook for 2027.
+- Rate every race tyre set since 2025: duration score, degradation score and an identifier with
+  compound and laps (`C3-27G`); rate compounds per driver and session, qualifying included.
+- Fix race-pace evidence: races restarted after a red flag were excluded entirely (Monza 2026,
+  Interlagos 2023), and OpenF1 stint boundaries are now aligned to official pit stops.
+- Recompute the published 2026 pace and tyre scores and the season-level scores up to round 23.
+- Add read-only API v2 lists `stint-gomme` and `mescole` for the current circuit.
+- Method, sources and limits: `docs/archivio-stagioni-2027.md`.
+
 ## Forecast model v2, overall v2 and Saturday qualifying — 2026-11-12 (API contract 1.16.0)
 
 - Introduce `dinamico-similarita-meteo-v2`: the driver factor is the margin over

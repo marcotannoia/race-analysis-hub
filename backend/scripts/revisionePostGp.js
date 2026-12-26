@@ -24,7 +24,7 @@ async function main(){
    const base=runtime.evidenze || require('../data/evidenze-giri-2023-2026.json');
    fs.writeFileSync(path.join(dir,'corpus.json'),JSON.stringify(runtime.campioni));
    const rawdir=path.join(dir,'raw');fs.mkdirSync(rawdir,{recursive:true});
-   for(const name of ['races','races-race-results','drivers'])fs.writeFileSync(path.join(rawdir,`f1db-${name}.json`),JSON.stringify(fonte.carica(`f1db-${name}.json`)));
+   for(const name of ['races','races-race-results','races-pit-stops','drivers'])fs.writeFileSync(path.join(rawdir,`f1db-${name}.json`),JSON.stringify(fonte.carica(`f1db-${name}.json`)));
    const tutte=new Map(base.sessioni.map(s=>[s.sessionKey,s]));
    const mancanti=runtime.campioni.gare.filter(g=>g.round<=runtime.campioni.ultimoRoundIncluso&&!base.sessioni.some(s=>s.year===g.year&&s.round===g.round));
    for(const g of mancanti){

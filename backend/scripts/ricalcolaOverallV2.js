@@ -1,7 +1,8 @@
 // Ricalcolo degli overall v2 su tutti i GP presenti nel database.
 // Passo gara e gomme con la stima v2, storico sul circuito attenuato, considerazioni
 // finali dei GP futuri con il modello dinamico v2. Senza --apply: rollback.
-// Uso: node scripts/ricalcolaOverallV2.js [--apply]
+// Uso: node scripts/ricalcolaOverallV2.js [--evidenze FILE.json[.gz]] [--apply]
+// --evidenze sostituisce le sessioni del runtime con la stessa chiave (giri riacquisiti o rettificati).
 const fs = require('node:fs'), path = require('node:path');
 require('dotenv').config({ path: path.join(__dirname, '../.env'), quiet: true });
 process.env.DATA_PROVIDER = 'postgres';
@@ -46,6 +47,22 @@ async function main() {
     if (!audit) throw new Error('Runtime post-GP assente: eseguire prima check:auto-gp');
     const runtime = audit.payload.runtime;
     if (!runtime?.evidenze?.sessioni?.length) throw new Error('Evidenze dei giri assenti nel runtime');
+    const indice = process.argv.indexOf('--evidenze');
+    let rettifica = null;
+    if (indice >= 0) {
+      const file = process.argv[indice + 1], raw = fs.readFileSync(file);
+      const nuove = new Map(JSON.parse(file.endsWith('.gz') ? require('node:zlib').gunzipSync(raw) : raw).sessioni.map((s) => [s.sessionKey, s]));
+      const passi = (s) => JSON.stringify(s.piloti.map((p) => [p.driverId, p.passo.overall, p.gomme.overall]).sort());
+      const cambiate = [];
+      runtime.evidenze.sessioni = runtime.evidenze.sessioni.map((s) => {
+        const n = nuove.get(s.sessionKey);
+        if (!n) return s;
+        if (n.raceId !== s.raceId || n.piloti.length !== s.piloti.length) throw new Error(`Evidenze incompatibili per la sessione ${s.sessionKey}`);
+        if (passi(n) !== passi(s)) cambiate.push(`${s.year}/${s.round} ${s.circuitId}`);
+        return n;
+      });
+      rettifica = { sessioniConfrontate: runtime.evidenze.sessioni.filter((s) => nuove.has(s.sessionKey)).length, sessioniCambiate: cambiate };
+    }
     const sourceMark = (await pool.query('select max(imported_at)::text value from editorial.source_document')).rows[0].value;
     const documents = (await pool.query("select collection_name,mongo_id,payload from editorial.source_document where collection_name in ('gare','piloti','scuderie','analisiGare','analisiScuderie')")).rows;
     const prima = new Map();
@@ -73,7 +90,7 @@ async function main() {
       }
     }
     await aggiornaPrevisioniFuture({ piano, documents, gare, refs });
-    const report = { versione: 'overall-v2', generatoIl: new Date().toISOString(), gp: gare.length,
+    const report = { versione: 'overall-v2', generatoIl: new Date().toISOString(), gp: gare.length, rettificaEvidenze: rettifica,
       documenti: piano.modifiche.length, variazioni: riepilogo(prima, piano.scores) };
     if (apply) {
       // Il backup in editorial.post_gp_update ha un solo slot: copia locale privata in più.

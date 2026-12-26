@@ -41,6 +41,12 @@ Overall v2: `node backend/scripts/backtestModelloDinamico.js` misura il modello 
 disputati; `node backend/scripts/ricalcolaOverallV2.js` ricalcola gli overall di tutti i GP
 (simulazione, `--apply` per scrivere). Dettagli: [revisione v2](docs/modello-piloti/REVISIONE-OVERALL-V2.md).
 
+Archivio 2023–2026, gomme e prospetto 2027 ([metodo](docs/archivio-stagioni-2027.md)):
+`python3 backend/scripts/raccogliEvidenzeGiri.py CACHE --corpus output/post-gp/corpus.json --qualifiche`
+acquisisce i dati, `analizzaEvidenzeGiri.py` e `analizzaStintGomme.py` li elaborano,
+`node backend/scripts/costruisciArchivioStagioni.js F1DB_JSON` li carica (simulazione, `--apply`
+per scrivere). `ricalcolaOverallV2.js --evidenze FILE` ricalcola gli overall con giri rettificati.
+
 Qualifica del sabato: acquisita da OpenF1 in automatico. Per forzarla o inserirla
 a mano usare la dashboard oppure, con il token admin:
 `curl -X POST -H "Authorization: Bearer $ADMIN_TOKEN" -H "Content-Type: application/json" -d '{}' https://f1-stats-5v93.onrender.com/api/admin/qualifica`

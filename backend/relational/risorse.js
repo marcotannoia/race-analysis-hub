@@ -7,5 +7,7 @@ module.exports = {
   iscrizioni: { tabella: 'f1_iscrizioni', filtri: ['anno', 'gara', 'pilota', 'scuderia'] },
   risultati: { tabella: 'f1_risultati', filtri: ['anno', 'gara', 'pilota', 'scuderia', 'sessione'] },
   metriche: { tabella: 'f1_metriche', filtri: [] },
+  'stint-gomme': { tabella: 'f1_stint_gomme', filtri: ['anno', 'pilota', 'mescola'] },
+  mescole: { tabella: 'f1_mescole', filtri: ['anno', 'sessione', 'mescola'] },
   valutazioni: { tabella: 'f1_valutazioni', filtri: ['anno', 'metrica', 'gara', 'pilota', 'scuderia'] },
 };

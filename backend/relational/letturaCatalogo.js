@@ -18,6 +18,13 @@ async function leggiCatalogo(tabella,p,db=database()){
       pilota:n=>`t.driver_id in (select d.f1db_driver_id from catalog.driver d where d.slug=$${n})`,
       scuderia:n=>`t.constructor_id in (select s.f1db_constructor_id from catalog.team s where s.slug=$${n})`},
   },
+  // Gomme dal 2025: ogni set di gara con durata, degrado e giri; mescole valutate per sessione.
+  f1_stint_gomme:{from:'ratings.tyre_stint t join f1db.race r on r.id=t.race_id left join catalog.driver d on d.f1db_driver_id=t.driver_id',
+    select:"jsonb_build_object('gara_id',r.id,'anno',r.year,'round',r.round,'circuito_id',r.circuit_id,'pilota_id',t.driver_id,'pilota_slug',d.slug,'scuderia_id',t.constructor_id,'stint',t.stint_number,'identificativo',t.label,'mescola',t.compound,'codice_pirelli',t.pirelli_code,'giro_inizio',t.lap_start,'giro_fine',t.lap_end,'giri',t.laps_completed,'eta_iniziale',t.tyre_age_at_start,'fine_stint',t.end_reason,'overall_durata',t.duration_score,'overall_prestazione',t.performance_score,'degrado_relativo_percentuale_giro',t.relative_degradation_percent_per_lap,'giri_puliti',t.clean_laps,'verificato',t.boundaries_verified,'motivo_assenza',t.missing_reason,'fonti',to_jsonb(t.sources))",
+    order:'r.year desc,r.round desc,t.driver_id,t.stint_number',filtri:{anno:'r.year',pilota:'d.slug',mescola:'t.compound'}},
+  f1_mescole:{from:'ratings.compound_performance t join f1db.race r on r.id=t.race_id left join ratings.tyre_nomination n on n.race_id=t.race_id and n.compound=t.compound',
+    select:"jsonb_build_object('gara_id',r.id,'anno',r.year,'round',r.round,'circuito_id',r.circuit_id,'sessione',t.session_type,'mescola',t.compound,'codice_pirelli',t.pirelli_code,'piloti',t.drivers,'set',t.sets_used,'giri',t.laps,'stint_massimo',t.longest_stint,'overall_durata',t.duration_score,'overall_prestazione',t.performance_score,'overall',t.overall_score,'campione',t.rated_sample,'fonte_nomina',n.source_url)",
+    order:'r.year desc,r.round desc,t.session_type,t.compound',filtri:{anno:'r.year',sessione:'t.session_type',mescola:'t.compound'}},
   f1_importazioni:{from:'editorial.source_document t',select:"jsonb_build_object('id',t.mongo_id)",order:'t.imported_at desc',filtri:{}},
  };
  if(tabella==='f1_valutazioni'){
@@ -28,13 +35,16 @@ async function leggiCatalogo(tabella,p,db=database()){
  const cfg=q[tabella];if(!cfg)throw new Error('Tabella non consentita');
  // Il contesto pubblico segue sempre lo stato nel database, anche dopo il cambio automatico.
  const corrente="select id from catalog.grand_prix where state='attuale'";
+ const circuitoCorrente=`exists (select 1 from catalog.grand_prix gp join catalog.circuit c on c.id=gp.circuit_id where gp.state='attuale' and c.f1db_circuit_id=r.circuit_id and (r.year<gp.season or (r.year=gp.season and r.round<=gp.calendar_order)))`;
  const contesto={
+  f1_stint_gomme:circuitoCorrente,
+  f1_mescole:circuitoCorrente,
   f1_gare:`t.id in (${corrente})`,
   f1_circuiti:`t.id in (select circuit_id from catalog.grand_prix where state='attuale')`,
   f1_iscrizioni:`g.id in (${corrente})`,
   f1_valutazioni:`(t.gara,t.season) in (select slug,season from catalog.grand_prix where state='attuale')`,
   // Le edizioni precedenti del circuito attuale alimentano lo storico delle analisi.
-  f1_risultati:`exists (select 1 from catalog.grand_prix gp join catalog.circuit c on c.id=gp.circuit_id where gp.state='attuale' and c.f1db_circuit_id=r.circuit_id and (r.year<gp.season or (r.year=gp.season and r.round<=gp.calendar_order)))`,
+  f1_risultati:circuitoCorrente,
  };
  const values=[],where=cfg.where?[cfg.where]:[];
  if(contesto[tabella])where.push(contesto[tabella]);

@@ -6,10 +6,12 @@ import argparse, datetime, hashlib, json, pathlib, sys, time, urllib.error, urll
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('cache'); parser.add_argument('cutoff',nargs='?')
 parser.add_argument('--corpus'); parser.add_argument('--round',type=int)
+parser.add_argument('--qualifiche',action='store_true',help='anche stint e giri di qualifica dal 2025, per analizzaStintGomme.py')
 args=parser.parse_args()
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CACHE = pathlib.Path(args.cache); CACHE.mkdir(parents=True, exist_ok=True)
-NOMI = {'Zandvoort':'zandvoort','Monza':'monza','Madring':'madring','Baku':'baku','Kuala Lumpur':'sepang','Singapore':'marina-bay','Austin':'austin','Mexico City':'mexico-city','Interlagos':'interlagos','Las Vegas':'las-vegas','Lusail':'lusail','Yas Marina Circuit':'yas-marina'}
+NOMI = {'Zandvoort':'zandvoort','Monza':'monza','Madring':'madring','Baku':'baku','Kuala Lumpur':'sepang','Singapore':'marina-bay','Austin':'austin','Mexico City':'mexico-city','Interlagos':'interlagos','Las Vegas':'las-vegas','Lusail':'lusail','Yas Marina Circuit':'yas-marina',
+ 'Sakhir':'bahrain','Jeddah':'jeddah','Melbourne':'melbourne','Suzuka':'suzuka','Shanghai':'shanghai','Miami':'miami','Montreal':'montreal','Monte Carlo':'monaco','Silverstone':'silverstone','Spielberg':'spielberg','Spa-Francorchamps':'spa-francorchamps','Hungaroring':'hungaroring'}
 base = json.loads(pathlib.Path(args.corpus).read_text()) if args.corpus else json.loads((ROOT/'data/campioni-previsionali-2026.json').read_text())
 last = 0
 manifest = []
@@ -53,3 +55,8 @@ for i,s in enumerate(selected):
  manifest.append({'sessione':s,'file':files})
  (CACHE/'manifest.json').write_text(json.dumps({'acquisitoIlUTC':datetime.datetime.now(datetime.timezone.utc).isoformat(),'fonte':'https://openf1.org/docs/','sessioni':manifest},indent=2)+'\n')
  print(f"{i+1}/{len(selected)} {s['year']} {s['circuitId']} {s['session_key']}: "+', '.join(k+'='+str(v['record']) for k,v in files.items()),flush=True)
+if args.qualifiche:
+ qualifiche,_,_=get('sessions','year>=2025&session_name=Qualifying','sessions-qualifying.json')
+ for s in qualifiche:
+  if s.get('is_cancelled') or datetime.datetime.fromisoformat(s['date_end'])>=cutoff:continue
+  for endpoint in ['drivers','stints','laps']:get(endpoint,'session_key='+str(s['session_key']),str(s['session_key'])+'-'+endpoint+'.json')

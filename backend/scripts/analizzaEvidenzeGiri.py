@@ -6,27 +6,42 @@ import bisect, collections, hashlib, json, math, pathlib, statistics, sys
 from datetime import datetime
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DRY={'SOFT','MEDIUM','HARD'}
+VALIDE=DRY|{'INTERMEDIATE','WET'}
 def stamp(s):return datetime.fromisoformat(s).timestamp()
 def med(xs):return statistics.median(xs) if xs else None
 def rnd(x,n=3):return round(x,n) if x is not None else None
 def pendenza(xs):
  if len(xs)<10 or max(x[0] for x in xs)-min(x[0] for x in xs)<8:return None
  return med([(b[1]-a[1])/(b[0]-a[0]) for i,a in enumerate(xs) for b in xs[i+1:] if b[0]-a[0]>=5])
+RIPARTENZE={'STANDING START','ROLLING START'}
+def finestre_neutralizzazione(messaggi,margine=240):
+ """Intervalli con bandiere gialle, rosse, SC o VSC; margine in secondi dopo la ripartenza.
+
+ Dopo una bandiera rossa la gara riprende con STANDING/ROLLING START oppure, se manca,
+ con SESSION STARTED: senza questi segnali l'intera gara resterebbe esclusa.
+ """
+ rs=[(stamp(r['date']),(r.get('message') or '').strip().upper(),r.get('flag')) for r in sorted(messaggi,key=lambda x:x['date'])]
+ via=[t for t,m,_ in rs if m in RIPARTENZE];windows=[];deployed=None
+ for t,m,flag in rs:
+  if flag=='YELLOW':windows.append((t-5,t+60))
+  if flag=='RED' or m.startswith('RED FLAG - ') or m=='SESSION ABORTED' or ('DEPLOYED' in m and 'SAFETY CAR' in m):
+   if deployed is None:deployed=t
+  if deployed is None:continue
+  ripresa=(flag=='GREEN' or m=='SESSION STARTED') and not any(t<=v<=t+900 for v in via)
+  if ripresa or m in RIPARTENZE or 'SAFETY CAR IN THIS LAP' in m or 'VIRTUAL SAFETY CAR ENDING' in m:
+   windows.append((deployed,t+margine));deployed=None
+ if deployed is not None:windows.append((deployed,float('inf')))
+ return windows
+def finestre_bagnato(meteo):
+ """Intervalli con pioggia registrata; ogni campione vale fino a 120 s."""
+ return [(stamp(r['date']),stamp(r['date'])+120) for r in meteo if r.get('rainfall')]
 def analizza(sessione,raw,ids):
  laps=raw['laps']; stints=raw['stints']; pit=raw['pit'];weather=sorted(raw['weather'],key=lambda r:r['date']);wt=[stamp(r['date']) for r in weather]
  intervals=collections.defaultdict(list)
  for x in raw['intervals']:intervals[x['driver_number']].append(x)
  for seq in intervals.values():seq.sort(key=lambda x:x['date'])
  it={d:[stamp(x['date']) for x in seq] for d,seq in intervals.items()}
- windows=[];deployed=None
- for r in sorted(raw['race_control'],key=lambda x:x['date']):
-  t=stamp(r['date']);m=r['message'].upper()
-  if r.get('flag')=='YELLOW':windows.append((t-5,t+60))
-  if r.get('flag')=='RED' or ('DEPLOYED' in m and 'SAFETY CAR' in m):
-   if deployed is None:deployed=t
-  if deployed is not None and (r.get('flag')=='GREEN' or 'SAFETY CAR IN THIS LAP' in m or 'VIRTUAL SAFETY CAR ENDING' in m):
-   windows.append((deployed,t+240));deployed=None
- if deployed is not None:windows.append((deployed,float('inf')))
+ windows=finestre_neutralizzazione(raw['race_control'])
  bydriver=collections.defaultdict(list);excluded=collections.defaultdict(collections.Counter)
  pits=collections.defaultdict(set)
  for p in pit:
@@ -82,10 +97,93 @@ def analizza(sessione,raw,ids):
    p[key]['overall']=rnd(100*(len(valid)-1-rank)/(len(valid)-1),1) if len(valid)>1 else None
  return out
 
+def giri_percorsi(risultato, giri):
+    """Giri ufficiali; per gli squalificati, lasciati vuoti in classifica, quelli cronometrati."""
+    if risultato.get('laps'):return risultato['laps']
+    if risultato.get('positionText')!='DSQ':return 0
+    return max((l['lap_number'] for l in giri if l['driver_number']==int(risultato['driverNumber'])),default=0)
+
+def set_gomme(stints, ultimo_giro, uscite=None):
+    """Stint di un pilota con confini allineati ai giri di uscita dai box.
+
+    OpenF1 può anticipare i confini di un giro o assegnarli al giro 1: il giro di uscita
+    (is_pit_out_lap, coincidente con le soste ufficiali) è il riferimento. Un confine senza
+    riscontro resta, ma 'verificato' è falso e lo stint non riceve voti. uscite=None: qualifica.
+    """
+    rows=[]
+    for s in sorted(stints,key=lambda s:(s['stint_number'])):
+        a,b=s.get('lap_start'),s.get('lap_end')
+        if not isinstance(a,int) or not isinstance(b,int) or a>ultimo_giro:continue
+        eta=s.get('tyre_age_at_start')
+        rows.append({'mescola':s.get('compound') if s.get('compound') in VALIDE else None,'inizio':a,'eta':eta if isinstance(eta,int) and eta>=0 else None})
+    rows.sort(key=lambda r:r['inizio'])
+    if not rows:return []
+    rows[0]['inizio']=1 if uscite is not None else rows[0]['inizio']
+    osservati=[r['inizio'] for r in rows]; conferme=[True]+[uscite is None]*(len(rows)-1); corretti=[False]*len(rows)
+    if uscite is not None:
+        libere=sorted(u for u in uscite if 1<u<=ultimo_giro)
+        if len(libere)==len(rows)-1:
+            # Ogni uscita dai box corrisponde a una riga: l'ordine determina i confini.
+            for k,u in enumerate(libere,1):corretti[k]=u!=osservati[k];rows[k]['inizio']=u;conferme[k]=True
+            libere=[]
+        # Altrimenti lo scarto è sistematico nella sessione: prima quello che spiega più confini.
+        for scarto in sorted((0,1,-1),key=lambda q:-sum(o+q in libere for o in osservati[1:])):
+            for k in range(1,len(rows)):
+                if not conferme[k] and osservati[k]+scarto in libere:
+                    rows[k]['inizio']=osservati[k]+scarto;conferme[k]=True;corretti[k]=scarto!=0;libere.remove(osservati[k]+scarto)
+        # Una sosta e un confine rimasti spaiati fra gli stessi confini certi sono lo stesso evento.
+        for k in range(1,len(rows)):
+            if conferme[k]:continue
+            sx=max(q for q in range(k) if conferme[q]);dx=next((q for q in range(k+1,len(rows)) if conferme[q]),None)
+            tra=[u for u in libere if rows[sx]['inizio']<u<(rows[dx]['inizio'] if dx else ultimo_giro+1)]
+            if len(tra)==(dx or len(rows))-sx-1:
+                for q,u in zip(range(sx+1,dx or len(rows)),tra):rows[q]['inizio']=u;conferme[q]=corretti[q]=True;libere.remove(u)
+        # Senza passaggio ai box non c'è cambio gomme: una riga che anticipa il set successivo
+        # (stessa mescola ed età) è un annuncio, e il set precedente prosegue.
+        k=1
+        while k<len(rows):
+            if k+1<len(rows) and not conferme[k] and conferme[k+1] and (rows[k]['mescola'],rows[k]['eta'])==(rows[k+1]['mescola'],rows[k+1]['eta']):
+                for v in (rows,osservati,conferme,corretti):v.pop(k)
+                corretti[k]=True
+            elif not conferme[k] and not libere and osservati[k]-osservati[k-1]<=1 and (rows[k]['mescola'],rows[k]['eta'])==(rows[k-1]['mescola'],rows[k-1]['eta']):
+                for v in (rows,osservati,conferme,corretti):v.pop(k)
+                corretti[k-1]=True      # riga ripetuta di un giro, senza sosta: stesso set
+            else:k+=1
+    out=[];ultima=None
+    for k,r in enumerate(rows):
+        fine=(rows[k+1]['inizio']-1) if k+1<len(rows) else ultimo_giro
+        x={'mescola':r['mescola'],'inizio':r['inizio'],'fine':fine,'eta':r['eta'],'inizioCerto':conferme[k],'corretto':corretti[k],'osservato':osservati[k]}
+        p=out[-1] if out else None
+        # Stesso set rimontato: l'età cresce con i giri. Un giro in più vale solo per il set del via
+        # (giro di formazione), uno in meno per il giro non contato sotto bandiera rossa.
+        if p and x['mescola']==p['mescola'] and x['eta'] and ultima['eta'] is not None:
+            scarto=x['eta']-(ultima['eta']+x['osservato']-ultima['osservato'])
+            if scarto in (-1,0) or (scarto==1 and ultima['osservato']==1):p['fine']=fine;ultima=x;continue
+        if fine>=x['inizio']:out.append(x);ultima=x
+    for k,x in enumerate(out):
+        x['verificato']=x['inizioCerto'] and (k+1==len(out) or out[k+1]['inizioCerto'])
+        x['sosteNonSpiegate']=[u for u in (libere if uscite is not None else []) if x['inizio']<u<=x['fine']]
+    return out
+
+def stint_allineati(raw,risultati,soste):
+ """Stint con confini riportati alle soste ufficiali; quelli non riscontrati restano senza mescola.
+
+ OpenF1 può indicare un set dal giro 2 per una sosta al giro 22: mescola ed età sarebbero sbagliate
+ per tutti i giri intermedi, sia del pilota sia dei confronti altrui.
+ """
+ out=[]
+ for r in risultati:
+  d=int(r['driverNumber']);st=[x for x in raw['stints'] if x['driver_number']==d];giri=giri_percorsi(r,raw['laps'])
+  if not st or not giri:continue
+  uscite={l['lap_number'] for l in raw['laps'] if l['driver_number']==d and l.get('is_pit_out_lap')}|{x+1 for x in soste.get(r['driverId'],[])}
+  for i,x in enumerate(set_gomme(st,giri,uscite),1):
+   out.append({'driver_number':d,'stint_number':i,'compound':x['mescola'] if x['verificato'] else None,'lap_start':x['inizio'],'lap_end':x['fine'],'tyre_age_at_start':x['eta']})
+ return out
+
 def main(cache,rawdir,destinazione=None):
  cache=pathlib.Path(cache);manifest=json.loads((cache/'manifest.json').read_text());rawdir=pathlib.Path(rawdir)
- rr=json.loads((rawdir/'f1db-races-race-results.json').read_text());gps=json.loads((rawdir/'f1db-races.json').read_text());drivers=json.loads((rawdir/'f1db-drivers.json').read_text());ids={d['abbreviation']:d['id'] for d in drivers if d.get('abbreviation')}
- output={'versione':'giri-comparabili-v1','acquisitoIlUTC':manifest['acquisitoIlUTC'],'fonte':'https://openf1.org/docs/','metodo':{'passo':'Mediana del delta % rispetto ad almeno 3 altri piloti nella stessa tornata e mescola, età gomme entro +/-5 giri; >=8 giri per indice. Rango medio inverso nel campione della sessione.','gomme':'Pendenza Theil-Sen del delta relativo per età, entro stint asciutto con >=10 giri comparabili e ampiezza >=8; mediana delle pendenze. Rango inverso descrittivo, non misura del degrado fisico.','filtri':['prime due tornate','pit in/out e tornate adiacenti','mescole wet/intermediate','pioggia o meteo oltre 120 s','traffico sotto 1.5 s o dato oltre 10 s','yellow +/- margine, SC/VSC/red e 240 s dopo fine','stint/età mancanti o ambigui','meno di 3 confronti','delta assoluto oltre 12%'],'limiti':'Carburante, carico, gestione, danni, doppiaggi e temperature non isolati. Traffico verificato solo all’inizio del giro. Indice descrittivo condizionato ai giri selezionati, non potenziale assoluto né previsione certa.'},'sessioni':[]}
+ rr=json.loads((rawdir/'f1db-races-race-results.json').read_text());gps=json.loads((rawdir/'f1db-races.json').read_text());drivers=json.loads((rawdir/'f1db-drivers.json').read_text());pp=json.loads((rawdir/'f1db-races-pit-stops.json').read_text());ids={d['abbreviation']:d['id'] for d in drivers if d.get('abbreviation')}
+ output={'versione':'giri-comparabili-v1','acquisitoIlUTC':manifest['acquisitoIlUTC'],'fonte':'https://openf1.org/docs/','metodo':{'passo':'Mediana del delta % rispetto ad almeno 3 altri piloti nella stessa tornata e mescola, età gomme entro +/-5 giri; >=8 giri per indice. Rango medio inverso nel campione della sessione.','gomme':'Pendenza Theil-Sen del delta relativo per età, entro stint asciutto con >=10 giri comparabili e ampiezza >=8; mediana delle pendenze. Rango inverso descrittivo, non misura del degrado fisico.','filtri':['prime due tornate','pit in/out e tornate adiacenti','mescole wet/intermediate','pioggia o meteo oltre 120 s','traffico sotto 1.5 s o dato oltre 10 s','yellow +/- margine, SC/VSC/red e 240 s dopo fine','stint/età mancanti o ambigui','meno di 3 confronti','delta assoluto oltre 12%'],'stint':'Confini OpenF1 riportati ai giri di uscita dai box e alle soste ufficiali F1DB; stint non riscontrati esclusi.','limiti':'Carburante, carico, gestione, danni, doppiaggi e temperature non isolati. Traffico verificato solo all’inizio del giro. Indice descrittivo condizionato ai giri selezionati, non potenziale assoluto né previsione certa.'},'sessioni':[]}
  for m in manifest['sessioni']:
   s=m['sessione'];s['circuitId']={'americas':'austin','rodriguez':'mexico-city'}.get(s['circuitId'],s['circuitId']);g=next((g for g in gps if g['year']==s['year'] and g['circuitId']==s['circuitId']),None)
   if not g:raise ValueError('Circuito F1DB non trovato '+str(s))
@@ -96,6 +194,10 @@ def main(cache,rawdir,destinazione=None):
    raw[endpoint]=json.loads(data)
   sport={r['driverId']:r['constructorId'] for r in rr if r['raceId']==g['id']}
   idsSessione={d['abbreviation']:d['id'] for d in drivers if d['id'] in sport}
+  soste=collections.defaultdict(list)
+  for x in pp:
+   if x['raceId']==g['id'] and isinstance(x.get('lap'),int):soste[x['driverId']].append(x['lap'])
+  raw['stints']=stint_allineati(raw,[r for r in rr if r['raceId']==g['id']],soste)
   ps=analizza(s,raw,idsSessione)
   for p in ps:
    if p['driverId'] not in sport:raise ValueError('Pilota/sessione non riscontrato '+str(p))

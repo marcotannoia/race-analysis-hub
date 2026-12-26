@@ -96,7 +96,7 @@ test('servizi v2: lingua, errori, cache e contratto numerico condiviso col clien
 
 test('le risorse GP applicano il contesto corrente prima della paginazione',async()=>{
   const {leggiCatalogo}=require('../relational/letturaCatalogo');
-  for(const tabella of ['f1_gare','f1_circuiti','f1_iscrizioni','f1_valutazioni','f1_risultati','f1_piloti']){
+  for(const tabella of ['f1_gare','f1_circuiti','f1_iscrizioni','f1_valutazioni','f1_risultati','f1_piloti','f1_stint_gomme','f1_mescole']){
     let sql;
     await leggiCatalogo(tabella,{limit:'1',offset:'0'},{query:async(q)=>{sql=q;return {rows:[]};}});
     assert.match(sql,/state='attuale'/,tabella);
