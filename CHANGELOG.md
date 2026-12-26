@@ -1,5 +1,10 @@
 # Changelog
 
+## Startup resilience — 2026-12-26
+
+- Retry the startup database reads for up to three minutes when PostgreSQL is temporarily unavailable
+  (restart, refused connections, timeouts). Wrong credentials and other errors still stop the server at once.
+
 ## Circuit similarity v3 — 2026-12-26
 
 - Replace the 22 equally weighted criteria with `similarita-tecnica-v3`: 14 criteria in nine weighted

@@ -7,14 +7,17 @@ const app = require("./app");
 const collegaDatabase = require("./config/database");
 const ambiente = require("./config/ambiente");
 const { avviaMonitorPenalitaFia } = require("./services/penalitaFia");
+const { creaRiprova } = require("./utils/riprovaDatabase");
 
 async function avviaServer() {
   try {
-    await collegaDatabase();
-    if (collegaDatabase.usaPostgres()) await require('./services/runtimeF1db').caricaRuntime(collegaDatabase.getPool(),true);
-    await require('./routes/admin').ricaricaMeteoGare().catch((e) => console.error('Meteo gare non ricaricato:', e.message));
-    await require('./services/modificheDashboard').ricaricaModifiche().catch((e) => console.error('Modifiche dashboard non ricaricate:', e.message));
-    await require('./services/qualificaGp').ricaricaQualifica().catch((e) => console.error('Qualifica non ricaricata:', e.message));
+    // Un riavvio del database durante l'avvio non deve far fallire la pubblicazione.
+    const riprova = creaRiprova();
+    await riprova(collegaDatabase);
+    if (collegaDatabase.usaPostgres()) await riprova(() => require('./services/runtimeF1db').caricaRuntime(collegaDatabase.getPool(),true));
+    await riprova(() => require('./routes/admin').ricaricaMeteoGare()).catch((e) => console.error('Meteo gare non ricaricato:', e.message));
+    await riprova(() => require('./services/modificheDashboard').ricaricaModifiche()).catch((e) => console.error('Modifiche dashboard non ricaricate:', e.message));
+    await riprova(() => require('./services/qualificaGp').ricaricaQualifica()).catch((e) => console.error('Qualifica non ricaricata:', e.message));
     if (!collegaDatabase.usaPostgres()) {
       await require("./services/aggiornamentoSingaporeConcluso").applicaAggiornamentoSingapore();
     }
