@@ -2000,12 +2000,12 @@ const documentoOpenApi = {
         required: ["slug", "similaritaPercentuale", "similaritaParzialePercentuale", "coperturaPercentuale", "utilizzabileInPrevisione", "dettagli"],
         properties: {
           slug: { type: "string" },
-          similaritaPercentuale: { type: ["number", "null"], minimum: 0, maximum: 100, description: "Media completa; null se manca anche uno dei 22 criteri." },
+          similaritaPercentuale: { type: ["number", "null"], minimum: 0, maximum: 100, description: "Media pesata dei criteri disponibili; null se coprono meno del 75% dei pesi." },
           similaritaParzialePercentuale: { type: ["number", "null"], minimum: 0, maximum: 100 },
           coperturaPercentuale: { type: "number", minimum: 0, maximum: 100 },
           utilizzabileInPrevisione: { type: "boolean" },
           intervalloPercentuale: { type: "object", properties: { minimo: { type: "number" }, massimo: { type: "number" } } },
-          dettagli: { type: "array", minItems: 22, maxItems: 22, items: {
+          dettagli: { type: "array", minItems: 14, maxItems: 14, items: {
             type: "object", properties: {
               chiave: { type: "string" }, nome: { type: "string" }, unita: { type: "string" },
               pesoPercentuale: { type: "number" },
@@ -2168,16 +2168,16 @@ const documentoOpenApi = {
             type: "array",
             maxItems: 2,
             description:
-              "Fino a due circuiti precedenti con tutti i 22 criteri confrontabili. Vuoto quando la raccolta è incompleta; non vengono promosse medie parziali.",
+              "Fino a due circuiti già disputati nella stagione, i più simili secondo i criteri tecnici. Esclusi quelli con meno del 75% dei pesi disponibili.",
             items: { $ref: "#/components/schemas/CircuitoSimilePrevisionale" },
           },
           confrontoCircuiti: {
             type: "object",
-            description: "Confronto dei 22 criteri con le altre sedi del calendario 2026; medie parziali esplicitamente separate. Nessun peso aggiunto al modello calibrato.",
+            description: "Confronto con le altre sedi del 2026, più Sakhir e Jeddah: 14 criteri tecnici in nove gruppi pesati.",
             properties: {
               metodo: { type: "string" },
               pesoInClassificaPercentuale: { type: "number", enum: [0] },
-              confronti: { type: "array", maxItems: 22, items: { $ref: "#/components/schemas/SomiglianzaMulticriterio" } },
+              confronti: { type: "array", maxItems: 24, items: { $ref: "#/components/schemas/SomiglianzaMulticriterio" } },
             },
           },
           pesi: {

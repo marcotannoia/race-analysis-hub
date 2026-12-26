@@ -22,7 +22,8 @@ test("pesi base richiesti e somma 100 per ogni pilota", () => {
     aggiornamentiTecnici: 8, andamentoUltimi4Gp: 10, storicoPersonale: 5 });
   const output = creaClassificaPrevisionale(argomenti());
   assert.equal(output.modello, "dinamico-similarita-meteo-v2");
-  assert.equal(output.confrontoCircuiti.criteri.length, 22);
+  assert.equal(output.confrontoCircuiti.criteri.length, 14);
+  assert.equal(output.confrontoCircuiti.metodo, "similarita-tecnica-v3");
   for (const p of output.classifica) {
     assert.ok(Math.abs(p.fattori.reduce((s, f) => s + f.pesoPercentuale, 0) - 100) < 0.05);
     assert.ok(Math.abs(p.fattori.reduce((s, f) => s + f.contributo, 0) - p.indice) <= 0.06);

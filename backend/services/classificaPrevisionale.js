@@ -179,8 +179,8 @@ function calcolaSimilaritaCircuiti(richiesteCorrenti, richiesteConfronto) {
 }
 
 function selezionaCircuitiSimili(garaSlug, eventi, limite = NUMERO_CIRCUITI_SIMILI) {
-  const catalogo = require('../data/similarita-circuiti-2026.json');
-  const { confrontaCircuiti } = require('./similaritaCircuiti');
+  const catalogo = require('../data/similarita-circuiti-v3.json');
+  const { confrontaCircuiti } = require('./similaritaCircuitiV3');
   const corrente = catalogo.circuiti[garaSlug];
   if (!corrente) return [];
   return eventi.map(evento => {

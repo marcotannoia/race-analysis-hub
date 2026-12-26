@@ -1,0 +1,528 @@
+{
+ "versione": "fonti-circuiti-v3",
+ "aggiornatoIl": "2026-12-26",
+ "aggiuntivi": {
+  "bahrain": {
+   "slug": "bahrein-sakhir",
+   "grandPrixId": null,
+   "nome": "Bahrain International Circuit, Sakhir"
+  },
+  "jeddah": {
+   "slug": "arabia-saudita-jeddah",
+   "grandPrixId": "saudi-arabia",
+   "nome": "Jeddah Corniche Circuit"
+  }
+ },
+ "circuiti": {
+  "bahrain": {
+   "temperaturaAriaC": {
+    "valore": 24.2373,
+    "stato": "derivato",
+    "fonti": [
+     "https://api.openf1.org/v1/weather?session_key=7953",
+     "https://api.openf1.org/v1/weather?session_key=9472",
+     "https://api.openf1.org/v1/weather?session_key=10014"
+    ],
+    "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+    "anni": [
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "temperaturaAsfaltoC": {
+    "valore": 28.845,
+    "stato": "derivato",
+    "fonti": [
+     "https://api.openf1.org/v1/weather?session_key=7953",
+     "https://api.openf1.org/v1/weather?session_key=9472",
+     "https://api.openf1.org/v1/weather?session_key=10014"
+    ],
+    "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+    "anni": [
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "tipologia": {
+    "valore": "permanente",
+    "stato": "documentato",
+    "fonti": [
+     "https://github.com/f1db/f1db/blob/main/src/data/circuits/bahrain.yml"
+    ],
+    "metodo": "Classificazione del tracciato F1DB."
+   },
+   "caricoAerodinamico": {
+    "valore": "medio-alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/news/262062/technical-preview-how-teams-will-tackle-bahrain.html"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2024."
+   }
+  },
+  "jeddah": {
+   "temperaturaAriaC": {
+    "valore": 27.0347,
+    "stato": "derivato",
+    "fonti": [
+     "https://api.openf1.org/v1/weather?session_key=7779",
+     "https://api.openf1.org/v1/weather?session_key=9480",
+     "https://api.openf1.org/v1/weather?session_key=10022"
+    ],
+    "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+    "anni": [
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "temperaturaAsfaltoC": {
+    "valore": 33.7353,
+    "stato": "derivato",
+    "fonti": [
+     "https://api.openf1.org/v1/weather?session_key=7779",
+     "https://api.openf1.org/v1/weather?session_key=9480",
+     "https://api.openf1.org/v1/weather?session_key=10022"
+    ],
+    "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+    "anni": [
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "tipologia": {
+    "valore": "cittadino",
+    "stato": "documentato",
+    "fonti": [
+     "https://github.com/f1db/f1db/blob/main/src/data/circuits/jeddah.yml"
+    ],
+    "metodo": "Classificazione del tracciato F1DB."
+   },
+   "caricoAerodinamico": {
+    "valore": "medio-basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mclaren.com/racing/formula-1/2025/saudi-arabian-grand-prix/the-saudi-arabian-gp-briefing-powered-by-google-cloud/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: tra le ali da medio e basso carico, piu vicino al basso."
+   }
+  },
+  "austin": {
+   "caricoAerodinamico": {
+    "valore": "medio-alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/tech/f1-tech-why-the-us-gp-will-be-decisive-for-red-bull-and-mclaren"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2025."
+   },
+   "zoneRettilineo": {
+    "valore": 2,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "baku": {
+   "caricoAerodinamico": {
+    "valore": "basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/tech/f1-tech-how-baku-unique-layout-could-make-the-weekend-unpredictable"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2025: carico molto basso, di solito ali da Spa. Pirelli 2022: da basso a medio."
+   },
+   "zoneRettilineo": {
+    "valore": 2,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "catalunya": {
+   "caricoAerodinamico": {
+    "valore": "medio-alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://f1technical.net/news/24823"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2024. McLaren 2025: alto carico ritenuto ottimale."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "hungaroring": {
+   "caricoAerodinamico": {
+    "valore": "alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mclaren.com/racing/formula-1/2025/hungarian-grand-prix/the-hungarian-gp-briefing-powered-by-google-cloud/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: seconda o terza pista per carico, ala da massimo carico con beam wing ridotta."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "interlagos": {
+   "caricoAerodinamico": {
+    "valore": "alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/tech/f1-tech-preview-why-it-is-difficult-to-be-fast-at-interlagos.html"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2023: gli ingegneri scelgono sempre alto carico, ma Ferrari e McLaren avevano ali da medio carico; McLaren 2025 ala da medio carico in Brasile. Incerto fra medio e alto."
+   },
+   "zoneRettilineo": {
+    "valore": 2,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "las-vegas": {
+   "caricoAerodinamico": {
+    "valore": "basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/news/pirelli-isola-preview-on-las-vegas-gp-2023-low-temperatures-and-asphalt.html"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Isola (Pirelli) 2023: assetto da basso carico."
+   },
+   "zoneRettilineo": {
+    "valore": 3,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "lusail": {
+   "caricoAerodinamico": {
+    "valore": "alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mercedesamgf1.com/news/what-can-we-expect-from-the-losail-international-circuit"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Mercedes 2021: curve veloci, carico elevato, fra le piste piu sensibili al carico."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "madring": {
+   "caricoAerodinamico": {
+    "valore": "alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mclaren.com/racing/formula-1/2026/azerbaijan-grand-prix/the-briefing/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2026: a Madrid ha corso con ala convenzionale da alto carico."
+   },
+   "zoneRettilineo": {
+    "valore": 2,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "marina-bay": {
+   "caricoAerodinamico": {
+    "valore": "massimo",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/red-bull-equation-solving-singapore-gp"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Mekies (Red Bull) 2025: massimo carico. McLaren 2025: parte con la propria ala da massimo carico."
+   },
+   "zoneRettilineo": {
+    "valore": 5,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "melbourne": {
+   "caricoAerodinamico": {
+    "valore": "medio-basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mclaren.com/racing/formula-1/2025/australian-grand-prix/the-australian-gp-briefing-powered-by-google-cloud/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: livello ideale tra ala da medio e da basso carico, parte bassa del medio."
+   },
+   "zoneRettilineo": {
+    "valore": 5,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "mexico-city": {
+   "caricoAerodinamico": {
+    "valore": "massimo",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.the-race.com/formula-1/gary-anderson-how-f1s-big-four-have-dealt-with-mexicos-demands.md"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. CASO SPECIALE: ala da massimo carico ma carico EFFETTIVO molto basso per altitudine (circa -25% secondo The Race; McLaren 2026: circa -20%, nettamente la pista col carico piu basso)."
+   },
+   "zoneRettilineo": {
+    "valore": 3,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "miami": {
+   "caricoAerodinamico": {
+    "valore": "medio-basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://press.pirelli.com/2022-miami-grand-prix---preview/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2022: assetto da basso a medio carico."
+   },
+   "zoneRettilineo": {
+    "valore": 3,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "monaco": {
+   "caricoAerodinamico": {
+    "valore": "massimo",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.the-race.com/formula-1/gary-anderson-explains-top-f1-teams-monaco-wing-packages.md"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Gary Anderson: ala con piu carico e resistenza di ogni altra pista."
+   },
+   "zoneRettilineo": {
+    "valore": 0,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "montreal": {
+   "caricoAerodinamico": {
+    "valore": "medio-basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://f1technical.net/news/18454"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2013: pacchetto da basso a medio. McLaren 2025: ala da medio carico, livello simile a Imola."
+   },
+   "zoneRettilineo": {
+    "valore": 3,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "monza": {
+   "caricoAerodinamico": {
+    "valore": "minimo",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2025-italian-grand-prix.4HiHxhtZYqq5rxAql7JwPW"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2025: configurazione col carico piu basso della stagione. Nel 2026 McLaren indica il Messico come piu basso (carico effettivo)."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "sepang": {
+   "caricoAerodinamico": {
+    "valore": "medio-alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://au.motorsport.com/f1/news/malaysian-gp-renault-engineering-preview/1209506/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. excerpt; anteprima Renault d'epoca: da medio ad alto, simile a Melbourne. Letto: Mercedes 2026, molto carico malgrado i due rettilinei."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-bahrain-grand-prix-2026-sepang-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "shanghai": {
+   "caricoAerodinamico": {
+    "valore": "medio-alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mclaren.com/racing/formula-1/2025/chinese-grand-prix/the-chinese-gp-briefing-powered-by-google-cloud/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: malgrado i rettilinei lunghi i team mettono molto carico, alta quota di giro limitata dal grip. Etichetta dedotta dal testo."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "silverstone": {
+   "caricoAerodinamico": {
+    "valore": "medio",
+    "stato": "documentato",
+    "fonti": [
+     "https://f1technical.net/news/24923"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2024: livello intermedio per i team di vertice. Fonti discordi: Formula1.com 2020 la definisce da basso carico, McLaren 2025 medio o poco meno."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "spa-francorchamps": {
+   "caricoAerodinamico": {
+    "valore": "medio-basso",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.mclaren.com/racing/formula-1/2025/belgian-grand-prix/the-belgian-gp-briefing-powered-by-google-cloud/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: ala medio-bassa, quella media appare eccessiva anche sul bagnato."
+   },
+   "zoneRettilineo": {
+    "valore": 5,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "spielberg": {
+   "caricoAerodinamico": {
+    "valore": "medio",
+    "stato": "documentato",
+    "fonti": [
+     "https://f1technical.net/news/24859"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2024: ritorno alle configurazioni da medio carico."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "suzuka": {
+   "caricoAerodinamico": {
+    "valore": "medio-alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/tech/f1-tech-how-can-ferrari-have-the-edge-over-mercedes-is-abu-dhabi.html"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2023: livello medio-alto usuale a Suzuka (come Bahrain). F1Technical 24204 (2022): richiede alto carico; McLaren 2025: ala da medio carico."
+   },
+   "zoneRettilineo": {
+    "valore": 2,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "yas-marina": {
+   "caricoAerodinamico": {
+    "valore": "medio",
+    "stato": "documentato",
+    "fonti": [
+     "https://www.gpblog.com/en/tech/tech-preview-red-bull-and-mclaren-with-unusual-wing-choice-for-friday-s-f.html"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2024; McLaren 2025 concorda. GPblog 2023: medio-alto."
+   },
+   "zoneRettilineo": {
+    "valore": 4,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  },
+  "zandvoort": {
+   "caricoAerodinamico": {
+    "valore": "alto",
+    "stato": "documentato",
+    "fonti": [
+     "https://press.pirelli.com/in-the-netherlands-with-the-sprint-format/"
+    ],
+    "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2026: carico alto, molto simile a Budapest. GPblog 2025: medio-alto."
+   },
+   "zoneRettilineo": {
+    "valore": 2,
+    "stato": "documentato",
+    "fonti": [
+     "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+    ],
+    "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+   }
+  }
+ }
+}

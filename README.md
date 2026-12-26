@@ -233,6 +233,9 @@ team rankings, the active model (`dinamico-similarita-meteo-v2`) and the phase
 | Driver form, last four GPs | 10 | Regular race results, later races weighted more |
 | Personal circuit history | 5 | Past editions on the same circuit, drawn towards the driver estimate when editions are few |
 
+Circuit similarity uses `similarita-tecnica-v3`
+([method](docs/similarita-circuiti/METODO-V3.md)).
+
 Weights sum to 101 and are always normalised to 100. Legacy factor keys remain in
 the response with zero weight for published native clients. Confirmed penalties
 multiply the index by `0.65 + 0.35 * value/100`; the private dashboard can add

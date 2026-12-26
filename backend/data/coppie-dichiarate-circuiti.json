@@ -1,0 +1,647 @@
+{
+ "versione": "coppie-dichiarate-v1",
+ "aggiornatoIl": "2026-12-26",
+ "uso": "Solo verifica: nessuna coppia entra nel calcolo della somiglianza.",
+ "coppie": [
+  {
+   "a": "las-vegas",
+   "b": "monza",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Isola (Pirelli): Las Vegas come Baku o Monza, conta la velocita massima.",
+   "fonte": "https://www.gpblog.com/en/news/pirelli-isola-preview-on-las-vegas-gp-2023-low-temperatures-and-asphalt.html"
+  },
+  {
+   "a": "las-vegas",
+   "b": "baku",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Isola (Pirelli): Las Vegas come Baku o Monza; stessa difficolta a scaldare le gomme.",
+   "fonte": "https://www.gpblog.com/en/news/pirelli-isola-preview-on-las-vegas-gp-2023-low-temperatures-and-asphalt.html"
+  },
+  {
+   "a": "las-vegas",
+   "b": "baku",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "RaceFans: Las Vegas ha piu in comune con Baku che con quasi ogni altra pista.",
+   "fonte": "https://www.racefans.net/?p=522411"
+  },
+  {
+   "a": "las-vegas",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "RaceFans: attesi pacchetti a carico molto basso simili a quelli di Spa.",
+   "fonte": "https://www.racefans.net/?p=522411"
+  },
+  {
+   "a": "baku",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "GPblog 2025: a Baku i team usano di solito le ali posteriori di Spa.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-how-baku-unique-layout-could-make-the-weekend-unpredictable"
+  },
+  {
+   "a": "baku",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "F1i: a Baku livelli di carico in stile Spa.",
+   "fonte": "https://f1i.com/magazine/magazine-technical/302532-tech-f1i-bakus-low-downforce-mods-tweaks.html/amp"
+  },
+  {
+   "a": "baku",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "Ferrari 2022: a Spa opzione della stessa ala a basso carico usata a Baku.",
+   "fonte": "https://racingnews365.com/why-the-ferrari-f1-75-is-competitive-again-versus-red-bull-at-zandvoort"
+  },
+  {
+   "a": "baku",
+   "b": "monza",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "McLaren 2025: somiglianze per rettilinei e grandi staccate, Baku piu estrema in frenata e piu sconnessa.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/azerbaijan-grand-prix/azerbaijan-gp-briefing-powered-by-google-cloud/"
+  },
+  {
+   "a": "baku",
+   "b": "monza",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "GPblog 2025: natura simile, ma a Baku serve un po' piu carico.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-how-baku-unique-layout-could-make-the-weekend-unpredictable"
+  },
+  {
+   "a": "montreal",
+   "b": "baku",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "Pirelli 2022: forti richieste di trazione e frenata su pista che evolve in fretta, ma Montreal piu lenta e fresca.",
+   "fonte": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2022-canadian-grand-prix.3fi2Bwiw5SHQIpsLC5iMNm"
+  },
+  {
+   "a": "montreal",
+   "b": "monza",
+   "tipo": "simili",
+   "ambito": "carico/frenata",
+   "sintesi": "Dichiarazione pre-GP 2016: frenata molto simile a Monza, rettilinei lunghi e basso carico.",
+   "fonte": "https://www.formula1.com/en/latest/headlines/2016/6/canada-preview-quotes-montreal.html"
+  },
+  {
+   "a": "monza",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "The Race 2025: un team porta a Monza la stessa specifica a basso carico usata a Spa.",
+   "fonte": "https://www.the-race.com/formula-1/top-f1-teams-monza-spec-rear-wings-revealed.md"
+  },
+  {
+   "a": "monza",
+   "b": "silverstone",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "The Race 2025: un team porta a Monza la stessa specifica a basso carico usata a Silverstone.",
+   "fonte": "https://www.the-race.com/formula-1/top-f1-teams-monza-spec-rear-wings-revealed.md"
+  },
+  {
+   "a": "miami",
+   "b": "jeddah",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "Pirelli 2022: Miami ha somiglianze con Jeddah, con parti piu lente e tecniche.",
+   "fonte": "https://press.pirelli.com/2022-miami-grand-prix---preview/"
+  },
+  {
+   "a": "miami",
+   "b": "jeddah",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "McLaren 2025: assetto abbastanza simile, stessa ala posteriore di Jeddah.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/miami-grand-prix/the-miami-gp-briefing-powered-by-google-cloud/"
+  },
+  {
+   "a": "jeddah",
+   "b": "baku",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Autosport 2025: approccio ad ala poco resistente non dissimile da Baku.",
+   "fonte": "https://www.autosport.com/f1/news/analysis-the-compromises-involved-with-jeddahs-lower-drag-f1-technical-updates/10714583/"
+  },
+  {
+   "a": "jeddah",
+   "b": "suzuka",
+   "tipo": "simili",
+   "ambito": "assetto",
+   "sintesi": "McLaren 2025: entrambe con molti tratti veloci e una sola chicane lenta, compromesso simile; diverso l'uso dei cordoli.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/saudi-arabian-grand-prix/the-saudi-arabian-gp-briefing-powered-by-google-cloud/"
+  },
+  {
+   "a": "hungaroring",
+   "b": "zandvoort",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Pirelli 2026: carico richiesto a Zandvoort molto simile a Budapest.",
+   "fonte": "https://press.pirelli.com/in-the-netherlands-with-the-sprint-format/"
+  },
+  {
+   "a": "hungaroring",
+   "b": "zandvoort",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "McLaren 2025: molte somiglianze, rettilinei brevi e curve strette.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/dutch-grand-prix/the-dutch-gp-briefing-powered-by-google-cloud/"
+  },
+  {
+   "a": "hungaroring",
+   "b": "zandvoort",
+   "tipo": "simili",
+   "ambito": "prestazione",
+   "sintesi": "PlanetF1: caratteristiche di Zandvoort piu simili a Hungaroring; chi va bene li va bene qui.",
+   "fonte": "https://www.planetf1.com/news/red-bull-mercedes-aggressive-set-ups-dutch-grand-prix"
+  },
+  {
+   "a": "hungaroring",
+   "b": "zandvoort",
+   "tipo": "simili",
+   "ambito": "energia",
+   "sintesi": "Williams 2026: simili per gestione dell'energia.",
+   "fonte": "https://www.williamsf1.com/articles/9f9350b6-ee82-4a54-95b3-ece9f2eaa0cd/technical-brief-netherlands"
+  },
+  {
+   "a": "spielberg",
+   "b": "zandvoort",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "GPblog 2025: Austria e Ungheria hanno layout molto simile a Zandvoort.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-which-team-could-have-the-biggest-advantage-at-zandvoort"
+  },
+  {
+   "a": "hungaroring",
+   "b": "monaco",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "McLaren 2025: Hungaroring richiede livelli di carico simili a Monaco, stessa ala massima.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/hungarian-grand-prix/the-hungarian-gp-briefing-powered-by-google-cloud/"
+  },
+  {
+   "a": "marina-bay",
+   "b": "monaco",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Formula1.com 2018: a Singapore come a Monaco si aggiunge carico anche inefficiente; due team con le stesse T-wing.",
+   "fonte": "https://www.formula1.com/en/latest/article/tech-tuesday-why-singapore-is-the-ultimate-drag-race.4DELTErwH6S6SEic4yWcQu"
+  },
+  {
+   "a": "marina-bay",
+   "b": "hungaroring",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Mekies 2025: Singapore e Budapest accomunate dal massimo carico, dove Red Bull soffriva.",
+   "fonte": "https://www.planetf1.com/news/red-bull-equation-solving-singapore-gp"
+  },
+  {
+   "a": "mexico-city",
+   "b": "monaco",
+   "tipo": "simili",
+   "ambito": "ala",
+   "sintesi": "Rosberg 2015: in Messico ala da Monaco (somiglianza solo di ala, non di carico effettivo).",
+   "fonte": "https://africa.espn.com/f1/story/_/id/14012131/monaco-wings-producing-monza-downforce-mexico-nico-rosberg"
+  },
+  {
+   "a": "mexico-city",
+   "b": "monza",
+   "tipo": "simili",
+   "ambito": "carico effettivo",
+   "sintesi": "Rosberg 2015: con ala da Monaco si ottengono carico e velocita da Monza.",
+   "fonte": "https://africa.espn.com/f1/story/_/id/14012131/monaco-wings-producing-monza-downforce-mexico-nico-rosberg"
+  },
+  {
+   "a": "mexico-city",
+   "b": "hungaroring",
+   "tipo": "simili",
+   "ambito": "ala",
+   "sintesi": "The Race: ali da alto carico come quelle dell'Ungheria (somiglianza solo di ala).",
+   "fonte": "https://www.the-race.com/formula-1/gary-anderson-how-f1s-big-four-have-dealt-with-mexicos-demands.md"
+  },
+  {
+   "a": "yas-marina",
+   "b": "bahrain",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "GPblog 2023: livello di carico molto simile a quello usuale in Bahrain.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-how-can-ferrari-have-the-edge-over-mercedes-is-abu-dhabi.html"
+  },
+  {
+   "a": "yas-marina",
+   "b": "suzuka",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "GPblog 2023: livello di carico molto simile a quello usuale a Suzuka.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-how-can-ferrari-have-the-edge-over-mercedes-is-abu-dhabi.html"
+  },
+  {
+   "a": "yas-marina",
+   "b": "montreal",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "McLaren 2025: ala da medio carico simile a quella usata in Canada.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/abu-dhabi-grand-prix/abu-dhabi-grand-prix-briefing/"
+  },
+  {
+   "a": "yas-marina",
+   "b": "spielberg",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "McLaren 2025: ala da medio carico simile a quella usata in Austria.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/abu-dhabi-grand-prix/abu-dhabi-grand-prix-briefing/"
+  },
+  {
+   "a": "yas-marina",
+   "b": "interlagos",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "McLaren 2025: ala da medio carico simile a quella usata in Brasile.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/abu-dhabi-grand-prix/abu-dhabi-grand-prix-briefing/"
+  },
+  {
+   "a": "austin",
+   "b": "interlagos",
+   "tipo": "simili",
+   "ambito": "stessa ala (due team)",
+   "sintesi": "GPblog 2023: Ferrari e McLaren con le stesse ali da medio carico usate ad Austin.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-preview-why-it-is-difficult-to-be-fast-at-interlagos.html"
+  },
+  {
+   "a": "austin",
+   "b": "lusail",
+   "tipo": "simili",
+   "ambito": "stessa ala (un team)",
+   "sintesi": "GPblog 2023: Red Bull con la stessa ala da massimo carico usata in Qatar.",
+   "fonte": "https://www.gpblog.com/en/tech/f1-tech-analysis-preview-mercedes-floor-united-states-grand-prix.html"
+  },
+  {
+   "a": "austin",
+   "b": "silverstone",
+   "tipo": "simili",
+   "ambito": "singolo tratto",
+   "sintesi": "F1 Chronicle: le curve 2-6 ricordano Maggotts-Becketts.",
+   "fonte": "https://f1chronicle.com/how-long-is-a-lap-at-circuit-of-the-americas/"
+  },
+  {
+   "a": "austin",
+   "b": "suzuka",
+   "tipo": "simili",
+   "ambito": "singolo tratto",
+   "sintesi": "F1 Chronicle: le curve 2-6 ricordano le S di Suzuka.",
+   "fonte": "https://f1chronicle.com/how-long-is-a-lap-at-circuit-of-the-americas/"
+  },
+  {
+   "a": "austin",
+   "b": "suzuka",
+   "tipo": "simili",
+   "ambito": "prestazione",
+   "sintesi": "Formula1.com 2021: Suzuka ideale per la Red Bull, Austin la favorisce in modo simile ma meno.",
+   "fonte": "https://www.formula1.com/en/latest/article/tech-tuesday-how-wing-levels-could-decide-the-2021-title-fight-between-red.74DulFT63Y1RW24cmz6oAV"
+  },
+  {
+   "a": "silverstone",
+   "b": "suzuka",
+   "tipo": "simili",
+   "ambito": "forze laterali",
+   "sintesi": "Pirelli: curve veloci con forze laterali molto alte, simili a Suzuka.",
+   "fonte": "https://press.pirelli.com/the-full-pirelli-range-for-spielberg-and-silverstone/"
+  },
+  {
+   "a": "silverstone",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "forze laterali",
+   "sintesi": "Pirelli: forze laterali molto alte, simili a Spa.",
+   "fonte": "https://press.pirelli.com/the-full-pirelli-range-for-spielberg-and-silverstone/"
+  },
+  {
+   "a": "lusail",
+   "b": "silverstone",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "Pirelli 2021: pista molto severa con curve impegnative, simile a Silverstone.",
+   "fonte": "https://press.pirelli.com/2021-qatar-grand-prix---preview/"
+  },
+  {
+   "a": "lusail",
+   "b": "zandvoort",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "F1i 2025: forse simile a Zandvoort per livello di carico.",
+   "fonte": "https://f1i.com/news/554947-qatar-speed-trap-who-is-the-fastest-of-them-all-4.html/amp"
+  },
+  {
+   "a": "lusail",
+   "b": "hungaroring",
+   "tipo": "simili",
+   "ambito": "velocita in curva",
+   "sintesi": "Mercedes 2021: velocita in curva sotto la media, simile a Hungaroring.",
+   "fonte": "https://www.mercedesamgf1.com/news/what-can-we-expect-from-the-losail-international-circuit"
+  },
+  {
+   "a": "lusail",
+   "b": "catalunya",
+   "tipo": "simili",
+   "ambito": "velocita in curva",
+   "sintesi": "Mercedes 2021: velocita in curva sotto la media, simile a Barcellona.",
+   "fonte": "https://www.mercedesamgf1.com/news/what-can-we-expect-from-the-losail-international-circuit"
+  },
+  {
+   "a": "madring",
+   "b": "catalunya",
+   "tipo": "simili",
+   "ambito": "forze laterali",
+   "sintesi": "Pirelli 2026: forze laterali comparabili a Barcellona.",
+   "fonte": "https://press.pirelli.com/the-madring-makes-its-world-championship-debut-with-the-challenge-of-the-monumental/"
+  },
+  {
+   "a": "madring",
+   "b": "silverstone",
+   "tipo": "simili",
+   "ambito": "forze laterali",
+   "sintesi": "Pirelli 2026: forze laterali comparabili a Silverstone.",
+   "fonte": "https://press.pirelli.com/the-madring-makes-its-world-championship-debut-with-the-challenge-of-the-monumental/"
+  },
+  {
+   "a": "madring",
+   "b": "baku",
+   "tipo": "simili",
+   "ambito": "singolo tratto",
+   "sintesi": "Pirelli 2026: curve finali a 90 gradi simili a Baku.",
+   "fonte": "https://press.pirelli.com/the-madring-makes-its-world-championship-debut-with-the-challenge-of-the-monumental/"
+  },
+  {
+   "a": "madring",
+   "b": "jeddah",
+   "tipo": "simili",
+   "ambito": "energia",
+   "sintesi": "McLaren 2026: un po' come Jeddah per i tratti a potenza limitata in curva, ma piu lenta in curva; precisa che la pista e unica.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/spanish-grand-prix/the-briefing/"
+  },
+  {
+   "a": "madring",
+   "b": "miami",
+   "tipo": "simili",
+   "ambito": "velocita in curva",
+   "sintesi": "McLaren 2026: velocita in curva piu vicine a Miami; precisa che la pista e unica.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/spanish-grand-prix/the-briefing/"
+  },
+  {
+   "a": "madring",
+   "b": "marina-bay",
+   "tipo": "simili",
+   "ambito": "velocita in curva",
+   "sintesi": "McLaren 2026: velocita in curva piu vicine a Singapore; precisa che la pista e unica.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/spanish-grand-prix/the-briefing/"
+  },
+  {
+   "a": "madring",
+   "b": "baku",
+   "tipo": "simili",
+   "ambito": "velocita in curva",
+   "sintesi": "McLaren 2026: velocita in curva piu vicine a Baku; precisa che la pista e unica.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/spanish-grand-prix/the-briefing/"
+  },
+  {
+   "a": "sepang",
+   "b": "melbourne",
+   "tipo": "simili",
+   "ambito": "carico",
+   "sintesi": "Guida ingegneri: livelli di carico molto simili a Melbourne.",
+   "fonte": "https://www.crash.net/f1/feature/201409/1/engineers-guide-to-sepang"
+  },
+  {
+   "a": "sepang",
+   "b": "interlagos",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "McLaren 2026: paragone possibile per numero di curve veloci e lente, con riserve.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/bahrain-grand-prix/the-briefing/"
+  },
+  {
+   "a": "sepang",
+   "b": "yas-marina",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "McLaren 2026: paragone possibile per numero di curve veloci e lente, con riserve.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/bahrain-grand-prix/the-briefing/"
+  },
+  {
+   "a": "sepang",
+   "b": "bahrain",
+   "tipo": "simili",
+   "ambito": "asfalto",
+   "sintesi": "Pilota 2026: asfalto ruvidissimo, in alcuni punti simile al Bahrain.",
+   "fonte": "https://www.the-race.com/formula-1/the-major-unknown-as-f1-braces-for-sandpaper-rough-sepang-track.md"
+  },
+  {
+   "a": "sepang",
+   "b": "monza",
+   "tipo": "simili",
+   "ambito": "tipo di gara",
+   "sintesi": "Norris 2026: attese gare simili a Monza per i due rettilinei.",
+   "fonte": "https://www.the-race.com/formula-1/chaotic-racing-what-f1-drivers-expect-from-malaysia-return.md"
+  },
+  {
+   "a": "shanghai",
+   "b": "melbourne",
+   "tipo": "simili",
+   "ambito": "assetto",
+   "sintesi": "McLaren 2025: assetto non troppo diverso da Albert Park.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2025/chinese-grand-prix/the-chinese-gp-briefing-powered-by-google-cloud/"
+  },
+  {
+   "a": "shanghai",
+   "b": "bahrain",
+   "tipo": "simili",
+   "ambito": "energia",
+   "sintesi": "McLaren 2026: per l'energia Shanghai piu simile al Bahrain, recupero non limitante.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/chinese-grand-prix/the-briefing/"
+  },
+  {
+   "a": "shanghai",
+   "b": "bahrain",
+   "tipo": "simili",
+   "ambito": "frenata",
+   "sintesi": "F1Technical 2026: staccate di T1, T6 e T14 affini a quelle del Bahrain.",
+   "fonte": "https://www.f1technical.net/news/28307"
+  },
+  {
+   "a": "istanbul",
+   "b": "interlagos",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "Pirelli: accenno alle somiglianze di Istanbul con Interlagos (caso Massa).",
+   "fonte": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/f1-gp-turkey-time-to-talk-53517/"
+  },
+  {
+   "a": "portimao",
+   "b": "hungaroring",
+   "tipo": "simili",
+   "ambito": "tracciato",
+   "sintesi": "Rosenqvist 2020: Hungaroring e un tipo di pista abbastanza simile.",
+   "fonte": "https://www.the-race.com/formula-1/the-experts-guide-to-f1s-biggest-unknown-of-2020.md"
+  },
+  {
+   "a": "bahrain",
+   "b": "montreal",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Bahrain e Montreal fra i circuiti limitati dal posteriore.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "bahrain",
+   "b": "monaco",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Bahrain e Monaco fra i circuiti limitati dal posteriore.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "bahrain",
+   "b": "hungaroring",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Bahrain e Hungaroring fra i circuiti limitati dal posteriore.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "jeddah",
+   "b": "spa-francorchamps",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Jeddah e Spa fra i circuiti limitati dall'anteriore.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "jeddah",
+   "b": "suzuka",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Jeddah e Suzuka fra i circuiti limitati dall'anteriore.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "jeddah",
+   "b": "silverstone",
+   "tipo": "simili",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Jeddah e Silverstone fra i circuiti limitati dall'anteriore.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "hungaroring",
+   "b": "silverstone",
+   "tipo": "opposte",
+   "ambito": "tracciato",
+   "sintesi": "Dichiarazione pre-GP 2016: Hungaroring tortuoso, completo opposto di Silverstone.",
+   "fonte": "https://www.formula1.com/en/latest/article/hungary-preview-quotes-.4iWvk1enuxJOQyyhBrMVX0"
+  },
+  {
+   "a": "hungaroring",
+   "b": "silverstone",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "McLaren 2026: molto diverse, Silverstone vuole bassa resistenza, Ungheria massimo carico.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/hungarian-grand-prix/the-briefing/"
+  },
+  {
+   "a": "hungaroring",
+   "b": "spa-francorchamps",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "McLaren 2026: molto diverse, Spa vuole bassa resistenza, Ungheria massimo carico.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/hungarian-grand-prix/the-briefing/"
+  },
+  {
+   "a": "hungaroring",
+   "b": "monza",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "McLaren 2026: Monza sfida molto diversa dal carico alto di Budapest.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/italian-grand-prix/the-briefing/"
+  },
+  {
+   "a": "zandvoort",
+   "b": "monza",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "McLaren 2026: Monza sfida molto diversa dal carico alto di Zandvoort.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/italian-grand-prix/the-briefing/"
+  },
+  {
+   "a": "spielberg",
+   "b": "hungaroring",
+   "tipo": "opposte",
+   "ambito": "sensibilita al carico",
+   "sintesi": "Formula1.com 2020: Austria fra le meno sensibili al carico, Ungheria molto sensibile e poco alla potenza.",
+   "fonte": "https://www.formula1.com/en/latest/article/tech-tuesday-why-austria-and-hungary-are-perfect-proving-grounds-for-merc-ferrari-rb-2020.30PZs031OWz7TtPaRgU1Lq"
+  },
+  {
+   "a": "monaco",
+   "b": "montreal",
+   "tipo": "opposte",
+   "ambito": "potenza",
+   "sintesi": "Dichiarazione team 2014: Canada insolita ma in senso opposto a Monte Carlo, pista di potenza.",
+   "fonte": "https://www.formula1.com/en/latest/article/canada-preview-quotes-ferrari-marussia-lotus-and-more.1knpmfXtzZIocarW6x65uu"
+  },
+  {
+   "a": "marina-bay",
+   "b": "monza",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "Mekies 2025: Singapore sfida completamente diversa dal basso carico di Monza.",
+   "fonte": "https://www.planetf1.com/news/red-bull-equation-solving-singapore-gp"
+  },
+  {
+   "a": "marina-bay",
+   "b": "baku",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "Mekies 2025: Singapore completamente diversa per carico; in comune restano le curve lente.",
+   "fonte": "https://www.planetf1.com/news/red-bull-equation-solving-singapore-gp"
+  },
+  {
+   "a": "baku",
+   "b": "monaco",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "Pirelli 2022: Baku da basso-medio carico, a differenza dell'alto carico di Monaco.",
+   "fonte": "https://press.pirelli.com/2022-azerbaijan-grand-prix--preview/"
+  },
+  {
+   "a": "baku",
+   "b": "marina-bay",
+   "tipo": "opposte",
+   "ambito": "carico",
+   "sintesi": "F1i: Baku somiglia poco agli altri cittadini come Singapore.",
+   "fonte": "https://f1i.com/magazine/magazine-technical/302532-tech-f1i-bakus-low-downforce-mods-tweaks.html/amp"
+  },
+  {
+   "a": "bahrain",
+   "b": "jeddah",
+   "tipo": "opposte",
+   "ambito": "gomme",
+   "sintesi": "RacingNews365: Bahrain abrasiva e limitata dal posteriore, Jeddah in contrasto liscia.",
+   "fonte": "https://racingnews365.com/wolff-shares-crucial-difference-that-will-help-mercedes-in-jeddah"
+  },
+  {
+   "a": "shanghai",
+   "b": "melbourne",
+   "tipo": "opposte",
+   "ambito": "energia",
+   "sintesi": "McLaren 2026: limiti energetici diversi, Melbourne povera di energia e Shanghai no.",
+   "fonte": "https://www.mclaren.com/racing/formula-1/2026/chinese-grand-prix/the-briefing/"
+  }
+ ]
+}

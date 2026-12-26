@@ -54,7 +54,7 @@ test("la selezione usa i nuovi criteri completi e mantiene leggibile la similari
   ]);
 
   assert.equal(simili.length, 2);
-  assert.ok(simili.every(c => c.campiConfrontati === 22 && c.utilizzabileInPrevisione));
+  assert.ok(simili.every(c => c.versione === "similarita-tecnica-v3" && c.utilizzabileInPrevisione));
   assert.ok(simili[0].similaritaPercentuale >= simili[1].similaritaPercentuale);
 });
 

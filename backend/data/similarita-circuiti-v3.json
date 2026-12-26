@@ -1,0 +1,3940 @@
+{
+ "versione": "similarita-tecnica-v3",
+ "stagione": 2026,
+ "aggiornatoIl": "2026-12-26",
+ "criteriAttivi": 14,
+ "circuiti": {
+  "australia-melbourne": {
+   "slug": "australia-melbourne",
+   "circuitId": "melbourne",
+   "grandPrixId": "australia",
+   "nome": "Formula 1 Qatar Airways Australian Grand Prix 2026",
+   "round": 1,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=7787"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9488"
+    },
+    {
+     "anno": 2025,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9693"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1276.9021,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 69.9796,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 325.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 96.0208,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 6,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 12.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 1.9967,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.8928,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11230"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 18.2272,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=7787",
+      "https://api.openf1.org/v1/weather?session_key=9488",
+      "https://api.openf1.org/v1/weather?session_key=9693"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 29.5709,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=7787",
+      "https://api.openf1.org/v1/weather?session_key=9488",
+      "https://api.openf1.org/v1/weather?session_key=9693"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/melbourne.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mclaren.com/racing/formula-1/2025/australian-grand-prix/the-australian-gp-briefing-powered-by-google-cloud/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: livello ideale tra ala da medio e da basso carico, parte bassa del medio."
+    },
+    "zoneRettilineo": {
+     "valore": 5,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "cina-shanghai": {
+   "slug": "cina-shanghai",
+   "circuitId": "shanghai",
+   "grandPrixId": "china",
+   "nome": "Formula 1 Heineken Chinese Grand Prix 2026",
+   "round": 2,
+   "meteoEdizioni": [
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9673"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9998"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1312.3285,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 69.0508,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 332.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 68.5034,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 9,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 3,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.5784,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 3.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.2832,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11241"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 22.7782,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9673",
+      "https://api.openf1.org/v1/weather?session_key=9998"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 31.3612,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9673",
+      "https://api.openf1.org/v1/weather?session_key=9998"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/shanghai.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mclaren.com/racing/formula-1/2025/chinese-grand-prix/the-chinese-gp-briefing-powered-by-google-cloud/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: malgrado i rettilinei lunghi i team mettono molto carico, alta quota di giro limitata dal grip. Etichetta dedotta dal testo."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "giappone-suzuka": {
+   "slug": "giappone-suzuka",
+   "circuitId": "suzuka",
+   "grandPrixId": "japan",
+   "nome": "Formula 1 Aramco Japanese Grand Prix 2026",
+   "round": 3,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9173"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9496"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=10006"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1651.3051,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 70.6845,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 325,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 73.4334,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 7.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 11,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 1.7062,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 3.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.1407,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11249"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 21.051,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9173",
+      "https://api.openf1.org/v1/weather?session_key=9496",
+      "https://api.openf1.org/v1/weather?session_key=10006"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 32.1781,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9173",
+      "https://api.openf1.org/v1/weather?session_key=9496",
+      "https://api.openf1.org/v1/weather?session_key=10006"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/suzuka.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/tech/f1-tech-how-can-ferrari-have-the-edge-over-mercedes-is-abu-dhabi.html"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2023: livello medio-alto usuale a Suzuka (come Bahrain). F1Technical 24204 (2022): richiede alto carico; McLaren 2025: ala da medio carico."
+    },
+    "zoneRettilineo": {
+     "valore": 2,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "usa-miami": {
+   "slug": "usa-miami",
+   "circuitId": "miami",
+   "grandPrixId": "miami",
+   "nome": "Formula 1 Crypto.com Miami Grand Prix 2026",
+   "round": 4,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9078"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9507"
+    },
+    {
+     "anno": 2025,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=10033"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1271.7428,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 70.1712,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 344,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 68.7655,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 9,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 8,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.2942,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.2276,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11276"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 27.311,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9078",
+      "https://api.openf1.org/v1/weather?session_key=9507",
+      "https://api.openf1.org/v1/weather?session_key=10033"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 38.4418,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9078",
+      "https://api.openf1.org/v1/weather?session_key=9507",
+      "https://api.openf1.org/v1/weather?session_key=10033"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "ibrido",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/miami.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://press.pirelli.com/2022-miami-grand-prix---preview/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2022: assetto da basso a medio carico."
+    },
+    "zoneRettilineo": {
+     "valore": 3,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "canada-montreal": {
+   "slug": "canada-montreal",
+   "circuitId": "montreal",
+   "grandPrixId": "canada",
+   "nome": "Formula 1 Lenovo Grand Prix du Canada 2026",
+   "round": 5,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9110"
+    },
+    {
+     "anno": 2024,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9531"
+    },
+    {
+     "anno": 2025,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9963"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1013.9325,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 71.3022,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 331.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 61.5208,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 11,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 2,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 3.1997,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 5.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.2949,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11287"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 20.443,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9110",
+      "https://api.openf1.org/v1/weather?session_key=9531",
+      "https://api.openf1.org/v1/weather?session_key=9963"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 35.0795,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9110",
+      "https://api.openf1.org/v1/weather?session_key=9531",
+      "https://api.openf1.org/v1/weather?session_key=9963"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/montreal.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://f1technical.net/news/18454"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2013: pacchetto da basso a medio. McLaren 2025: ala da medio carico, livello simile a Imola."
+    },
+    "zoneRettilineo": {
+     "valore": 3,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "monaco-montecarlo": {
+   "slug": "monaco-montecarlo",
+   "circuitId": "monaco",
+   "grandPrixId": "monaco",
+   "nome": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+   "round": 6,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9094"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9523"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9979"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 514.8205,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 49.3012,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 287.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 44.8659,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 13,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 6,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 4.0286,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 6.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 4.2315,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11295"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 22.9554,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9094",
+      "https://api.openf1.org/v1/weather?session_key=9523",
+      "https://api.openf1.org/v1/weather?session_key=9979"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 41.8255,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9094",
+      "https://api.openf1.org/v1/weather?session_key=9523",
+      "https://api.openf1.org/v1/weather?session_key=9979"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/monaco.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "massimo",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.the-race.com/formula-1/gary-anderson-explains-top-f1-teams-monaco-wing-packages.md"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Gary Anderson: ala con piu carico e resistenza di ogni altra pista."
+    },
+    "zoneRettilineo": {
+     "valore": 0,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "spagna-barcellona": {
+   "slug": "spagna-barcellona",
+   "circuitId": "catalunya",
+   "grandPrixId": "barcelona-catalunya",
+   "nome": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+   "round": 7,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9102"
+    },
+    {
+     "anno": 2024,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9539"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9971"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1058.1233,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 65.7385,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 341.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 102.8272,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 8,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.396,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.2777,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11303"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 25.0285,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9102",
+      "https://api.openf1.org/v1/weather?session_key=9539",
+      "https://api.openf1.org/v1/weather?session_key=9971"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 39.8456,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9102",
+      "https://api.openf1.org/v1/weather?session_key=9539",
+      "https://api.openf1.org/v1/weather?session_key=9971"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/catalunya.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://f1technical.net/news/24823"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2024. McLaren 2025: alto carico ritenuto ottimale."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "austria-spielberg": {
+   "slug": "austria-spielberg",
+   "circuitId": "spielberg",
+   "grandPrixId": "austria",
+   "nome": "Formula 1 Lenovo Austrian Grand Prix 2026",
+   "round": 8,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9118"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9550"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9955"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 762.9358,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 70.3015,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 327,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 71.6318,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.8563,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 3,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 0.6895,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11311"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 27.6681,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9118",
+      "https://api.openf1.org/v1/weather?session_key=9550",
+      "https://api.openf1.org/v1/weather?session_key=9955"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 42.4732,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9118",
+      "https://api.openf1.org/v1/weather?session_key=9550",
+      "https://api.openf1.org/v1/weather?session_key=9955"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/spielberg.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio",
+     "stato": "documentato",
+     "fonti": [
+      "https://f1technical.net/news/24859"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2024: ritorno alle configurazioni da medio carico."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "gran-bretagna-silverstone": {
+   "slug": "gran-bretagna-silverstone",
+   "circuitId": "silverstone",
+   "grandPrixId": "great-britain",
+   "nome": "Formula 1 Pirelli British Grand Prix 2026",
+   "round": 9,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9126"
+    },
+    {
+     "anno": 2024,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9558"
+    },
+    {
+     "anno": 2025,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9947"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1540.976,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 76.511,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 316.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 86.8469,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 6,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 11.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 1.4726,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 3,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.8723,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11322"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 18.251,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9126",
+      "https://api.openf1.org/v1/weather?session_key=9558",
+      "https://api.openf1.org/v1/weather?session_key=9947"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 25.8609,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9126",
+      "https://api.openf1.org/v1/weather?session_key=9558",
+      "https://api.openf1.org/v1/weather?session_key=9947"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/silverstone.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio",
+     "stato": "documentato",
+     "fonti": [
+      "https://f1technical.net/news/24923"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. F1Technical 2024: livello intermedio per i team di vertice. Fonti discordi: Formula1.com 2020 la definisce da basso carico, McLaren 2025 medio o poco meno."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "belgio-spa": {
+   "slug": "belgio-spa",
+   "circuitId": "spa-francorchamps",
+   "grandPrixId": "belgium",
+   "nome": "Formula 1 Moët & Chandon Belgian Grand Prix 2026",
+   "round": 10,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9141"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9574"
+    },
+    {
+     "anno": 2025,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9939"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1855.2578,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 79.9132,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 335.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 76.5722,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 11,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 9.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 1.5559,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 4.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.8589,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11330"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 18.705,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9141",
+      "https://api.openf1.org/v1/weather?session_key=9574",
+      "https://api.openf1.org/v1/weather?session_key=9939"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 31.8798,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9141",
+      "https://api.openf1.org/v1/weather?session_key=9574",
+      "https://api.openf1.org/v1/weather?session_key=9939"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/spa-francorchamps.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mclaren.com/racing/formula-1/2025/belgian-grand-prix/the-belgian-gp-briefing-powered-by-google-cloud/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: ala medio-bassa, quella media appare eccessiva anche sul bagnato."
+    },
+    "zoneRettilineo": {
+     "valore": 5,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "ungheria-hungaroring": {
+   "slug": "ungheria-hungaroring",
+   "circuitId": "hungaroring",
+   "grandPrixId": "hungary",
+   "nome": "Formula 1 AWS Hungarian Grand Prix 2026",
+   "round": 11,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9133"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9566"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9928"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 609.7502,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 54.3647,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 332,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 93.7526,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 10,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 3.5573,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.2777,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11338"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 26.8214,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9133",
+      "https://api.openf1.org/v1/weather?session_key=9566",
+      "https://api.openf1.org/v1/weather?session_key=9928"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 41.4975,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9133",
+      "https://api.openf1.org/v1/weather?session_key=9566",
+      "https://api.openf1.org/v1/weather?session_key=9928"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/hungaroring.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mclaren.com/racing/formula-1/2025/hungarian-grand-prix/the-hungarian-gp-briefing-powered-by-google-cloud/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: seconda o terza pista per carico, ala da massimo carico con beam wing ridotta."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "olanda-zandvoort": {
+   "slug": "olanda-zandvoort",
+   "circuitId": "zandvoort",
+   "grandPrixId": "netherlands",
+   "nome": "Formula 1 Heineken Dutch Grand Prix 2026",
+   "round": 12,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9149"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9582"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9920"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 936.3448,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 62.4819,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 318.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 94.8537,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 8,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 7,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.5334,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 3,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.3341,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11349"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 18.5964,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9149",
+      "https://api.openf1.org/v1/weather?session_key=9582",
+      "https://api.openf1.org/v1/weather?session_key=9920"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 28.0353,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9149",
+      "https://api.openf1.org/v1/weather?session_key=9582",
+      "https://api.openf1.org/v1/weather?session_key=9920"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/zandvoort.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://press.pirelli.com/in-the-netherlands-with-the-sprint-format/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2026: carico alto, molto simile a Budapest. GPblog 2025: medio-alto."
+    },
+    "zoneRettilineo": {
+     "valore": 2,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "italia-monza": {
+   "slug": "italia-monza",
+   "circuitId": "monza",
+   "grandPrixId": "italy",
+   "nome": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+   "round": 13,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9157"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9590"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9912"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1159.1787,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 81.6386,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 342.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 70.7108,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 7,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.1307,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.3611,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11357"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 29.8405,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9157",
+      "https://api.openf1.org/v1/weather?session_key=9590",
+      "https://api.openf1.org/v1/weather?session_key=9912"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 44.0849,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9157",
+      "https://api.openf1.org/v1/weather?session_key=9590",
+      "https://api.openf1.org/v1/weather?session_key=9912"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/monza.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "minimo",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2025-italian-grand-prix.4HiHxhtZYqq5rxAql7JwPW"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2025: configurazione col carico piu basso della stagione. Nel 2026 McLaren indica il Messico come piu basso (carico effettivo)."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "spagna-madring": {
+   "slug": "spagna-madring",
+   "circuitId": "madring",
+   "grandPrixId": "spain",
+   "nome": "Formula 1 TAG Heuer Gran Premio de España 2026",
+   "round": 14,
+   "meteoEdizioni": [
+    {
+     "anno": 2026,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=11369"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 867.744,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 61.8707,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 330.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 83.1039,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 13,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 8.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.8357,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 7,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 3.5364,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11365"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 31.0299,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=11369"
+     ],
+     "metodo": "Media della gara 2026 già conclusa: sostituto esplicito dello storico F1 2023–2025 non disponibile.",
+     "anni": [
+      2026
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 53.8963,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=11369"
+     ],
+     "metodo": "Media della gara 2026 già conclusa: sostituto esplicito dello storico F1 2023–2025 non disponibile.",
+     "anni": [
+      2026
+     ]
+    },
+    "tipologia": {
+     "valore": "ibrido",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/madring.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mclaren.com/racing/formula-1/2026/azerbaijan-grand-prix/the-briefing/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2026: a Madrid ha corso con ala convenzionale da alto carico."
+    },
+    "zoneRettilineo": {
+     "valore": 2,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "azerbaigian-baku": {
+   "slug": "azerbaigian-baku",
+   "circuitId": "baku",
+   "grandPrixId": "azerbaijan",
+   "nome": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+   "round": 15,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9070"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9598"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9904"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1953.3676,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 73.1825,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 329,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 72.158,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 12,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 6,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.9097,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 8,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.8311,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11373"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 24.05,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9070",
+      "https://api.openf1.org/v1/weather?session_key=9598",
+      "https://api.openf1.org/v1/weather?session_key=9904"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 36.2706,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9070",
+      "https://api.openf1.org/v1/weather?session_key=9598",
+      "https://api.openf1.org/v1/weather?session_key=9904"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/baku.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/tech/f1-tech-how-baku-unique-layout-could-make-the-weekend-unpredictable"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2025: carico molto basso, di solito ali da Spa. Pirelli 2022: da basso a medio."
+    },
+    "zoneRettilineo": {
+     "valore": 2,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "bahrein-sepang": {
+   "slug": "bahrein-sepang",
+   "circuitId": "sepang",
+   "grandPrixId": "bahrain",
+   "nome": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+   "round": 16,
+   "meteoEdizioni": [
+    {
+     "anno": 2026,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=11731"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 809.3007,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 67.832,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 319,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 73,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 8.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 5.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.8066,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.6314,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11730"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 25.6675,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=11731"
+     ],
+     "metodo": "Media della gara 2026 già conclusa: sostituto esplicito dello storico F1 2023–2025 non disponibile.",
+     "anni": [
+      2026
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 33.585,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=11731"
+     ],
+     "metodo": "Media della gara 2026 già conclusa: sostituto esplicito dello storico F1 2023–2025 non disponibile.",
+     "anni": [
+      2026
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/sepang.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://au.motorsport.com/f1/news/malaysian-gp-renault-engineering-preview/1209506/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. excerpt; anteprima Renault d'epoca: da medio ad alto, simile a Melbourne. Letto: Mercedes 2026, molto carico malgrado i due rettilinei."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-bahrain-grand-prix-2026-sepang-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "singapore-marina-bay": {
+   "slug": "singapore-marina-bay",
+   "circuitId": "marina-bay",
+   "grandPrixId": "singapore",
+   "nome": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+   "round": 17,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9165"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9606"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9896"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 620.5255,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 57.9615,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 308,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 63.9605,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 15.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 2,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 4.1981,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 8,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.8354,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11384"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 29.9387,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9165",
+      "https://api.openf1.org/v1/weather?session_key=9606",
+      "https://api.openf1.org/v1/weather?session_key=9896"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 35.1668,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9165",
+      "https://api.openf1.org/v1/weather?session_key=9606",
+      "https://api.openf1.org/v1/weather?session_key=9896"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/marina-bay.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "massimo",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/red-bull-equation-solving-singapore-gp"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Mekies (Red Bull) 2025: massimo carico. McLaren 2025: parte con la propria ala da massimo carico."
+    },
+    "zoneRettilineo": {
+     "valore": 5,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "usa-austin": {
+   "slug": "usa-austin",
+   "circuitId": "austin",
+   "grandPrixId": "united-states",
+   "nome": "Formula 1 MSC Cruises United States Grand Prix 2026",
+   "round": 18,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9213"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9617"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9888"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 991.0103,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 67.8922,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 333.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 77.3668,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 10,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 7.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.6397,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 5.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.1827,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11392"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 29.2589,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9213",
+      "https://api.openf1.org/v1/weather?session_key=9617",
+      "https://api.openf1.org/v1/weather?session_key=9888"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 44.6053,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9213",
+      "https://api.openf1.org/v1/weather?session_key=9617",
+      "https://api.openf1.org/v1/weather?session_key=9888"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/austin.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/tech/f1-tech-why-the-us-gp-will-be-decisive-for-red-bull-and-mclaren"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2025."
+    },
+    "zoneRettilineo": {
+     "valore": 2,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "messico-citta-del-messico": {
+   "slug": "messico-citta-del-messico",
+   "circuitId": "mexico-city",
+   "grandPrixId": "mexico",
+   "nome": "Formula 1 Gran Premio de la Ciudad de México 2026",
+   "round": 19,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9181"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9625"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9877"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1166.2361,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 56.2245,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 350,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 65.8119,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 12.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 2.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 3.4365,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.7935,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11400"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 24.3309,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9181",
+      "https://api.openf1.org/v1/weather?session_key=9625",
+      "https://api.openf1.org/v1/weather?session_key=9877"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 43.4997,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9181",
+      "https://api.openf1.org/v1/weather?session_key=9625",
+      "https://api.openf1.org/v1/weather?session_key=9877"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/mexico-city.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "massimo",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.the-race.com/formula-1/gary-anderson-how-f1s-big-four-have-dealt-with-mexicos-demands.md"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. CASO SPECIALE: ala da massimo carico ma carico EFFETTIVO molto basso per altitudine (circa -25% secondo The Race; McLaren 2026: circa -20%, nettamente la pista col carico piu basso)."
+    },
+    "zoneRettilineo": {
+     "valore": 3,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "brasile-interlagos": {
+   "slug": "brasile-interlagos",
+   "circuitId": "interlagos",
+   "grandPrixId": "sao-paulo",
+   "nome": "Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026",
+   "round": 20,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9205"
+    },
+    {
+     "anno": 2024,
+     "pioggia": true,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9636"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9869"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 952.8442,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "pienoGasPercentuale": {
+     "valore": 65.3223,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "velocitaMassimaKmh": {
+     "valore": 336.0833,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Massimo della velocità nel giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "velocitaMinimaKmh": {
+     "valore": 83.6685,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Minimo della velocità nel giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "curveLenteMedie": {
+     "valore": 8.4722,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "curveVeloci": {
+     "valore": 1.25,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "energiaFrenata": {
+     "valore": 2.7759,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "frenateForti": {
+     "valore": 4.8889,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.4017,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=9865"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "temperaturaAriaC": {
+     "valore": 19.7869,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9205",
+      "https://api.openf1.org/v1/weather?session_key=9636",
+      "https://api.openf1.org/v1/weather?session_key=9869"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 33.967,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9205",
+      "https://api.openf1.org/v1/weather?session_key=9636",
+      "https://api.openf1.org/v1/weather?session_key=9869"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/interlagos.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/tech/f1-tech-preview-why-it-is-difficult-to-be-fast-at-interlagos.html"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2023: gli ingegneri scelgono sempre alto carico, ma Ferrari e McLaren avevano ali da medio carico; McLaren 2025 ala da medio carico in Brasile. Incerto fra medio e alto."
+    },
+    "zoneRettilineo": {
+     "valore": 2,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "usa-las-vegas": {
+   "slug": "usa-las-vegas",
+   "circuitId": "las-vegas",
+   "grandPrixId": "las-vegas",
+   "nome": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+   "round": 21,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9189"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9644"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9858"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1707.1568,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 77.4458,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 345.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 90.9402,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 7,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.2686,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.6116,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11416"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 17.39,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9189",
+      "https://api.openf1.org/v1/weather?session_key=9644",
+      "https://api.openf1.org/v1/weather?session_key=9858"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 17.5901,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9189",
+      "https://api.openf1.org/v1/weather?session_key=9644",
+      "https://api.openf1.org/v1/weather?session_key=9858"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/las-vegas.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/news/pirelli-isola-preview-on-las-vegas-gp-2023-low-temperatures-and-asphalt.html"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Isola (Pirelli) 2023: assetto da basso carico."
+    },
+    "zoneRettilineo": {
+     "valore": 3,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "qatar-lusail": {
+   "slug": "qatar-lusail",
+   "circuitId": "lusail",
+   "grandPrixId": "qatar",
+   "nome": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+   "round": 22,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9221"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9655"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9850"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 989.9303,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 73.4363,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 326,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 98.5103,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 6,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 9,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 1.7815,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 4,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.8373,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11424"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 24.0473,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9221",
+      "https://api.openf1.org/v1/weather?session_key=9655",
+      "https://api.openf1.org/v1/weather?session_key=9850"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 28.8274,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9221",
+      "https://api.openf1.org/v1/weather?session_key=9655",
+      "https://api.openf1.org/v1/weather?session_key=9850"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/lusail.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mercedesamgf1.com/news/what-can-we-expect-from-the-losail-international-circuit"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Mercedes 2021: curve veloci, carico elevato, fra le piste piu sensibili al carico."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "abu-dhabi-yas-marina": {
+   "slug": "abu-dhabi-yas-marina",
+   "circuitId": "yas-marina",
+   "grandPrixId": "abu-dhabi",
+   "nome": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+   "round": 23,
+   "meteoEdizioni": [
+    {
+     "anno": 2023,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9197"
+    },
+    {
+     "anno": 2024,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9662"
+    },
+    {
+     "anno": 2025,
+     "pioggia": false,
+     "fonte": "https://api.openf1.org/v1/weather?session_key=9839"
+    }
+   ],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1005.8358,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica.",
+     "stagioneMisura": 2026
+    },
+    "pienoGasPercentuale": {
+     "valore": 72.7981,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMassimaKmh": {
+     "valore": 325.5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Massimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "velocitaMinimaKmh": {
+     "valore": 69.5001,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Minimo della velocità nel giro.",
+     "stagioneMisura": 2026
+    },
+    "curveLenteMedie": {
+     "valore": 8,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "curveVeloci": {
+     "valore": 5,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda.",
+     "stagioneMisura": 2026
+    },
+    "energiaFrenata": {
+     "valore": 2.5468,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro.",
+     "stagioneMisura": 2026
+    },
+    "frenateForti": {
+     "valore": 6,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h.",
+     "stagioneMisura": 2026
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.3306,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=11432"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km.",
+     "stagioneMisura": 2026
+    },
+    "temperaturaAriaC": {
+     "valore": 26.4777,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9197",
+      "https://api.openf1.org/v1/weather?session_key=9662",
+      "https://api.openf1.org/v1/weather?session_key=9839"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 30.9307,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=9197",
+      "https://api.openf1.org/v1/weather?session_key=9662",
+      "https://api.openf1.org/v1/weather?session_key=9839"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://raw.githubusercontent.com/f1db/f1db/v2026.17.0/src/data/circuits/yas-marina.yml"
+     ],
+     "metodo": "Classificazione del tracciato; ibridi separati dai cittadini."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/tech/tech-preview-red-bull-and-mclaren-with-unusual-wing-choice-for-friday-s-f.html"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2024; McLaren 2025 concorda. GPblog 2023: medio-alto."
+    },
+    "zoneRettilineo": {
+     "valore": 4,
+     "stato": "documentato",
+     "fonti": [
+      "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero"
+     ],
+     "metodo": "Zone Straight Mode autorizzate dalla FIA nel GP 2026."
+    }
+   }
+  },
+  "bahrein-sakhir": {
+   "slug": "bahrein-sakhir",
+   "circuitId": "bahrain",
+   "grandPrixId": null,
+   "nome": "Bahrain International Circuit, Sakhir",
+   "round": null,
+   "meteoEdizioni": [],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1076.5526,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "pienoGasPercentuale": {
+     "valore": 65.1851,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "velocitaMassimaKmh": {
+     "valore": 315.0833,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Massimo della velocità nel giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "velocitaMinimaKmh": {
+     "valore": 65.2269,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Minimo della velocità nel giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "curveLenteMedie": {
+     "valore": 8.4722,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "curveVeloci": {
+     "valore": 4.25,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "energiaFrenata": {
+     "valore": 3.15,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "frenateForti": {
+     "valore": 6.8889,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "cambiDirezionePerKm": {
+     "valore": 1.4824,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10010"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "temperaturaAriaC": {
+     "valore": 24.2373,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=7953",
+      "https://api.openf1.org/v1/weather?session_key=9472",
+      "https://api.openf1.org/v1/weather?session_key=10014"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 28.845,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=7953",
+      "https://api.openf1.org/v1/weather?session_key=9472",
+      "https://api.openf1.org/v1/weather?session_key=10014"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "permanente",
+     "stato": "documentato",
+     "fonti": [
+      "https://github.com/f1db/f1db/blob/main/src/data/circuits/bahrain.yml"
+     ],
+     "metodo": "Classificazione del tracciato F1DB."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-alto",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.gpblog.com/en/news/262062/technical-preview-how-teams-will-tackle-bahrain.html"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. GPblog 2024."
+    }
+   }
+  },
+  "arabia-saudita-jeddah": {
+   "slug": "arabia-saudita-jeddah",
+   "circuitId": "jeddah",
+   "grandPrixId": "saudi-arabia",
+   "nome": "Jeddah Corniche Circuit",
+   "round": null,
+   "meteoEdizioni": [],
+   "campi": {
+    "trattoPienoGasM": {
+     "valore": 1083.4009,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Tratto continuo più lungo con acceleratore ≥95% nel giro di qualifica. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "pienoGasPercentuale": {
+     "valore": 78.1023,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Quota di distanza del giro con acceleratore ≥95%. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "velocitaMassimaKmh": {
+     "valore": 338.0833,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Massimo della velocità nel giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "velocitaMinimaKmh": {
+     "valore": 86.6131,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Minimo della velocità nel giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "curveLenteMedie": {
+     "valore": 9.4722,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse sotto 210 km/h alla corda. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "curveVeloci": {
+     "valore": 13.25,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Curve oltre 1 g laterale e 10 gradi, percorse oltre 210 km/h alla corda. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "energiaFrenata": {
+     "valore": 2.2352,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Somma delle riduzioni di v²/2 in frenata, divisa per i km del giro. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "frenateForti": {
+     "valore": 4.8889,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Decelerazioni continue che tolgono almeno 80 km/h. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "cambiDirezionePerKm": {
+     "valore": 2.6093,
+     "stato": "stimato",
+     "fonti": [
+      "https://api.openf1.org/v1/laps?session_key=10018"
+     ],
+     "metodo": "Alternanze destra/sinistra con raggio sotto 400 m, per km. Giro 2025 riportato al livello 2026 con lo scarto medio delle piste comuni.",
+     "stagioneMisura": 2025
+    },
+    "temperaturaAriaC": {
+     "valore": 27.0347,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=7779",
+      "https://api.openf1.org/v1/weather?session_key=9480",
+      "https://api.openf1.org/v1/weather?session_key=10022"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "temperaturaAsfaltoC": {
+     "valore": 33.7353,
+     "stato": "derivato",
+     "fonti": [
+      "https://api.openf1.org/v1/weather?session_key=7779",
+      "https://api.openf1.org/v1/weather?session_key=9480",
+      "https://api.openf1.org/v1/weather?session_key=10022"
+     ],
+     "metodo": "Media delle medie di gara 2023–2025; uguale peso per edizione.",
+     "anni": [
+      2023,
+      2024,
+      2025
+     ]
+    },
+    "tipologia": {
+     "valore": "cittadino",
+     "stato": "documentato",
+     "fonti": [
+      "https://github.com/f1db/f1db/blob/main/src/data/circuits/jeddah.yml"
+     ],
+     "metodo": "Classificazione del tracciato F1DB."
+    },
+    "caricoAerodinamico": {
+     "valore": "medio-basso",
+     "stato": "documentato",
+     "fonti": [
+      "https://www.mclaren.com/racing/formula-1/2025/saudi-arabian-grand-prix/the-saudi-arabian-gp-briefing-powered-by-google-cloud/"
+     ],
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: tra le ali da medio e basso carico, piu vicino al basso."
+    }
+   }
+  }
+ }
+}

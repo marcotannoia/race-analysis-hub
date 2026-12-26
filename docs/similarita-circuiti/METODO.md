@@ -1,5 +1,7 @@
 # Somiglianza tra circuiti — versione 2
 
+> Dal 26 dicembre 2026 le previsioni usano la [versione 3](METODO-V3.md). Questa resta nel database.
+
 **Stato al 29 ottobre 2026:** 23 circuiti, 22 criteri compilati per circuito, 506 valori e 253 confronti tra coppie. Le approssimazioni sono quelle autorizzate dall'utente; fonti, formule e qualità restano visibili per ogni campo. La richiesta di accelerazione è stata rimossa da tutte le schede.
 
 ## Formula e percentuali

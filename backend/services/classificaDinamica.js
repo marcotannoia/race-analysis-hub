@@ -5,7 +5,9 @@ let meteoGareBase = require("../data/meteo-gare-2026.json");
 // Aggiornamento a runtime (dashboard admin) senza riavviare il server.
 function impostaMeteoGare(dati) { if (Array.isArray(dati?.edizioni)) meteoGareBase = dati; return meteoGareBase; }
 const meteoGareCorrenti = () => meteoGareBase;
-const { CRITERI, confrontaCircuiti } = require("./similaritaCircuiti");
+const { CRITERI: CRITERI_V2 } = require("./similaritaCircuiti");
+const catalogoSomiglianzaBase = require("../data/similarita-circuiti-v3.json");
+const { VERSIONE: VERSIONE_SOMIGLIANZA, CRITERI, confrontaCircuiti } = require("./similaritaCircuitiV3");
 const { regolare } = require("./overallSemantici");
 const { testiPrevisione } = require("../i18n/previsioni");
 const { valoreLocalizzato } = require("../i18n/lingue");
@@ -26,7 +28,7 @@ const TOTALE_PESI = Object.values(PESI_DINAMICI).reduce((s, p) => s + p, 0);
 const SOGLIA_PIOGGIA = 50;
 // Peso del meteo attuale nella somiglianza di un'edizione: un criterio su 23 con
 // tempo asciutto, metà della somiglianza quando la pioggia è riconosciuta.
-const PESO_METEO_ASCIUTTO = 1 / (CRITERI.length + 1);
+const PESO_METEO_ASCIUTTO = 1 / (CRITERI_V2.length + 1);
 const PESO_METEO_BAGNATO = 0.5;
 // Storico sul circuito: peso per anno di distanza.
 const DECADIMENTO_ANNO = 0.6;
@@ -113,16 +115,18 @@ function media(campioni) {
   return peso ? validi.reduce((s, c) => s + c.valore * c.peso, 0) / peso : null;
 }
 
-function creaContesto({ gara, gp, campioni, catalogo, meteo, meteoGare }) {
+function creaContesto({ gara, gp, campioni, catalogo, catalogoSomiglianza, meteo, meteoGare }) {
   // Esito osservato della singola gara (OpenF1); in mancanza, storico del catalogo circuiti.
   const esitiGare = new Map((meteoGare?.edizioni || []).map(e => [e.raceId, e.pioggia]));
   const perCircuito = new Map(Object.values(catalogo.circuiti).map(c => [c.circuitId, c]));
   const corrente = catalogo.circuiti[gara.slug] || perCircuito.get(gp.circuitId);
   const scenario = scenarioMeteo(meteo);
   const confronti = new Map();
-  for (const c of perCircuito.values()) {
-    if (!corrente || c.circuitId === corrente.circuitId) continue;
-    const confronto = confrontaCircuiti(corrente, c);
+  const circuitiSomiglianza = Object.values(catalogoSomiglianza.circuiti);
+  const target = circuitiSomiglianza.find(c => c.circuitId === (corrente?.circuitId ?? gp.circuitId));
+  for (const c of circuitiSomiglianza) {
+    if (!target || c.circuitId === target.circuitId) continue;
+    const confronto = confrontaCircuiti(target, c);
     if (confronto.utilizzabileInPrevisione) confronti.set(c.circuitId, { circuito: c, ...confronto });
   }
   const gare = new Map(campioni.gare.map(g => [g.id, g]));
@@ -367,12 +371,12 @@ function confidenza(campioni) {
 }
 
 function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisiScuderie = [], lingua = "it", meteo = null,
-  datiLiveFia = null, catalogo = catalogoBase, meteoGare = meteoGareCorrenti(), qualifica = null }) {
+  datiLiveFia = null, catalogo = catalogoBase, catalogoSomiglianza = catalogoSomiglianzaBase, meteoGare = meteoGareCorrenti(), qualifica = null }) {
   const testi = testiPrevisione(lingua);
   const campioni = require("./runtimeF1db").campioniCorrenti(require("../data/campioni-previsionali-2026.json"));
   const gp = campioni.gare.find(g => g.year === gara.stagione && g.round === gara.ordineCalendario);
   if (!gp) throw new Error(`Scenario previsionale non disponibile: ${gara.slug}`);
-  const ctx = creaContesto({ gara, gp, campioni, catalogo, meteo, meteoGare });
+  const ctx = creaContesto({ gara, gp, campioni, catalogo, catalogoSomiglianza, meteo, meteoGare });
   const analisi = new Map(analisiPiloti.map(a => [a.pilota.slug, a]));
   const analisiTeam = new Map(analisiScuderie.map(a => [a.scuderia?.slug, a]));
   const squadre = new Map(scuderie.map(s => [s.slug, s]));
@@ -460,8 +464,8 @@ function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisi
     fase: indiciQualifica ? "post_qualifica" : "pre_qualifica",
     qualifica: indiciQualifica ? { disponibile: true, fonte: qualifica.fonte, aggiornatoIl: qualifica.aggiornatoIl,
       pesoPercentuale: PESO_QUALIFICA } : { disponibile: false, fonte: null, aggiornatoIl: null, pesoPercentuale: 0 },
-    circuitiSimili: confronti.filter(c => c.round < gp.round).slice(0, 2),
-    confrontoCircuiti: { metodo: "similarita-multicriterio-v2",
+    circuitiSimili: confronti.filter(c => c.round !== null && c.round < gp.round).slice(0, 2),
+    confrontoCircuiti: { metodo: VERSIONE_SOMIGLIANZA,
       pesoInClassificaPercentuale: PESI_DINAMICI.compatibilitaVetturaCircuito + PESI_DINAMICI.compatibilitaPilotaCircuito, criteri: CRITERI.map(c => ({ chiave: c.chiave, nome: c.nome,
       pesoPercentuale: arrotonda(c.pesoPercentuale, 4) })), confronti },
     pesi: [...Object.entries(PESI_DINAMICI).map(([k, p]) => [k, arrotonda(p * 100 / TOTALE_PESI * (indiciQualifica ? 1 - PESO_QUALIFICA / 100 : 1))]),

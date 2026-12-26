@@ -23,7 +23,7 @@ function creaClassificaCalibrata({ gara, piloti, scuderie, analisiPiloti, lingua
   const numerosita = new Map(Object.entries(campioni.numerosita).map(([id,n])=>[Number(id),n]));
   const testi = testiPrevisione(lingua);
   const confrontiCircuiti = gara.stagione === 2026
-    ? require("./similaritaCircuiti").confrontaCalendario(gara.slug) : [];
+    ? require("./similaritaCircuitiV3").confrontaCalendario(gara.slug) : [];
   const gp = campioni.gare.find((g) => g.year === gara.stagione && g.round === gara.ordineCalendario);
   if (!gp) throw new Error(`Scenario previsionale non disponibile: ${gara.slug}`);
   const analisi = new Map(analisiPiloti.map((a) => [a.pilota.slug, a]));
@@ -61,7 +61,7 @@ function creaClassificaCalibrata({ gara, piloti, scuderie, analisiPiloti, lingua
   const nomiPasso = { it: 'Passo recente da giri filtrati', en: 'Recent pace from filtered laps', fr: 'Rythme récent sur tours filtrés', pt: 'Ritmo recente de voltas filtradas', es: 'Ritmo reciente de vueltas filtradas', de: 'Aktuelles Tempo aus gefilterten Runden' };
   const nomiTeam = {it:'Forma recente scuderia',en:'Recent team form',fr:'Forme récente de l’équipe',pt:'Forma recente da equipa',es:'Forma reciente del equipo',de:'Aktuelle Teamform'};
   const nomeFattore = chiave => usaRecente && chiave === 'andamentoScuderiaRecente' ? nomiTeam[lingua] : usaRecente && chiave === 'passoGaraRecente' ? nomiPasso[lingua] : testi.fattori[chiave];
-  const circuitiSimili = confrontiCircuiti.filter(c => c.utilizzabileInPrevisione && c.round < gp.round).slice(0, 2);
+  const circuitiSimili = confrontiCircuiti.filter(c => c.utilizzabileInPrevisione && c.round !== null && c.round < gp.round).slice(0, 2);
   const {valutaRisultatiSimili} = require('./similaritaCircuiti');
   const ordine = ordinaFattori(fattoriInput, vettorePesi);
   const classifica = ordine.map((p) => {
@@ -101,7 +101,7 @@ function creaClassificaCalibrata({ gara, piloti, scuderie, analisiPiloti, lingua
     calcolatoIl: new Date(dataAggiornamento).toISOString(), gara: { slug: gara.slug, nome: valoreLocalizzato(gara, "nome", lingua),
     circuito: valoreLocalizzato(gara, "circuito", lingua) }, modello: metodo.versione, meteo,
     circuitiSimili,
-    confrontoCircuiti: { metodo: "similarita-multicriterio-v2", pesoInClassificaPercentuale: 0, confronti: confrontiCircuiti },
+    confrontoCircuiti: { metodo: require("./similaritaCircuitiV3").VERSIONE, pesoInClassificaPercentuale: 0, confronti: confrontiCircuiti },
     pesi: CHIAVI_API.map((chiave) => ({ chiave, nome: nomeFattore(chiave), pesoPercentuale: pesi[chiave] || 0 })),
     calibrazione: { stato: metodo.stato, combinazioniEsaminate: metodo.ricerca.combinazioni,
       ultimoRoundTraining: metodo.aggiornamentoInput?.ultimoRoundTraining ?? metodo.aggiornamentoCorpus?.ultimoRoundTraining ?? campioni.ultimoRoundIncluso,

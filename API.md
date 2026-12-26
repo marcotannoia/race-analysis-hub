@@ -183,6 +183,9 @@ applies it to the current car; seasons before 2026 count 15% per year. Car resul
 are weighted by recency (half-life of four GPs) and circuit history is drawn
 towards the driver estimate when editions are few.
 
+Since December 26, 2026 circuit similarity is `similarita-tecnica-v3`: `confrontoCircuiti.dettagli`
+has 14 weighted criteria in nine groups and `confronti` also includes Sakhir and Jeddah, with `round: null`.
+
 The response contains `fase` (`pre_qualifica` or `post_qualifica`) and `qualifica`
 (`disponibile`, `fonte`, `aggiornatoIl`, `pesoPercentuale`). After qualifying, the
 `qualificaGp` factor weighs 50% and the other factors are scaled proportionally;

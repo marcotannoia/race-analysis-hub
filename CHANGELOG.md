@@ -1,5 +1,19 @@
 # Changelog
 
+## Circuit similarity v3 — 2026-12-26
+
+- Replace the 22 equally weighted criteria with `similarita-tecnica-v3`: 14 criteria in nine weighted
+  groups (straights and overtaking zones 20, top speed 8, slow/medium corners 10, fast corners 10,
+  downforce 20, braking and traction 20, direction changes 10, temperatures 10, track type 2; scaled
+  from 110 to 100). Telemetry is measured with one method on every track.
+- Remove rain, humidity, wind, race distance and altitude from the score.
+- Add Sakhir and Jeddah. Portimão and Istanbul are missing: no public telemetry.
+- Declared similar/opposite pairs ordered correctly 66% → 89%. The 2026 final-ranking backtest is
+  unchanged (regular-finisher error 2.03 → 2.02, winners 5 → 4 of 22, within noise).
+- `confrontoCircuiti.metodo` is now `similarita-tecnica-v3`, `dettagli` has 14 items and `confronti`
+  up to 24. Database profiles remain on v2.
+- Method, sources and limits: `docs/similarita-circuiti/METODO-V3.md`.
+
 ## Race archive, tyre-set ratings and 2027 outlook — 2026-12-26
 
 - Add per-driver ratings for every 2023–2026 race on the 2027 circuits plus the whole 2026
