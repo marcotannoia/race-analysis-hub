@@ -40,6 +40,14 @@ Dati per pilota di ogni gara dal 2023 sui circuiti del calendario 2027, più l'i
   osservazioni convenzionali, come negli overall pubblicati. `basis` distingue
   `storico_circuito_e_stagione` da `solo_stagione`.
 
+## API v2 (sola lettura)
+
+- `/api/v2/prospetto`: tutti i circuiti 2027, in ordine di gara e poi di overall. Filtri `anno`,
+  `circuito`, `pilota`, `scuderia`; esempio `/api/v2/prospetto?circuito=monza`.
+- `/api/v2/stint-gomme` e `/api/v2/mescole`: solo il circuito del GP attuale.
+
+Massimo 100 righe per pagina: le 528 del prospetto si leggono con `limit` e `offset`.
+
 ## Limiti
 
 - Il degrado è relativo agli altri e non misura l'usura fisica: carburante, assetto e gestione

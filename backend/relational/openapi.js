@@ -1,12 +1,23 @@
 const risorse=Object.keys(require('./risorse'));
 const originale=require('../docs/openapi');
+const SCHEMI={valutazioni:'Valutazione',prospetto:'Prospetto'};
+const indice={type:['number','null'],minimum:0,maximum:100};
+const Prospetto={type:'object',description:'Indice atteso di un pilota su un circuito della stagione nuova, dai dati osservati. Non è un risultato né una probabilità.',
+  required:['anno','round','circuito_id','pilota_slug','scuderia_slug','overall','base'],properties:{
+    anno:{type:'integer'},round:{type:'integer'},circuito_id:{type:'string'},gara:{type:'string'},data:{type:'string',format:'date'},
+    pilota_slug:{type:'string'},pilota:{type:'string'},scuderia_slug:{type:'string'},
+    overall:{...indice,description:'Media pesata: risultato 40, qualifica 25, passo 25, gomme 10; pesi rinormalizzati sui dati presenti.'},
+    risultato:indice,qualifica:indice,passo:indice,gestione_gomme:indice,completamento:indice,affidabilita:indice,
+    copertura_pesi:{type:'integer',minimum:0,maximum:100},gare_circuito:{type:'integer',minimum:0,description:'Gare del pilota su questo circuito dal 2023.'},
+    base:{type:'string',enum:['storico_circuito_e_stagione','solo_stagione','dati_insufficienti']},
+    dettagli:{type:'object'},metodo:{type:'string'},calcolato_il:{type:'string',format:'date-time'},fonti:{type:'array',items:{type:'string',format:'uri'}}}};
 module.exports={openapi:'3.1.0',servers:[{url:'/'}],security:[],info:{title:'Race Analysis Hub — API relazionale',version:'2.0.0',license:require('../docs/openapi').info.license,
-  description:'Valutazioni numeriche da 0 a 100; null significa dati insufficienti. Le risorse GP sono limitate al GP attuale; i risultati includono le sue edizioni precedenti. Le risposte sono paginate, massimo 100 righe. I punteggi descrittivi non sono probabilità.'},
+  description:'Valutazioni numeriche da 0 a 100; null significa dati insufficienti. Le risorse GP sono limitate al GP attuale; i risultati includono le sue edizioni precedenti. Il prospetto copre invece tutti i circuiti della stagione nuova. Le risposte sono paginate, massimo 100 righe. I punteggi descrittivi non sono probabilità.'},
   paths:Object.fromEntries(risorse.map(r=>[`/api/v2/${r}`,{get:{operationId:`elenca_${r}_v2`,summary:`Elenco ${r}`,parameters:[
     {name:'limit',in:'query',schema:{type:'integer',minimum:1,maximum:100,default:100}},
     {name:'offset',in:'query',schema:{type:'integer',minimum:0,maximum:1000000,default:0}},
     ...require('./risorse')[r].filtri.map(name=>({name,in:'query',schema:{type:'string'}}))
-  ],responses:{200:{description:'Pagina di risultati',content:{'application/json':{schema:{type:'object',required:['dati','paginazione'],properties:{dati:{type:'array',items:r==='valutazioni'?{$ref:'#/components/schemas/Valutazione'}:{type:'object'}},paginazione:{type:'object'}}}}}},400:{description:'Parametri non validi'},503:{description:'Database non disponibile'}}}}])),
+  ],responses:{200:{description:'Pagina di risultati',content:{'application/json':{schema:{type:'object',required:['dati','paginazione'],properties:{dati:{type:'array',items:SCHEMI[r]?{$ref:`#/components/schemas/${SCHEMI[r]}`}:{type:'object'}},paginazione:{type:'object'}}}}}},400:{description:'Parametri non validi'},503:{description:'Database non disponibile'}}}}])),
   components:{schemas:{Valutazione:{type:'object',required:['analisi_id','anno','metrica','valore','campione','stato'],properties:{
     analisi_id:{type:'string'},anno:{type:'integer'},metrica:{type:'string'},
     valore:{type:'number',nullable:true,minimum:0,maximum:100},campione:{type:'integer',minimum:0},
@@ -18,6 +29,7 @@ const documento=module.exports;
 const valutazione=documento.components.schemas.Valutazione;
 documento.components=structuredClone(originale.components);
 documento.components.schemas.Valutazione=valutazione;
+documento.components.schemas.Prospetto=Prospetto;
 documento.components.schemas.Valutazione.properties.valore={type:['number','null'],minimum:0,maximum:100};
 const base=documento.components.schemas.AnalisiBase;
 // Testi editoriali preservati, affidabilità meccanica numerica nella v2.

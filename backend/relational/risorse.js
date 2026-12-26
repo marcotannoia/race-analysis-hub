@@ -9,5 +9,7 @@ module.exports = {
   metriche: { tabella: 'f1_metriche', filtri: [] },
   'stint-gomme': { tabella: 'f1_stint_gomme', filtri: ['anno', 'pilota', 'mescola'] },
   mescole: { tabella: 'f1_mescole', filtri: ['anno', 'sessione', 'mescola'] },
+  // Unica lista non legata al GP attuale: copre tutti i circuiti della stagione nuova.
+  prospetto: { tabella: 'f1_prospetto', filtri: ['anno', 'circuito', 'pilota', 'scuderia'] },
   valutazioni: { tabella: 'f1_valutazioni', filtri: ['anno', 'metrica', 'gara', 'pilota', 'scuderia'] },
 };

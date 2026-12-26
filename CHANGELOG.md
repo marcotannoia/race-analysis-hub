@@ -10,6 +10,8 @@
   Interlagos 2023), and OpenF1 stint boundaries are now aligned to official pit stops.
 - Recompute the published 2026 pace and tyre scores and the season-level scores up to round 23.
 - Add read-only API v2 lists `stint-gomme` and `mescole` for the current circuit.
+- Add the read-only API v2 list `prospetto`: every 2027 driver on every 2027 circuit,
+  filterable by `anno`, `circuito`, `pilota` and `scuderia`.
 - Method, sources and limits: `docs/archivio-stagioni-2027.md`.
 
 ## Forecast model v2, overall v2 and Saturday qualifying — 2026-11-12 (API contract 1.16.0)

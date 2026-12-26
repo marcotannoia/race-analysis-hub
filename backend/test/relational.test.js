@@ -104,6 +104,19 @@ test('le risorse GP applicano il contesto corrente prima della paginazione',asyn
   }
 });
 
+test('il prospetto copre tutti i circuiti, filtra con parametri e ha uno schema',async()=>{
+  const {leggiCatalogo}=require('../relational/letturaCatalogo');
+  let sql,valori;
+  const db={query:async(q,v)=>{sql=q;valori=v;return {rows:[]};}};
+  await leggiCatalogo('f1_prospetto',{anno:'eq.2027',circuito:'eq.monza',pilota:'eq.leclerc',scuderia:'eq.ferrari',limit:'22',offset:'0'},db);
+  assert.doesNotMatch(sql,/state='attuale'/);
+  assert.deepEqual(valori,['2027','monza','leclerc','ferrari',22,0]);
+  await assert.rejects(leggiCatalogo('f1_prospetto',{overall_score:'eq.1'},db));
+  const get=require('../relational/openapi').paths['/api/v2/prospetto'].get;
+  assert.deepEqual(get.parameters.map(p=>p.name),['limit','offset','anno','circuito','pilota','scuderia']);
+  assert.equal(get.responses[200].content['application/json'].schema.properties.dati.items.$ref,'#/components/schemas/Prospetto');
+});
+
 test('gli URL diretti bloccano altri GP e seguono il cambio del GP corrente',async(t)=>{
   const {Gara}=require('../repositories/modelli');
   const originale=Gara.findOne;

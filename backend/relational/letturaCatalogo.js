@@ -25,6 +25,11 @@ async function leggiCatalogo(tabella,p,db=database()){
   f1_mescole:{from:'ratings.compound_performance t join f1db.race r on r.id=t.race_id left join ratings.tyre_nomination n on n.race_id=t.race_id and n.compound=t.compound',
     select:"jsonb_build_object('gara_id',r.id,'anno',r.year,'round',r.round,'circuito_id',r.circuit_id,'sessione',t.session_type,'mescola',t.compound,'codice_pirelli',t.pirelli_code,'piloti',t.drivers,'set',t.sets_used,'giri',t.laps,'stint_massimo',t.longest_stint,'overall_durata',t.duration_score,'overall_prestazione',t.performance_score,'overall',t.overall_score,'campione',t.rated_sample,'fonte_nomina',n.source_url)",
     order:'r.year desc,r.round desc,t.session_type,t.compound',filtri:{anno:'r.year',sessione:'t.session_type',mescola:'t.compound'}},
+  // Indici attesi, non risultati: ordinati per gara e poi per overall, come una griglia.
+  f1_prospetto:{from:`ratings.driver_circuit_outlook t join catalog.season_calendar c on c.season=t.season and c.circuit_id=t.circuit_id
+      join catalog.season_lineup l on l.season=t.season and l.driver_id=t.driver_id join catalog.driver d on d.id=t.driver_id join catalog.team s on s.id=l.team_id`,
+    select:"jsonb_build_object('anno',t.season,'round',c.round,'circuito_id',t.circuit_id,'gara',c.name,'data',c.race_date,'pilota_slug',d.slug,'pilota',d.name,'scuderia_slug',s.slug,'overall',t.overall_score,'risultato',t.race_score,'qualifica',t.qualifying_score,'passo',t.race_pace_score,'gestione_gomme',t.tyre_management_score,'completamento',t.completion_score,'affidabilita',t.reliability_score,'copertura_pesi',t.weight_coverage,'gare_circuito',t.history_races,'base',t.basis,'dettagli',t.details,'metodo',t.method_version,'calcolato_il',t.calculated_at,'fonti',jsonb_build_array(c.source_url,l.source_url))",
+    order:'t.season desc,c.round,t.overall_score desc nulls last,d.slug',filtri:{anno:'t.season',circuito:'t.circuit_id',pilota:'d.slug',scuderia:'s.slug'}},
   f1_importazioni:{from:'editorial.source_document t',select:"jsonb_build_object('id',t.mongo_id)",order:'t.imported_at desc',filtri:{}},
  };
  if(tabella==='f1_valutazioni'){
