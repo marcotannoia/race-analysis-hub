@@ -17,8 +17,8 @@
   against the published archive: 84 races, about 76,000 values, four differ by 0.1.
 - Return `null` instead of zero when a driver has no data on a track. Add the sample next to the safety car rate.
 - Name past Grands Prix in all six languages and check the app texts in `npm run verify-translations`.
-- Add `app.survey_vote` and `app.device` (migration `20261227100000`, not yet applied to production). Until
-  then those routes answer `503 FUNZIONE_NON_ATTIVA`. Push delivery also needs the `APNS_*` variables.
+- Add `app.survey_vote` and `app.device` (migration `20261227100000`). Without them the survey and device
+  routes answer `503 FUNZIONE_NON_ATTIVA`. Push delivery also needs the `APNS_*` variables.
 
 ## Monaco qualifying weight and weekend engine — 2026-12-26
 

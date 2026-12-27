@@ -130,3 +130,6 @@ pubblicato è registrata separatamente in `VERIFICA-AUTOMAZIONE-PUBBLICA.json`.
 La migrazione `20261018213023_automatic_gp_state.sql` crea la tabella privata di
 stato, con RLS e accesso anonimo negato. I monitor FIA aggiornano atomicamente
 solo i propri campi del rapporto, così penalità e componenti non si sovrascrivono.
+
+Un push su `master` pubblica il server su Render e applica in produzione le migrazioni nuove di
+`supabase/migrations`, tramite il collegamento tra Supabase e GitHub.
