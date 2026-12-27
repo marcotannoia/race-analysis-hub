@@ -5,9 +5,9 @@ const PUNTI = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1], PUNTI_SPRINT = [8, 7, 6, 5, 4
 const arrotonda = (x, n = 2) => Number(x.toFixed(n));
 const mediana = (v) => { if (!v.length) return null; const o = [...v].sort((a, b) => a - b), m = o.length >> 1; return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2; };
 
-// Posizioni perse in gara per una penalità in griglia; "fondo" vale i posti fino all'ultima fila.
+// Posizioni perse in gara per una penalità in griglia; "fondo" vale i posti fino all'ultima fila, i box un posto in più.
 function costoPenalita(p, posizione, n) {
-  const posti = p.fondo ? Math.max(0, n - posizione) : Math.min(p.posti || 0, Math.max(0, n - posizione));
+  const posti = p.box ? n - posizione + 1 : p.fondo ? Math.max(0, n - posizione) : Math.min(p.posti || 0, Math.max(0, n - posizione));
   return arrotonda(posti * C.penalita.posizioniPerPosto);
 }
 // Sposta ogni pilota di un numero intero di posizioni; a parità chi perde posti resta dietro, chi ne guadagna passa davanti.

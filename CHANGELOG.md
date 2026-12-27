@@ -6,6 +6,13 @@
   2027 use the 2027 entrants and teams, points from 2027 races only, and the next Grand Prix. Without `anno`
   the answers do not change. An unknown season returns 404 with `STAGIONE_NON_DISPONIBILE`.
 - Fix the public cache: a request interrupted by the client no longer blocks that address for everyone.
+- Check for new post-race data by date instead of scanning the 70 MB archive every 30 seconds, and never make
+  pages wait for that check: every API request used to stop for 4–6 seconds.
+- Add `/sessioni/{round}/{sessione}` with the classification of every finished session of the weekend, read from
+  OpenF1 on request and never written to the database.
+- Delete survey answers automatically when the next survey opens, and close the past wrapped with them.
+- Accept a pit lane start (`box`) in the simulator.
+- Apply the short public cache to dynamic routes with path parameters too.
 
 ## App functions in API v2 — 2026-12-27
 

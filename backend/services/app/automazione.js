@@ -25,6 +25,7 @@ async function importaRisultati(client, anno, { versione: precedente, verificate
   return { versione, fonte: `https://github.com/f1db/f1db/releases/tag/${release.tag_name}`, verificate: Object.fromEntries(pronte.map((g) => [g.round, g.impronta])), inAttesa: esito.problemi };
 }
 const predefinite = { prevedi: prevediInProcesso, sessioni: (anno) => leggiJson(`${OPENF1}/sessions?year=${anno}`), notizie: web.cercaNotizie, fia: (o) => require('./penalitaDocumentiFia').cercaFia(o), importa: importaRisultati, misura: misuraInProcesso, salvaMisura: (client, m) => require('./gareMisurate').salva(client, m), invia: notifiche.inviaNuovi,
+  pulisciVoti: sond.pulisciVoti,
   iscritti: (gp, viste, sessioni) => require('./sostituzioni').leggiIscritti(gp, viste, { sessioni }),
   risultatiPresenti: async (client, anno, round) => (await client.query("select 1 from f1db.race r join f1db.race_data d on d.race_id=r.id and d.type='RACE_RESULT' where r.year=$1 and r.round=$2 limit 1", [anno, round])).rows.length > 0,
   cognomi: async () => { const a = await dati.anagrafica(); return iscritti.attuali().map((x) => ({ slug: x.slug, cognome: a.piloti.get(x.id)?.cognome ?? x.nome?.split(' ').at(-1) ?? x.slug })); } };
@@ -110,6 +111,8 @@ async function seguiGp(s, gp, ctx) {
   if (cercato || (riprovabile && (!s.classifica.length || viste > s.sessioniViste))) await prova('previsione', () => aggiornaPrevisione(s, gp, viste, ctx));
   if (prima && cambioRilevante(prima, conPenalita(s).classifica)) annuncia(s, 'previsione_cambiata', gp, adesso);
   if (sond.attivo(adesso)?.stato === 'aperto') annunciaUnaVolta(s, 'sondaggio_aperto', gp, adesso);
+  // Aperto il nuovo sondaggio, le risposte dei weekend passati non servono più.
+  if (ctx.client && !s.votiPuliti && sond.finestra(gp).apre <= adesso) await prova('voti vecchi', async () => { await ctx.dip.pulisciVoti(ctx.client, anno, gp.round); s.votiPuliti = true; });
 }
 
 // Voti di passo e gomme, stint e safety car di ogni gara nuova o corretta, una per giro.

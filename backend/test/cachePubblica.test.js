@@ -174,3 +174,16 @@ test("una richiesta annullata durante l'attesa non blocca le successive", (conte
 
 test("una richiesta annullata prima di arrivare alla cache non blocca le successive", (contesto) =>
   rispondeDopoAnnullamenti(contesto, { primaDellaCache: 100, annulla: [40] }));
+
+test("anche i percorsi dinamici con parametri usano la cache breve", async () => {
+  const app = express();
+  app.use("/api", cachePubblica({ percorsiDinamici: ["/sessioni/:round/:sessione"], secondiBrowserDinamici: 15, secondiCondivisiDinamici: 30 }));
+  app.get(/.*/, (richiesta, risposta) => risposta.json({}));
+
+  await conServer(app, async (baseUrl) => {
+    const cache = async (percorso) => (await fetch(`${baseUrl}/api${percorso}`)).headers.get("cache-control");
+    assert.match(await cache("/sessioni/1/gara"), /s-maxage=30,/);
+    assert.match(await cache("/sessioni/1"), /s-maxage=300,/);
+    assert.match(await cache("/sessioni/1/gara/altro"), /s-maxage=300,/);
+  });
+});

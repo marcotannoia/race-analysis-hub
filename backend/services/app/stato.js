@@ -2,7 +2,7 @@
 const cal = require('./calendario'), iscritti = require('./iscritti');
 const CHIAVE = 'app_weekend', CHIAVE_CALENDARIO = 'app_calendario';
 // La parte che riparte da zero a ogni Gran Premio.
-const gpVuoto = () => ({ gp: null, ricerche: {}, ultimaRicerca: null, notizie: [], fia: [], fiaEsaminati: {}, fiaRiprova: null, penalita: [], fase: null, classifica: [], calcolataIl: null, giovedi: [], sessioniViste: 0, iscritti: null, annunci: {} });
+const gpVuoto = () => ({ gp: null, ricerche: {}, ultimaRicerca: null, notizie: [], fia: [], fiaEsaminati: {}, fiaRiprova: null, penalita: [], fase: null, classifica: [], calcolataIl: null, giovedi: [], sessioniViste: 0, iscritti: null, annunci: {}, votiPuliti: false });
 const vuoto = () => ({ versione: 1, ...gpVuoto(), modello: null, storico: [], eventi: [], prossimoEvento: 1, ultimoInviato: 0, iscrittiPrima: null, importazione: { versione: null, provataIl: 0, rounds: [], verificate: {}, inAttesa: [], misurate: {}, misureProvate: {} }, ultimoErrore: null, ultimoControlloIl: null, previsioneProvataIl: 0, calendarioProvatoIl: 0 });
 let stato = vuoto(), lettoIl = 0, versioni = {}, lettura = null;
 const db = () => require('../../config/database');

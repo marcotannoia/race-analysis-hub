@@ -46,7 +46,12 @@ test('sondaggio e wrapped: voto, modifica, chiusura, punteggi e risultato person
     const io = await b.chiama('GET', '/wrapped/personale?round=1', { testata: { 'X-Partecipante': IO } }), altro = await b.chiama('GET', '/wrapped/personale?round=1', { testata: { 'X-Partecipante': ALTRO } });
     assert.deepEqual([io.json.punti, io.json.posizione, io.cache], [55, 1, 'no-store']); assert.deepEqual([altro.json.punti, altro.json.posizione], [10, 2]);
     assert.equal((await b.chiama('GET', '/wrapped/personale?round=1')).stato, 400); assert.equal((await b.chiama('GET', '/wrapped/personale?round=1', { testata: { 'X-Partecipante': IO.replace('1', '3') } })).stato, 404);
+    // Con il sondaggio successivo le risposte vecchie spariscono e il wrapped si chiude; quelle nuove restano.
+    await b.db.query("insert into app.survey_vote(season,round,participant,answers) values(2027,2,$1,'{}')", [ALTRO]); await sondaggio.pulisciVoti(b.db, 2027, 1);
+    assert.deepEqual((await b.db.query('select season,round from app.survey_vote order by 1,2')).rows.map((r) => `${r.season}/${r.round}`), ['2027/1', '2027/1', '2027/2'], 'il GP in corso non si tocca');
     assert.equal((await b.chiama('DELETE', '/sondaggio/voto', { testata: { 'X-Partecipante': IO } })).json.cancellati, 1); assert.equal((await b.chiama('GET', '/wrapped/personale?round=1', { testata: { 'X-Partecipante': IO } })).stato, 404);
+    t.mock.timers.setTime(sondaggio.finestra(cal.gpPerRound(2)).apre); dati.svuota(); await sondaggio.pulisciVoti(b.db, 2027, 2);
+    assert.deepEqual((await b.db.query('select round from app.survey_vote')).rows, [{ round: 2 }]); assert.equal((await b.chiama('GET', '/wrapped?round=1')).stato, 404, 'senza risposte il wrapped non mostra zeri');
   } finally { await b.chiudi(); }
 });
 

@@ -48,6 +48,9 @@ async function vota(corpo, adesso = Date.now()) {
 }
 async function cancella(partecipante) { if (!UUID.test(partecipante || '')) throw new ErroreApp(400, 'PARTECIPANTE_NON_VALIDO'); const r = await dati.righe('delete from app.survey_vote where participant=$1::uuid returning round', [partecipante]); return { cancellati: r.length }; }
 
+// Restano solo le risposte del GP in corso: quelle dei weekend passati si eliminano quando apre il sondaggio successivo.
+const pulisciVoti = (client, anno, round) => client.query('delete from app.survey_vote where (season,round)<($1,$2)', [anno, round]);
+
 async function sondaggio(lingua, adesso = Date.now()) {
   const s = attivo(adesso); if (!s) throw new ErroreApp(404, 'SONDAGGIO_NON_DISPONIBILE');
   const a = await dati.anagrafica(), opzioni = (tipo) => TIPI[tipo].opzioni().map((valore) => ({ valore, nome: TIPI[tipo].nome(valore, a, lingua) }));
@@ -72,7 +75,9 @@ const punteggiDi = (round, giuste) => dati.conMemoria(`punteggi|${round}`, async
 
 async function garaWrapped(round, adesso) {
   const gp = round ? cal.gpPerRound(round) : cal.valide().findLast((g) => finestra(g).wrapped <= adesso); if (!gp || gp.annullata) throw new ErroreApp(404, 'WRAPPED_NON_DISPONIBILE');
-  if (finestra(gp).wrapped > adesso) throw new ErroreApp(404, 'WRAPPED_NON_DISPONIBILE');
+  // Dal sondaggio successivo in poi le risposte non ci sono più.
+  const seguente = attivo(adesso);
+  if (finestra(gp).wrapped > adesso || (seguente && seguente.gp.round > gp.round && seguente.stato !== 'in_arrivo')) throw new ErroreApp(404, 'WRAPPED_NON_DISPONIBILE');
   const g = (await dati.gare(cal.stagione())).find((x) => x.round === gp.round); if (!g) throw new ErroreApp(404, 'RISULTATI_NON_DISPONIBILI');
   const a = await dati.anagrafica(), [gara, qualifica] = await Promise.all([dati.sessione(g.raceId, 'RACE_RESULT'), dati.sessione(g.raceId, 'QUALIFYING_RESULT')]), slug = (id) => a.pilota(id).slug ?? id;
   return { gp, a, gara, ...soluzioni(gara, qualifica, slug, (id) => a.scuderie.get(id)?.slug ?? id) };
@@ -95,4 +100,4 @@ async function personale(partecipante, { round = null } = {}, lingua, adesso = D
   const tutti = await punteggiDi(gp.round, giuste), io = punteggio(mio.risposte, giuste);
   return { gp: cal.vista(gp, lingua, adesso), punti: io.totale, puntiMassimi: MASSIMO, posizione: 1 + tutti.filter((x) => x > io.totale).length, partecipanti: tutti.length, meglioDelPercentuale: tutti.length > 1 ? Math.round((100 * tutti.filter((x) => x < io.totale).length) / (tutti.length - 1)) : null, risposte: Object.entries(mio.risposte).map(([id, risposta]) => ({ id, risposta, punti: io.perDomanda[id], puntiDisponibili: DOMANDE[id].punti })), condivisione: { titolo: `${nomeGp(gp.circuitId, lingua)} ${cal.stagione()}`, testo: frase('wrappedPersonale', lingua, { punti: io.totale, massimo: MASSIMO }) } };
 }
-module.exports = { DOMANDE, finestra, attivo, vota, cancella, sondaggio, wrapped, personale };
+module.exports = { DOMANDE, finestra, attivo, vota, cancella, pulisciVoti, sondaggio, wrapped, personale };

@@ -5,11 +5,11 @@ const CALENDARIO = require('../data/sessioni-2027.json');
 const MIN = 60000, H = 60 * MIN, slug = Object.keys(ELENCO), t = (s) => Date.parse(s), FP1 = t('2027-03-12T11:30:00Z'), QUALI = t('2027-03-13T17:00:00Z') /* fine */, GARA = t('2027-03-14T15:00:00Z');
 
 function mondo() {
-  const m = { adesso: 0, ricerche: [], previsioni: 0, notizie: [], errore: false, importate: false, inviati: [], sostituti: null, misure: [] };
+  const m = { adesso: 0, ricerche: [], previsioni: 0, notizie: [], errore: false, importate: false, inviati: [], sostituti: null, misure: [], pulizie: [] };
   m.dip = { cognomi: async () => slug.map((s) => ({ slug: s, cognome: s })), sessioni: async () => [], risultatiPresenti: async () => m.importate, fia: async () => { if (m.errore) throw new Error('giù'); return { stato: 'stagione_non_pubblicata', penalita: null, esaminati: {} }; },
     notizie: async (_, { da }) => { m.ricerche.push(m.adesso); m.da = da; if (m.errore) return { notizie: [], errori: [], feedLetti: 0 }; return { notizie: m.notizie, errori: [], feedLetti: 12 }; },
     iscritti: async (gp, viste) => (gp.sessioni.slice(0, viste).some((x) => x.tipo !== 'fp1') ? { iscritti: m.sostituti } : null), misura: async ({ gp, parziale }) => { m.misure.push([gp.round, parziale]); if (m.senzaGiri) throw new Error('giri incompleti'); return {}; }, salvaMisura: async () => {},
-    importa: async () => { if (m.adesso < GARA + 8 * H) return { versione: 'v1', verificate: {}, inAttesa: m.adesso > GARA + 4 * H ? ['round 1: classifica finale FIA non ancora disponibile'] : [] }; m.importate = true; return { versione: 'v2', fonte: 'https://x.it', verificate: { 1: 'abc' }, inAttesa: [] }; }, invia: async (e) => { m.inviati.push(...e.map((x) => x.id)); return e.at(-1)?.id ?? 0; },
+    importa: async () => { if (m.adesso < GARA + 8 * H) return { versione: 'v1', verificate: {}, inAttesa: m.adesso > GARA + 4 * H ? ['round 1: classifica finale FIA non ancora disponibile'] : [] }; m.importate = true; return { versione: 'v2', fonte: 'https://x.it', verificate: { 1: 'abc' }, inAttesa: [] }; }, pulisciVoti: async (c, anno, round) => { m.pulizie.push(round); }, invia: async (e) => { m.inviati.push(...e.map((x) => x.id)); return e.at(-1)?.id ?? 0; },
     prevedi: async (anno, round, elenco) => { m.previsioni++; const base = elenco ? elenco.map((x) => x.id) : slug.map((x) => idDaSlug[x]), fase = m.adesso >= QUALI + 30 * MIN && round === 1 ? 'sabato' : m.adesso >= FP1 + 90 * MIN && round === 1 ? 'venerdi' : 'giovedi', ordine = fase === 'sabato' ? [...base].reverse() : base; return { modello: 'prova', anno, round, fase, classifica: ordine.map((id, i) => ({ pilota: id, posizione: i + 1, punteggio: 2 - i * 0.18 })) }; } };
   m.client = { query: async () => ({ rows: [] }) }; m.s = vuoto(); iscritti.imposta(null);
   m.vai = async (da, a, passo = 5 * MIN) => { for (m.adesso = da; m.adesso <= a; m.adesso += passo) await ciclo(m.s, { adesso: m.adesso, client: m.client, dip: m.dip }); };
@@ -27,6 +27,7 @@ test('weekend intero senza interventi: ricerche agli orari chiesti, fasi, penali
   await m.vai(FP1, GARA + 2 * H); assert.equal(m.s.fase, 'sabato'); assert.equal(m.s.eventi.filter((e) => e.tipo === 'qualifica_disponibile').length, 1);
   assert.deepEqual(m.ricerche, [...[72, 55, 40, 24, 12, 6, 1].map((h) => FP1 - h * H), ...[1, 6, 12, 20].map((h) => QUALI + h * H)]);
   await m.vai(GARA + 2 * H, t('2027-03-15T07:00:00Z')); // lunedì mattina
+  assert.deepEqual(m.pulizie, [1], 'i voti si tengono fino al sondaggio successivo, poi una sola pulizia');
   assert.equal(m.s.gp.round, 2, 'dopo la gara si passa da soli al GP seguente'); assert.deepEqual(m.s.storico.map((x) => [x.round, x.giovedi.length]), [[1, 22]]); assert.deepEqual(m.s.penalita, [], 'le penalità non passano al GP seguente');
   for (const tipo of ['risultati_disponibili', 'wrapped_pronto']) assert.equal(m.s.eventi.filter((e) => e.tipo === tipo).length, 1, tipo);
   assert.deepEqual(m.misure, [[1, false]], 'la gara importata si misura una volta sola'); assert.deepEqual(m.s.importazione.misurate, { 1: 'abc' });

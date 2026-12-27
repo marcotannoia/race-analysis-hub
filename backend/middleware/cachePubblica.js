@@ -10,6 +10,8 @@ function cachePubblica({
 } = {}) {
   const risposte = new Map();
   const richiesteInCorso = new Map();
+  // "/sessioni/:round/:sessione" vale per ogni valore dei parametri.
+  const dinamici = percorsiDinamici.map((p) => new RegExp(`^${p.replace(/:[^/]+/g, "[^/]+")}$`));
 
   function chiaveCache(richiesta, risposta) {
     const parametri = Object.keys(richiesta.query);
@@ -86,7 +88,7 @@ function cachePubblica({
   }
 
   async function configuraCache(richiesta, risposta, next) {
-    const dinamico = percorsiDinamici.includes(richiesta.path);
+    const dinamico = dinamici.some((p) => p.test(richiesta.path));
     const durataBrowser = dinamico ? secondiBrowserDinamici : secondiBrowser;
     const durataCondivisa = dinamico ? secondiCondivisiDinamici : secondiCondivisi;
     risposta.set(

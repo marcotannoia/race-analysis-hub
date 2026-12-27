@@ -41,15 +41,15 @@ async function weekend(lingua) {
 // Il formato "pilota:posti" è già controllato dalla rotta.
 function leggiPenalita(testo) {
   return (testo?.split(',') ?? []).map((v) => {
-    const [slug, posti] = v.split(':'), fondo = posti === 'fondo';
-    if (!iscritti.attuali().some((x) => x.slug === slug) || (!fondo && Number(posti) < 1)) throw new ErroreApp(400, 'PENALITA_NON_VALIDA');
-    return { pilota: idDi(slug), posti: fondo ? null : Number(posti), fondo };
+    const [slug, posti] = v.split(':'), fondo = posti === 'fondo', box = posti === 'box';
+    if (!iscritti.attuali().some((x) => x.slug === slug) || (!fondo && !box && Number(posti) < 1)) throw new ErroreApp(400, 'PENALITA_NON_VALIDA');
+    return { pilota: idDi(slug), posti: fondo || box ? null : Number(posti), fondo, box };
   });
 }
 async function simulatore({ pioggia, penalita }, lingua) {
   const s = await corrente(), a = await dati.anagrafica(), scelte = leggiPenalita(penalita), note = attive(s).map(perId).filter((p) => !scelte.some((x) => x.pilota === p.pilota));
   const base = new Map(conPenalita(s).classifica.map((r) => [r.pilota, r.posizione])), v = calcoli.simulaScenario(s.classifica, { pioggia, penalita: [...scelte, ...note] });
-  return { gp: cal.vista(cal.prossimoGp(), lingua), scenario: { pioggia, penalita: scelte.map((p) => ({ pilota: a.pilota(p.pilota), posti: p.posti, dalFondo: p.fondo })) }, classifica: v.map((r) => ({ posizione: r.posizione, pilota: a.pilota(r.pilota), scuderia: a.scuderia(r.scuderia), variazione: base.get(r.pilota) - r.posizione, effettoPenalita: r.effettoPenalita, effettoPioggia: r.effettoPioggia, gareBagnateOsservate: r.campionePioggia })),
+  return { gp: cal.vista(cal.prossimoGp(), lingua), scenario: { pioggia, penalita: scelte.map((p) => ({ pilota: a.pilota(p.pilota), posti: p.posti, dalFondo: p.fondo, daiBox: p.box })) }, classifica: v.map((r) => ({ posizione: r.posizione, pilota: a.pilota(r.pilota), scuderia: a.scuderia(r.scuderia), variazione: base.get(r.pilota) - r.posizione, effettoPenalita: r.effettoPenalita, effettoPioggia: r.effettoPioggia, gareBagnateOsservate: r.campionePioggia })),
     metodo: { posizioniPersePerPostoInGriglia: calcoli.calibrazione.penalita.posizioniPerPosto, casiPenalita: calcoli.calibrazione.penalita.casi, gareBagnate: calcoli.calibrazione.pioggia.gareBagnate, affidabilitaPioggia: 'bassa' } };
 }
 

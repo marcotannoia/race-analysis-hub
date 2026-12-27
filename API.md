@@ -217,7 +217,7 @@ v2 OpenAPI contract, tag `Funzioni app`.
 
 | Area | Routes |
 | --- | --- |
-| Season | `/calendario`, `/calendario.ics`, `/calendario/favorevole` |
+| Season | `/calendario`, `/calendario.ics`, `/calendario/favorevole`, `/sessioni/{round}/{sessione}` |
 | Tracks | `/piste`, `/piste/{circuitoId}`, `/piste/{circuitoId}/gomme`, `/piste/{circuitoId}/strategie` |
 | Archive | `/archivio/gare?anno=`, `/archivio/gare/{anno}/{round}`, `/accadde-oggi` |
 | Drivers | `/piloti/{pilotaSlug}/pagelle`, `/piloti/{pilotaSlug}/piste`, `/piloti/{pilotaSlug}/carriera`, `/traguardi`, `/confronti/multiplo?piloti=` |
@@ -230,6 +230,14 @@ v2 OpenAPI contract, tag `Funzioni app`.
   per address, bodies up to 4 kB. The participant is a random UUID v4 created on the device; no name, email or IP
   address is stored. Send it in the body when voting and in `X-Partecipante` to read or delete one's own votes.
   Personal answers are never cached.
+- Survey answers live only until the next survey opens, on the Thursday of the next Grand Prix: then the automation
+  deletes them and `/wrapped` for the past race answers `404 WRAPPED_NON_DISPONIBILE`.
+- `/sessioni/{round}/{sessione}` returns the classification of a finished session (`fp1`, `fp2`, `fp3`,
+  `qualifica_sprint`, `sprint`, `qualifica`, `gara`). `stato` is `futura`, `in_corso`, `in_attesa` (finished, times not
+  published yet: retry after a minute) or `disponibile`. Times come from OpenF1 and stay in memory only; qualifying,
+  sprint and race switch to the archive once imported. `slug` is `null` for a driver missing from the archive.
+- `/previsioni/simulatore?penalita=` accepts places (`leclerc:5`), back of the grid (`norris:fondo`) and pit lane
+  start (`russell:box`).
 - Errors have the form `{"errore":"CODICE"}`. `404 PREVISIONE_NON_DISPONIBILE` means the automation has not run yet;
   `503 FUNZIONE_NON_ATTIVA` means the survey and device tables are missing.
 - `tendenza` and `indiceFavore` compare a driver with their own average in the same car and season. In 2015–2026 a
