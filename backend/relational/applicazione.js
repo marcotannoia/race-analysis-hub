@@ -3,6 +3,10 @@ const controller = require('../controllers/v1/apiController');
 const { convalidaLingua } = require('../i18n/lingue');
 const convalidaQuery = require('../middleware/convalidaQuery');
 const convalidaSlug = require('../middleware/convalidaParametriSlug');
+const calendario = require('../services/app/calendario');
+const { ErroreApp } = require('../services/app/errore');
+const { RISPOSTE } = require('../services/app/stagioneNuova');
+const PRIMA_STAGIONE = 2026; // la stagione conclusa, ancora nel catalogo
 
 // Stessi servizi e dati della v1, con indici numerici aggiuntivi nella v2.
 const percorsi = [
@@ -75,6 +79,22 @@ function presentaRisposta(dati) {
     [chiave, presentaRisposta(valore)]));
 }
 
+// Con `anno` la stagione in calendario ha un servizio suo; senza, o per la stagione conclusa, rispondono i servizi di sempre.
+// Chi sceglie la stagione riceve solo la classifica: i dettagli del calcolo pesano dieci volte tanto e l'app non li mostra.
+function senzaCalcoli({ circuitiSimili, confrontoCircuiti, pesi, calibrazione, ...previsione }) {
+  const leggera = (righe) => righe?.map(({ fattori, dettagliFattori, ...riga }) => riga);
+  return { ...previsione, classifica: leggera(previsione.classifica), classificaScuderie: leggera(previsione.classificaScuderie) };
+}
+function scegliStagione(rispondi) {
+  return async (req, res, next) => {
+    const { anno } = req.query;
+    if (anno === undefined || anno === String(PRIMA_STAGIONE)) return next();
+    if (anno !== String(calendario.stagione())) return res.status(404).set('Cache-Control', 'no-store').json({ errore: 'STAGIONE_NON_DISPONIBILE' });
+    try { res.json(await rispondi(req.params, res.locals.lingua)); }
+    catch (e) { if (e instanceof ErroreApp) return res.status(e.stato).set('Cache-Control', 'no-store').json({ errore: e.codice }); next(e); }
+  };
+}
+
 function creaRouterApplicazione(controllers = {...controller,...require('./analisi')}) {
   const router = express.Router();
   router.use(convalidaLingua);
@@ -82,9 +102,11 @@ function creaRouterApplicazione(controllers = {...controller,...require('./anali
   router.use(require('../middleware/cacheApiV1'));
   for (const [percorso, nome] of percorsi) {
     const slugs = [...percorso.matchAll(/:([A-Za-z]+)/g)].map(m => m[1]);
-    router.get(percorso, convalidaQuery('lingua'), convalidaSlug(...slugs), async (req, res, next) => {
+    const conAnno = Object.hasOwn(RISPOSTE, percorso);
+    router.get(percorso, convalidaQuery('lingua', ...(conAnno ? ['anno'] : [])), convalidaSlug(...slugs), conAnno ? scegliStagione(RISPOSTE[percorso]) : (req, res, next) => next(), async (req, res, next) => {
       const json = res.json.bind(res);
-      res.json = dati => json(presentaRisposta(dati));
+      res.json = dati => json(presentaRisposta(req.query.anno && dati?.classificaPrevisionale
+        ? { ...dati, classificaPrevisionale: senzaCalcoli(dati.classificaPrevisionale) } : dati));
       try { await controllers[nome](req, res); } catch (errore) { next(errore); }
     });
   }

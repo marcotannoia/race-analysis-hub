@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027 season in API v2 — 2026-12-27
+
+- Accept `anno` (2027 or 2026) on home, season, profiles, comparisons, favourites and technical upgrades. For
+  2027 use the 2027 entrants and teams, points from 2027 races only, and the next Grand Prix. Without `anno`
+  the answers do not change. An unknown season returns 404 with `STAGIONE_NON_DISPONIBILE`.
+- Fix the public cache: a request interrupted by the client no longer blocks that address for everyone.
+
 ## App functions in API v2 — 2026-12-27
 
 - Add 35 `/api/v2` routes for the app: 2027 calendar with countdown and `.ics`, track pages, race archive,

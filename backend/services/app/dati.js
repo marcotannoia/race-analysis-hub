@@ -50,6 +50,12 @@ const leggiRisultati = (filtro, anno) => righe(`select r.id "raceId",r.year anno
 const leggiRisultatiDal = (anno) => leggiRisultati('r.year>=$1', anno); // senza memoria: per i calcoli su molti anni, che conservano solo l'esito
 const risultatiDal = (anno) => conMemoria(`risultati-dal|${anno}`, () => leggiRisultatiDal(anno));
 const risultatiAnno = (anno) => conMemoria(`risultati|${anno}`, () => leggiRisultati('r.year=$1', anno));
+// Punti di gara e sprint della stagione, per le classifiche mondiali.
+const puntiAnno = (anno) => conMemoria(`punti|${anno}`, () => righe(`select d.type tipo,d.driver_id pilota,d.constructor_id scuderia,d.position_number posizione,d.race_points::float punti
+  from f1db.race_data d join f1db.race r on r.id=d.race_id where r.year=$1 and d.type in ('RACE_RESULT','SPRINT_RACE_RESULT')`, [anno]));
+// Gara e qualifica di ogni edizione recente su una pista, con la squadra di allora.
+const edizioniCircuito = (circuitId) => conMemoria(`edizioni|${circuitId}`, () => righe(`select r.year anno,d.type tipo,d.driver_id pilota,d.constructor_id scuderia,d.position_number posizione,d.position_text testo,d.race_reason_retired ritiro
+  from f1db.race_data d join f1db.race r on r.id=d.race_id where r.circuit_id=$1 and r.year>=2014 and d.type in ('RACE_RESULT','QUALIFYING_RESULT') order by r.year,r.round,d.position_display_order`, [circuitId]));
 const risultatiPilota = (id) => conMemoria(`pilota|${id}`, () => righe(`select r.year anno,r.round,r.circuit_id "circuitId",r.grand_prix_id "gpId",g.name "nomeGpBreve",d.position_number posizione,d.position_text testo,d.constructor_id scuderia,d.race_points::float punti,d.race_reason_retired ritiro
   from f1db.race_data d join f1db.race r on r.id=d.race_id join f1db.grand_prix g on g.id=r.grand_prix_id where d.driver_id=$1 and d.type='RACE_RESULT' order by r.year,r.round,d.position_number nulls last`, [id]));
 const risultatiCircuito = (circuitId, dal) => conMemoria(`circuito|${circuitId}|${dal}`, () => righe(`select r.id "raceId",d.type tipo,d.driver_id pilota,d.position_number posizione,d.position_text testo,d.race_reason_retired ritiro,
@@ -59,4 +65,4 @@ const prospetto = (anno) => conMemoria(`prospetto|${anno}`, async () => (await r
 const valutazioni = (anno) => conMemoria(`valutazioni|${anno}`, async () => (await righe(`select v.race_id "raceId",r.round,r.circuit_id "circuitId",v.driver_id pilota,v.constructor_id scuderia,v.grid_position griglia,v.qualifying_position "posizioneQualifica",v.race_position posizione,v.race_position_text testo,
   v.points punti,v.retirement_reason ritiro,v.race_score gara,v.qualifying_score qualifica,v.race_pace_score passo,v.tyre_management_score gomme,v.overall_score overall,v.weight_coverage copertura from ratings.driver_race_rating v join f1db.race r on r.id=v.race_id where r.year=$1 order by r.round,v.race_position nulls last`, [anno]))
   .map((r) => ({ ...r, punti: num(r.punti), gara: num(r.gara), qualifica: num(r.qualifica), passo: num(r.passo), gomme: num(r.gomme), overall: num(r.overall) })));
-module.exports = { righe, conMemoria, leggiGz, arrivato, ritirato, perGara, anagrafica, idPilota, idScuderia, ultimaStagione, gare, sessione, leggiRisultatiDal, risultatiDal, risultatiAnno, risultatiPilota, risultatiCircuito, prospetto, valutazioni, svuota: () => memoria.clear() };
+module.exports = { righe, conMemoria, leggiGz, arrivato, ritirato, perGara, anagrafica, idPilota, idScuderia, ultimaStagione, gare, sessione, leggiRisultatiDal, risultatiDal, risultatiAnno, puntiAnno, edizioniCircuito, risultatiPilota, risultatiCircuito, prospetto, valutazioni, svuota: () => memoria.clear() };

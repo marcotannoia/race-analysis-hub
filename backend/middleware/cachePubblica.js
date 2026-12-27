@@ -118,6 +118,10 @@ function cachePubblica({
       }
     }
 
+    // Chi se n'è già andato non emetterà più "close": aprire un'elaborazione a
+    // suo nome bloccherebbe per sempre tutti gli altri.
+    if (risposta.destroyed) return;
+
     let completaRichiesta;
     const completamento = new Promise((risolvi) => {
       completaRichiesta = risolvi;

@@ -146,3 +146,31 @@ test("le previsioni usano una cache breve e rileggono i dati aggiornati", async 
     assert.deepEqual(await aggiornata.json(), { versione: 2 });
   });
 });
+
+// Avvia un server con la cache, annulla alcune richieste e controlla che la successiva risponda.
+async function rispondeDopoAnnullamenti(contesto, { primaDellaCache = 0, elaborazione = 0, annulla }) {
+  const express = require("express");
+  const pausa = (ms) => new Promise((risolvi) => setTimeout(risolvi, ms));
+  const app = express();
+  app.use(async (_richiesta, _risposta, next) => { await pausa(primaDellaCache); next(); });
+  app.use(cachePubblica({ secondiCondivisi: 0.05 }));
+  app.get("/home", async (_richiesta, risposta) => {
+    await pausa(elaborazione);
+    risposta.json({ stato: "ok" });
+  });
+  const server = app.listen(0, "127.0.0.1");
+  await new Promise((risolvi) => server.once("listening", risolvi));
+  contesto.after(() => { server.close(); server.closeAllConnections(); });
+  const chiedi = (attesa) =>
+    fetch(`http://127.0.0.1:${server.address().port}/home`, { signal: AbortSignal.timeout(attesa) });
+
+  await Promise.allSettled(annulla.map(chiedi));
+  await pausa(300);
+  assert.equal((await chiedi(2000)).status, 200);
+}
+
+test("una richiesta annullata durante l'attesa non blocca le successive", (contesto) =>
+  rispondeDopoAnnullamenti(contesto, { elaborazione: 100, annulla: [60, 40] }));
+
+test("una richiesta annullata prima di arrivare alla cache non blocca le successive", (contesto) =>
+  rispondeDopoAnnullamenti(contesto, { primaDellaCache: 100, annulla: [40] }));

@@ -44,6 +44,8 @@ for(const [percorso] of require('./applicazione').percorsi){
   const chiave=percorso.replace(/:([A-Za-z]+)/g,'{$1}');
   const definizione=structuredClone(originale.paths[chiave]);
   definizione.get.operationId += '_v2';
+  if (require('../services/app/stagioneNuova').RISPOSTE[percorso]) (definizione.get.parameters ??= []).push({name:'anno',in:'query',
+    description:'Stagione su cui rispondere: 2026 conclusa o quella in calendario. Senza il parametro vale il Gran Premio in archivio.',schema:{type:'integer',minimum:2026,maximum:2100}});
   documento.paths['/api/v2'+chiave]=definizione;
 }
 documento.paths['/api/v2/health']={get:{operationId:'health_v2',summary:'Verifica accesso al database importato',responses:{200:{description:'Database disponibile'},503:{description:'Database non disponibile'}}}};

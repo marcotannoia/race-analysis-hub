@@ -86,4 +86,4 @@ async function scheda(id, lingua) {
     pisteSimili: simili(id).map((s) => ({ ...s, gp: nomeGp(s.circuitoId, lingua) })), neutralizzazioni: neutralizzazioni(id, gare), qualifica: pesoQualifica(recenti), strategie: comeCiSiFerma,
     alboDOro: vincitori.slice(0, 15).map((v) => ({ anno: v.anno, pilota: a.pilota(v.pilota), scuderia: a.scuderia(v.scuderia) })), piuVincenti: { piloti: conta('pilota', a.pilota), scuderie: conta('scuderia', a.scuderia) }, prospetto: pp };
 }
-module.exports = { richiedi, strategie, gomme, simili, elenco, scheda };
+module.exports = { richiedi, piste, strategie, gomme, simili, elenco, scheda };
