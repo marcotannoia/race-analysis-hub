@@ -89,3 +89,21 @@ test("previsione del sabato: fase post_qualifica, qualifica al 50% e pesi coeren
   // Una qualifica di un altro GP non viene usata.
   assert.equal(creaClassificaPrevisionale({ ...args, qualifica: { ...qualifica, garaSlug: "altro" } }).fase, "pre_qualifica");
 });
+
+test("Monaco: la qualifica pesa 80% per piloti e scuderie, 50% sulle altre piste", () => {
+  assert.equal(servizio.pesoQualifica("monaco"), 80);
+  assert.equal(servizio.pesoQualifica("monza"), 50);
+  assert.equal(servizio.pesoQualifica(undefined), 50);
+  const { creaClassificaDinamica } = require("../services/classificaDinamica");
+  const args = argomenti();
+  const gara = { ...args.gara, slug: "monaco-montecarlo", ordineCalendario: 6 };
+  const base = creaClassificaDinamica({ ...args, gara });
+  const ordine = [...base.classifica].reverse().map((p) => p.pilota.slug);
+  const o = creaClassificaDinamica({ ...args, gara, qualifica: { garaSlug: gara.slug, fonte: "manuale", aggiornatoIl: null,
+    classifica: ordine.map((slug, i) => ({ posizione: i + 1, pilotaSlug: slug })) } });
+  assert.equal(o.qualifica.pesoPercentuale, 80);
+  assert.equal(o.pesi.find((p) => p.chiave === "qualificaGp").pesoPercentuale, 80);
+  assert.ok(Math.abs(o.pesi.reduce((s, p) => s + p.pesoPercentuale, 0) - 100) < 0.05);
+  for (const p of o.classifica) assert.equal(p.fattori.find((f) => f.chiave === "qualificaGp").pesoPercentuale, 80);
+  for (const s of o.classificaScuderie) assert.equal(s.fattori.find((f) => f.chiave === "scuderiaQualificaGp").pesoPercentuale, 80);
+});

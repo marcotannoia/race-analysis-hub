@@ -80,7 +80,7 @@ OpenF1 coincide con quella F1DB. In riserva:
   è impostato; un ordine manuale non viene sovrascritto da OpenF1 senza `forza`.
 
 Con la qualifica disponibile la previsione passa a `fase: "post_qualifica"`: il fattore
-`qualificaGp` pesa il 50% e gli altri si riducono in proporzione (scuderie:
+`qualificaGp` pesa il 50% (80% a Monaco dal 26 dicembre 2026) e gli altri si riducono in proporzione (scuderie:
 `scuderiaQualificaGp`, 60% vettura migliore e 40% l'altra). Penalità FIA e modifiche
 della dashboard restano attive.
 

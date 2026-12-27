@@ -12,7 +12,7 @@ const { regolare } = require("./overallSemantici");
 const { testiPrevisione } = require("../i18n/previsioni");
 const { valoreLocalizzato } = require("../i18n/lingue");
 const { valutaPenalita, valutaPenalitaFia, PESO_PENALITA, valutaAggiornamentoTesto } = require("./classificaPrevisionale");
-const { PESO_QUALIFICA } = require("./qualificaGp");
+const { pesoQualifica } = require("./qualificaGp");
 
 // Pesi scelti dall'utente (somma 101): componiFattori li normalizza sempre a 100.
 const PESI_DINAMICI = Object.freeze({
@@ -283,14 +283,14 @@ function componiFattori(valutazioni, aggiornamentoPertinente, testi) {
   return { fattori, indiceBase };
 }
 
-// Sabato: la posizione in qualifica entra come fattore con PESO_QUALIFICA, gli altri
+// Sabato: la posizione in qualifica entra come fattore con il peso della pista, gli altri
 // fattori si riducono in proporzione. Chi manca dalla classifica parte dal fondo.
-function aggiungiQualifica(fattori, indiceBase, valore, testi, chiave = "qualificaGp") {
-  const quota = 1 - PESO_QUALIFICA / 100;
+function aggiungiQualifica(fattori, indiceBase, valore, peso, testi, chiave = "qualificaGp") {
+  const quota = 1 - peso / 100;
   for (const f of fattori) f.pesoPercentuale = arrotonda(f.pesoPercentuale * quota);
-  fattori.push({ chiave, nome: testi.fattori[chiave], pesoPercentuale: PESO_QUALIFICA, valutazione: arrotonda(valore),
+  fattori.push({ chiave, nome: testi.fattori[chiave], pesoPercentuale: peso, valutazione: arrotonda(valore),
     datiDisponibili: true });
-  return indiceBase * quota + valore * PESO_QUALIFICA / 100;
+  return indiceBase * quota + valore * peso / 100;
 }
 
 // Scuderia: ultimi GP/qualifiche con le due vetture (60% la migliore, 40% l'altra).
@@ -336,7 +336,7 @@ function creaClassificaScuderie({ ctx, gp, campioni, scuderie, classificaPiloti,
     if (indiciQualifica) {
       // Qualifica di scuderia: 60% la vettura migliore, 40% l'altra, come negli andamenti.
       const q = piloti.map(p => indiciQualifica.get(p.pilota.slug) ?? 0).sort((x, y) => y - x);
-      indiceBase = aggiungiQualifica(fattori, indiceBase, q.length === 1 ? q[0] : q[0] * 0.6 + q[1] * 0.4, testi, "scuderiaQualificaGp");
+      indiceBase = aggiungiQualifica(fattori, indiceBase, q.length === 1 ? q[0] : q[0] * 0.6 + q[1] * 0.4, pesoQualifica(gp.circuitId), testi, "scuderiaQualificaGp");
     }
     for (const f of fattori) {
       f.contributo = arrotonda(f.valutazione * f.pesoPercentuale / 100, 3);
@@ -382,6 +382,7 @@ function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisi
   const squadre = new Map(scuderie.map(s => [s.slug, s]));
 
   const valutazioniPiloti = new Map();
+  const pesoSabato = pesoQualifica(gp.circuitId);
   const indiciQualifica = qualifica?.garaSlug === gara.slug ? require("./qualificaGp").indiciQualifica(qualifica) : null;
   // Haas ha confermato l'uscita di Ocon per il resto del 2026.
   // https://haasf1team.com/news/team-statement-driver-update-0
@@ -411,7 +412,7 @@ function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisi
       andamentoUltime4Qualifiche: qualifiche4.valore, storicoPersonale: storico.valore,
     };
     let { fattori, indiceBase } = componiFattori(valutazioni, aggiornamento.pertinente, testi);
-    if (indiciQualifica) indiceBase = aggiungiQualifica(fattori, indiceBase, indiciQualifica.get(pilota.slug) ?? 0, testi);
+    if (indiciQualifica) indiceBase = aggiungiQualifica(fattori, indiceBase, indiciQualifica.get(pilota.slug) ?? 0, pesoSabato, testi);
     const editoriale = valutaPenalita(a.penalita);
     const ufficiale = valutaPenalitaFia(datiLiveFia?.penalitaGriglia, pilota.numero);
     const penalita = ufficiale && (!editoriale || ufficiale.valore <= editoriale.valore) ? ufficiale : editoriale;
@@ -463,13 +464,13 @@ function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisi
     // pre_qualifica: solo dati anteriori al weekend; post_qualifica: include la qualifica del GP.
     fase: indiciQualifica ? "post_qualifica" : "pre_qualifica",
     qualifica: indiciQualifica ? { disponibile: true, fonte: qualifica.fonte, aggiornatoIl: qualifica.aggiornatoIl,
-      pesoPercentuale: PESO_QUALIFICA } : { disponibile: false, fonte: null, aggiornatoIl: null, pesoPercentuale: 0 },
+      pesoPercentuale: pesoSabato } : { disponibile: false, fonte: null, aggiornatoIl: null, pesoPercentuale: 0 },
     circuitiSimili: confronti.filter(c => c.round !== null && c.round < gp.round).slice(0, 2),
     confrontoCircuiti: { metodo: VERSIONE_SOMIGLIANZA,
       pesoInClassificaPercentuale: PESI_DINAMICI.compatibilitaVetturaCircuito + PESI_DINAMICI.compatibilitaPilotaCircuito, criteri: CRITERI.map(c => ({ chiave: c.chiave, nome: c.nome,
       pesoPercentuale: arrotonda(c.pesoPercentuale, 4) })), confronti },
-    pesi: [...Object.entries(PESI_DINAMICI).map(([k, p]) => [k, arrotonda(p * 100 / TOTALE_PESI * (indiciQualifica ? 1 - PESO_QUALIFICA / 100 : 1))]),
-      ...(indiciQualifica ? [["qualificaGp", PESO_QUALIFICA]] : []), ...CHIAVI_LEGACY.map(k => [k, 0])]
+    pesi: [...Object.entries(PESI_DINAMICI).map(([k, p]) => [k, arrotonda(p * 100 / TOTALE_PESI * (indiciQualifica ? 1 - pesoSabato / 100 : 1))]),
+      ...(indiciQualifica ? [["qualificaGp", pesoSabato]] : []), ...CHIAVI_LEGACY.map(k => [k, 0])]
       .map(([chiave, pesoPercentuale]) => ({ chiave, nome: nomeFattore(testi, chiave), pesoPercentuale })),
     calibrazione: { stato: "riferimento_mondiale", combinazioniEsaminate: 1,
       ultimoRoundTraining: Math.max(0, ...campioni.gare.filter(g => g.year === gp.year && g.round < gp.round).map(g => g.round)),

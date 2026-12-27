@@ -7,6 +7,10 @@ const API = "https://api.openf1.org/v1";
 // Peso della qualifica nella previsione del sabato: backtest 2026 round 2-20,
 // vincitori indovinati 3 → 12 su 19, Spearman 0,686 → 0,718.
 const PESO_QUALIFICA = 50;
+// Eccezioni per pista (circuitId F1DB). A Monaco sorpassare è quasi impossibile: sulle 12 edizioni
+// 2014-2026 l'errore medio scende da 2,01 posizioni (50%) a 1,75-1,66 con pesi fra 70% e 90%.
+const PESO_QUALIFICA_CIRCUITO = Object.freeze({ monaco: 80 });
+const pesoQualifica = (circuitId) => PESO_QUALIFICA_CIRCUITO[circuitId] ?? PESO_QUALIFICA;
 const MIN_PILOTI = 10;
 // Controllo automatico: dalla fine prevista della qualifica alla partenza della gara.
 const DURATA_QUALIFICA_MS = 75 * 60000;
@@ -166,6 +170,6 @@ function avviaAggiornamentoQualifica() {
   return () => { attivo = false; clearInterval(timer); };
 }
 
-module.exports = { CHIAVE, PESO_QUALIFICA, qualificaCorrente, ricaricaQualifica, aggiornaDaOpenF1, impostaManuale, cancella,
+module.exports = { API, leggiJson, CHIAVE, PESO_QUALIFICA, pesoQualifica, qualificaCorrente, ricaricaQualifica, aggiornaDaOpenF1, impostaManuale, cancella,
   iscrittiGaraAttuale, indiciQualifica, normalizzaOpenF1, normalizzaManuale, orariGp, avviaAggiornamentoQualifica,
   _imposta: (valore) => { stato = valore; } };
