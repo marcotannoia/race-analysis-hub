@@ -9,7 +9,7 @@ async function inserisciRecord(client,table,rows,chiave) {
   const aggiorna=cols.filter(c=>!chiave.includes(c)).map(c=>`"${c}"=excluded."${c}"`).join(',');
   for(let offset=0;offset<rows.length;offset+=500){
     await client.query(`insert into ${table} select * from jsonb_populate_recordset(null::${table},$1::jsonb) where true
-      on conflict(${chiave.join(',')}) do update set ${aggiorna}`,[JSON.stringify(rows.slice(offset,offset+500))]);
+      on conflict(${chiave.join(',')}) do ${aggiorna ? `update set ${aggiorna}` : 'nothing'}`,[JSON.stringify(rows.slice(offset,offset+500))]);
   }
 }
 

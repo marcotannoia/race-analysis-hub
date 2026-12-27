@@ -4,7 +4,9 @@
 
 Only the public API `/api/v1` is supported, currently at version
 application `1.16.0`. Endpoints are anonymous, read-only, and subject to
-validation, caching, and throttling. The cache retains only
+validation, caching, and throttling. In `/api/v2` two routes accept writes, survey votes
+and device registration: 30 writes every 15 minutes per address, bodies up to 4 kB, no
+personal data, answers never cached. The cache retains only
 `2xx` responses; health checks and errors use `no-store`. Concurrent requests
 for the same URL are merged to avoid duplicate queries on the database.
 The request without a language parameter and the request with `?lingua=it` share the

@@ -29,7 +29,11 @@ and modify the answers in their software, including for commercial purposes.
 It is therefore allowed, for example, to rewrite the
 content of the `aggiornamentiInArrivo` field. The change only affects the
 copy managed by the reuser and does not update the database or official APIs
-of Race Analysis Hub, which remain read-only.
+of Race Analysis Hub. The official APIs remain read-only, except for
+survey votes and device registration in API v2, which never change published content.
+
+Third-party data keep their own licence: see `NOTICE.md`, in particular for
+OpenF1, whose licence does not allow commercial use.
 
 When replies, whether original or edited, are shared or shown
 Publicly, the re-user must:

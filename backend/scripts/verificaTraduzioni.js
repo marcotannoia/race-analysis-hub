@@ -51,7 +51,9 @@ const {
   testiApi,
 } = require("../i18n/lingue");
 const { localizzaModificheF1db } = require("../i18n/andamento");
-const errori = verificaProfiliTecnici();
+const { verificaTestiApp } = require("../i18n/verificaTestiApp");
+const testiApp = verificaTestiApp();
+const errori = [...verificaProfiliTecnici(), ...testiApp.errori];
 let campiVerificati = 0;
 let stringheVerificate = 0;
 const CODICI_SPORTIVI = new Set([
@@ -376,6 +378,7 @@ if (errori.length) {
 } else {
   console.log(
     `OK profili tecnici: metodi e caratteristiche di 12 circuiti in 6 lingue.\n` +
+    `OK funzioni dell'app: ${testiApp.voci} testi completi in ${LINGUE.length} lingue.\n` +
     `OK traduzioni: ${campiVerificati} campi e ${stringheVerificate} testi ` +
       `verificati in ${LINGUE.length} lingue.`,
   );

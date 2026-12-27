@@ -8,14 +8,14 @@ Championship data, results, and editorial analysis.
 The **Race Analysis Hub** public website homepage is the official promotional
 landing page for the native **FantaStats GP** app. It links directly to the verified
 [App Store listing](https://apps.apple.com/it/app/fantastats-gp/id6808340219?l=en-GB).
-The read-only API, Swagger documentation, support page, and privacy policy
+The public API, Swagger documentation, support page, and privacy policy
 remain available at their existing URLs.
 
 The frontend is built with React and Vite, the API with Node.js and Express,
 and Supabase PostgreSQL provides data persistence. The relational schema,
 data provenance and migration notes are documented in
 [MIGRAZIONE_SUPABASE.md](MIGRAZIONE_SUPABASE.md). The public APIs are anonymous,
-read-only, and documented with Swagger.
+documented with Swagger and read-only, except for survey votes and device registration in API v2.
 
 The current project and API version is `1.16.0`.
 
@@ -23,7 +23,7 @@ The final section of the landing page presents a driver prediction ranking for
 the current Grand Prix only. Before qualifying, the model combines the current
 car's results on similar 2026 circuits, the driver's margin over team-mates,
 recent form, personal circuit history and relevant confirmed technical upgrades.
-After qualifying, the Grand Prix qualifying order is added with a 50% weight.
+After qualifying, the Grand Prix qualifying order is added with a 50% weight (80% at Monaco).
 Updates that are not yet official but are supported by concrete evidence are
 marked as provisional and receive no prediction bonus until they are confirmed.
 
@@ -175,8 +175,8 @@ cannot overwrite PostgreSQL.
 
 ## Reusing the API
 
-The official APIs are read-only: consumers cannot modify the Race Analysis Hub
-database. Responses may, however, be copied, displayed, and customised in the
+The official APIs are read-only, except for survey votes and device registration in API v2:
+consumers cannot modify the Race Analysis Hub database. Responses may, however, be copied, displayed, and customised in the
 consumer's own software, including for commercial purposes. For example, a
 consumer may locally rewrite `aggiornamentiInArrivo` without changing the
 original source.
@@ -245,7 +245,11 @@ penalties and manual moves.
 classification of the current GP once available. The server fetches it from
 OpenF1 every ten minutes after the session; the dashboard can force the fetch or
 enter the order manually. The forecast then switches from `pre_qualifica` to
-`post_qualifica`: qualifying weighs 50% and the other factors are scaled down.
+`post_qualifica`: qualifying weighs 50% (80% at Monaco) and the other factors are scaled down.
+
+**Weekend engine.** `node backend/scripts/prevediWeekend.js --anno 2027 --round 1` forecasts a GP
+from times and gaps, at four stages of the weekend, with win probabilities. The app functions in API v2
+(`/api/v2/previsioni/weekend` and the routes built on it) use its order; API v1 keeps the weighted model. Method and results: `docs/modello-piloti/MOTORE-WEEKEND.md`.
 
 **Accuracy.** Reconstructed backtest on 2026 rounds 2–20, using only data
 preceding each GP:

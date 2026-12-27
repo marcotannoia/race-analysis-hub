@@ -22,6 +22,8 @@ async function avviaServer() {
       await require("./services/aggiornamentoSingaporeConcluso").applicaAggiornamentoSingapore();
     }
 
+    if (collegaDatabase.usaPostgres()) await riprova(() => require('./services/app/stato').ricarica()).catch((e) => console.error('Stato app non ricaricato:', e.message));
+
     const server = app.listen(ambiente.porta, ambiente.host, () => {
       console.log(`Server avviato su ${ambiente.host}:${ambiente.porta}`);
     });
@@ -36,7 +38,7 @@ async function avviaServer() {
       ? require('./services/aggiornamentiFia').avviaMonitorAggiornamentiFia() : () => {};
     const fermaAggiornamentoGp = require('./services/aggiornamentoAutomaticoGp').avviaAggiornamentoAutomaticoGp();
     const fermaAggiornamentoQualifica = require('./services/qualificaGp').avviaAggiornamentoQualifica();
-
+    const fermaAutomazioneApp = require('./services/app/automazione').avviaAutomazioneApp({ alCambio: require('./relational/funzioniApp').svuotaCache });
 
     server.on("error", (errore) => {
       console.error("Impossibile avviare il server:", errore.message);
@@ -55,6 +57,7 @@ async function avviaServer() {
       fermaMonitorAggiornamenti();
       fermaAggiornamentoGp();
       fermaAggiornamentoQualifica();
+      fermaAutomazioneApp();
       console.log(`Arresto del server richiesto da ${segnale}`);
 
       const arrestoForzato = setTimeout(() => process.exit(1), 10000);

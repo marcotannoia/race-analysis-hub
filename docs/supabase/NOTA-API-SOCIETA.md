@@ -58,8 +58,9 @@ Contratto: `https://f1-stats-5v93.onrender.com/api/v2/openapi.json`.
 
 Le risposte degli elenchi v2 usano `{ "dati": [], "paginazione": { "limit": 100,
 "offset": 0 } }`: non hanno lo stesso formato degli elenchi v1. Paginazione obbligatoria
-per scaricare tutti i dati: massimo 100 righe per chiamata. Accesso GET pubblico,
-senza operazioni di scrittura.
+per scaricare tutti i dati: massimo 100 righe per chiamata. Accesso GET pubblico.
+Le sole scritture ammesse sono il voto al sondaggio (`/api/v2/sondaggio/voto`) e la registrazione di un
+telefono (`/api/v2/dispositivi`): non modificano i dati pubblicati.
 
 `/api/v2/valutazioni` accetta i filtri `anno`, `metrica`, `gara`, `pilota`, `scuderia`.
 Il campo del punteggio è `valore` (numero 0–100 oppure `null`). Nella risposta JSON,

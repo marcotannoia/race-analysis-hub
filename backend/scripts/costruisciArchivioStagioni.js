@@ -5,6 +5,7 @@ require('dotenv').config({ path: path.join(__dirname, '../.env'), quiet: true })
 const { Client } = require('pg');
 const { configurazione } = require('../relational/connessione');
 const a = require('../services/archivioStagioni');
+const { inserisci, inserisciVoti, inserisciStint } = require('../services/archivioTabelle');
 
 const MIGRAZIONE = '20261226160000_race_archive_and_tyre_ratings.sql';
 const dati = (n) => path.join(__dirname, '../data', n);
@@ -40,14 +41,6 @@ function calcola(f1db) {
   return { cal, calendario, gare, stint, uso, mescole, prospetto, stagione, fonteRisultati, nomine, versioneStint: gomme.versione, errori };
 }
 
-async function inserisci(c, tabella, colonne, tipi, righe) {
-  const tipo = colonne.map((k, i) => `${k} ${tipi[i]}`).join(',');
-  for (let i = 0; i < righe.length; i += 400) {
-    const r = await c.query(`insert into ${tabella}(${colonne.join(',')}) select ${colonne.join(',')} from jsonb_to_recordset($1::jsonb) x(${tipo})`, [JSON.stringify(righe.slice(i, i + 400))]);
-    assert.equal(r.rowCount, Math.min(400, righe.length - i));
-  }
-}
-
 async function carica(c, d) {
   const s = 'smallint', n = 'integer', t = 'text', p = 'numeric', arr = 'text[]';
   // Rigenerazione completa delle sole tabelle derivate di questo archivio.
@@ -57,13 +50,9 @@ async function carica(c, d) {
   const id = Object.fromEntries((await c.query('select slug,id from catalog.driver')).rows.map((r) => [r.slug, r.id])), team = Object.fromEntries((await c.query('select slug,id from catalog.team')).rows.map((r) => [r.slug, r.id]));
   await inserisci(c, 'catalog.season_lineup', ['season', 'driver_id', 'team_id', 'source_url', 'verified_at'], [s, 'bigint', 'bigint', t, 'timestamptz'],
     Object.entries(d.cal.piloti).map(([k, v]) => ({ season: d.cal.stagione, driver_id: id[k], team_id: team[v], source_url: d.cal.fontePiloti, verified_at: d.cal.verificatoIl })));
-  await inserisci(c, 'ratings.driver_race_rating', ['race_id', 'driver_id', 'constructor_id', 'grid_position', 'qualifying_position', 'race_position', 'race_position_text', 'points', 'laps', 'pit_stops', 'time_penalty_ms', 'retirement_reason', 'race_score', 'qualifying_score', 'race_pace_score', 'race_pace_laps', 'race_pace_delta_percent', 'tyre_management_score', 'tyre_management_stints', 'tyre_duration_score', 'tyre_performance_score', 'overall_score', 'weight_coverage', 'method_version', 'sources'],
-    [n, t, t, n, n, n, t, p, n, n, n, t, p, p, p, n, p, p, n, p, p, p, s, t, arr],
-    d.gare.map((r) => ({ race_id: r.raceId, driver_id: r.driverId, constructor_id: r.constructorId, grid_position: r.griglia, qualifying_position: r.posizioneQualifica, race_position: r.posizioneGara, race_position_text: r.testoGara, points: r.punti, laps: r.giri, pit_stops: r.soste, time_penalty_ms: r.penalitaMs, retirement_reason: r.ritiro, race_score: r.gara, qualifying_score: r.qualifica, race_pace_score: r.passo, race_pace_laps: r.giriPasso, race_pace_delta_percent: r.deltaPasso, tyre_management_score: r.gomme, tyre_management_stints: r.stintGomme, tyre_duration_score: r.durataGomme, tyre_performance_score: r.prestazioneGomme, overall_score: r.overall, weight_coverage: r.copertura, method_version: a.VERSIONE, sources: r.fonti })));
+  await inserisciVoti(c, d.gare);
   await inserisci(c, 'ratings.tyre_nomination', ['race_id', 'compound', 'pirelli_code', 'source_url'], [n, t, t, t], d.nomine.map((x) => ({ race_id: x.raceId, compound: x.mescola, pirelli_code: x.codice, source_url: x.url })));
-  await inserisci(c, 'ratings.tyre_stint', ['race_id', 'driver_id', 'constructor_id', 'stint_number', 'label', 'compound', 'pirelli_code', 'lap_start', 'lap_end', 'tyre_age_at_start', 'end_reason', 'boundaries_verified', 'duration_score', 'performance_score', 'relative_degradation_percent_per_lap', 'standard_error', 'clean_laps', 'missing_reason', 'method_version', 'sources'],
-    [n, t, t, s, t, t, t, s, s, s, t, 'boolean', p, p, p, p, s, t, t, arr],
-    d.stint.map((x) => ({ race_id: x.raceId, driver_id: x.driverId, constructor_id: x.constructorId, stint_number: x.stint, label: x.identificativo, compound: x.mescola, pirelli_code: x.codicePirelli, lap_start: x.giroInizio, lap_end: x.giroFine, tyre_age_at_start: x.etaIniziale, end_reason: x.fineStint, boundaries_verified: x.verificato, duration_score: x.overallDurata, performance_score: x.overallPrestazione, relative_degradation_percent_per_lap: x.degradoRelativo, standard_error: x.errore, clean_laps: x.giriPuliti, missing_reason: x.motivoDegradoAssente, method_version: d.versioneStint, sources: x.fonti })));
+  await inserisciStint(c, d.stint, d.versioneStint);
   await inserisci(c, 'ratings.tyre_usage', ['race_id', 'session_type', 'driver_id', 'constructor_id', 'compound', 'pirelli_code', 'sets_used', 'laps', 'best_time_ms', 'segments', 'duration_score', 'performance_score', 'overall_score', 'method_version', 'sources'], [n, t, t, t, t, t, s, s, n, 'jsonb', p, p, p, t, arr],
     d.uso.map((x) => ({ race_id: x.raceId, session_type: x.sessione, driver_id: x.driverId, constructor_id: x.constructorId, compound: x.mescola, pirelli_code: x.codicePirelli, sets_used: x.set, laps: x.giri, best_time_ms: x.migliorTempoMs, segments: x.segmenti, duration_score: x.durata, performance_score: x.prestazione, overall_score: x.overall, method_version: d.versioneStint, sources: x.fonti })));
   await inserisci(c, 'ratings.compound_performance', ['race_id', 'session_type', 'compound', 'pirelli_code', 'drivers', 'sets_used', 'laps', 'longest_stint', 'duration_score', 'performance_score', 'overall_score', 'rated_sample', 'method_version'], [n, t, t, t, s, s, n, s, p, p, p, s, t],

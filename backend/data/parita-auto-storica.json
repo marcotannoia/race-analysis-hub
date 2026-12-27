@@ -1,0 +1,710 @@
+{
+ "versione": "parita-auto-v1",
+ "periodo": [
+  1950,
+  2026
+ ],
+ "minimoSessioni": 80,
+ "classifica": [
+  {
+   "posizione": 1,
+   "pilota": "jim-clark",
+   "indice": 100,
+   "sessioni": 118,
+   "affidabile": true
+  },
+  {
+   "posizione": 2,
+   "pilota": "juan-manuel-fangio",
+   "indice": 90.5,
+   "sessioni": 95,
+   "affidabile": true
+  },
+  {
+   "posizione": 3,
+   "pilota": "jackie-stewart",
+   "indice": 88.3,
+   "sessioni": 161,
+   "affidabile": true
+  },
+  {
+   "posizione": 4,
+   "pilota": "james-hunt",
+   "indice": 87.5,
+   "sessioni": 137,
+   "affidabile": true
+  },
+  {
+   "posizione": 5,
+   "pilota": "jochen-rindt",
+   "indice": 87.1,
+   "sessioni": 85,
+   "affidabile": true
+  },
+  {
+   "posizione": 6,
+   "pilota": "stirling-moss",
+   "indice": 87,
+   "sessioni": 104,
+   "affidabile": true
+  },
+  {
+   "posizione": 7,
+   "pilota": "jack-brabham",
+   "indice": 81.4,
+   "sessioni": 195,
+   "affidabile": true
+  },
+  {
+   "posizione": 8,
+   "pilota": "ayrton-senna",
+   "indice": 81,
+   "sessioni": 259,
+   "affidabile": true
+  },
+  {
+   "posizione": 9,
+   "pilota": "max-verstappen",
+   "indice": 81,
+   "sessioni": 470,
+   "affidabile": true
+  },
+  {
+   "posizione": 10,
+   "pilota": "ronnie-peterson",
+   "indice": 78.5,
+   "sessioni": 189,
+   "affidabile": true
+  },
+  {
+   "posizione": 11,
+   "pilota": "carlos-reutemann",
+   "indice": 76.8,
+   "sessioni": 241,
+   "affidabile": true
+  },
+  {
+   "posizione": 12,
+   "pilota": "dan-gurney",
+   "indice": 76,
+   "sessioni": 128,
+   "affidabile": true
+  },
+  {
+   "posizione": 13,
+   "pilota": "emerson-fittipaldi",
+   "indice": 75.5,
+   "sessioni": 241,
+   "affidabile": true
+  },
+  {
+   "posizione": 14,
+   "pilota": "michael-schumacher",
+   "indice": 75.2,
+   "sessioni": 543,
+   "affidabile": true
+  },
+  {
+   "posizione": 15,
+   "pilota": "bruce-mclaren",
+   "indice": 75.2,
+   "sessioni": 165,
+   "affidabile": true
+  },
+  {
+   "posizione": 16,
+   "pilota": "denny-hulme",
+   "indice": 74.2,
+   "sessioni": 190,
+   "affidabile": true
+  },
+  {
+   "posizione": 17,
+   "pilota": "alain-prost",
+   "indice": 74.2,
+   "sessioni": 339,
+   "affidabile": true
+  },
+  {
+   "posizione": 18,
+   "pilota": "john-surtees",
+   "indice": 73.7,
+   "sessioni": 163,
+   "affidabile": true
+  },
+  {
+   "posizione": 19,
+   "pilota": "carlos-pace",
+   "indice": 73.6,
+   "sessioni": 108,
+   "affidabile": true
+  },
+  {
+   "posizione": 20,
+   "pilota": "jody-scheckter",
+   "indice": 72.9,
+   "sessioni": 187,
+   "affidabile": true
+  },
+  {
+   "posizione": 21,
+   "pilota": "graham-hill",
+   "indice": 71.8,
+   "sessioni": 275,
+   "affidabile": true
+  },
+  {
+   "posizione": 22,
+   "pilota": "charles-leclerc",
+   "indice": 71.6,
+   "sessioni": 362,
+   "affidabile": true
+  },
+  {
+   "posizione": 23,
+   "pilota": "patrick-depailler",
+   "indice": 70.7,
+   "sessioni": 147,
+   "affidabile": true
+  },
+  {
+   "posizione": 24,
+   "pilota": "keke-rosberg",
+   "indice": 70.1,
+   "sessioni": 177,
+   "affidabile": true
+  },
+  {
+   "posizione": 25,
+   "pilota": "alan-jones",
+   "indice": 70,
+   "sessioni": 184,
+   "affidabile": true
+  },
+  {
+   "posizione": 26,
+   "pilota": "fernando-alonso",
+   "indice": 69.2,
+   "sessioni": 804,
+   "affidabile": true
+  },
+  {
+   "posizione": 27,
+   "pilota": "nico-rosberg",
+   "indice": 68.9,
+   "sessioni": 379,
+   "affidabile": true
+  },
+  {
+   "posizione": 28,
+   "pilota": "lewis-hamilton",
+   "indice": 68,
+   "sessioni": 763,
+   "affidabile": true
+  },
+  {
+   "posizione": 29,
+   "pilota": "lando-norris",
+   "indice": 67.9,
+   "sessioni": 331,
+   "affidabile": true
+  },
+  {
+   "posizione": 30,
+   "pilota": "mario-andretti",
+   "indice": 67.7,
+   "sessioni": 186,
+   "affidabile": true
+  },
+  {
+   "posizione": 31,
+   "pilota": "gilles-villeneuve",
+   "indice": 67.5,
+   "sessioni": 104,
+   "affidabile": true
+  },
+  {
+   "posizione": 32,
+   "pilota": "nelson-piquet",
+   "indice": 67.4,
+   "sessioni": 324,
+   "affidabile": true
+  },
+  {
+   "posizione": 33,
+   "pilota": "mike-hawthorn",
+   "indice": 67.1,
+   "sessioni": 80,
+   "affidabile": true
+  },
+  {
+   "posizione": 34,
+   "pilota": "vittorio-brambilla",
+   "indice": 66.8,
+   "sessioni": 111,
+   "affidabile": true
+  },
+  {
+   "posizione": 35,
+   "pilota": "niki-lauda",
+   "indice": 66.7,
+   "sessioni": 261,
+   "affidabile": true
+  },
+  {
+   "posizione": 36,
+   "pilota": "elio-de-angelis",
+   "indice": 66.2,
+   "sessioni": 164,
+   "affidabile": true
+  },
+  {
+   "posizione": 37,
+   "pilota": "sebastian-vettel",
+   "indice": 66.2,
+   "sessioni": 550,
+   "affidabile": true
+  },
+  {
+   "posizione": 38,
+   "pilota": "george-russell",
+   "indice": 66,
+   "sessioni": 327,
+   "affidabile": true
+  },
+  {
+   "posizione": 39,
+   "pilota": "chris-amon",
+   "indice": 65.5,
+   "sessioni": 158,
+   "affidabile": true
+  },
+  {
+   "posizione": 40,
+   "pilota": "carlos-sainz-jr",
+   "indice": 65.3,
+   "sessioni": 457,
+   "affidabile": true
+  },
+  {
+   "posizione": 41,
+   "pilota": "john-watson",
+   "indice": 65.3,
+   "sessioni": 242,
+   "affidabile": true
+  },
+  {
+   "posizione": 42,
+   "pilota": "nigel-mansell",
+   "indice": 65.2,
+   "sessioni": 281,
+   "affidabile": true
+  },
+  {
+   "posizione": 43,
+   "pilota": "riccardo-patrese",
+   "indice": 62.8,
+   "sessioni": 372,
+   "affidabile": true
+  },
+  {
+   "posizione": 44,
+   "pilota": "jean-alesi",
+   "indice": 62.7,
+   "sessioni": 315,
+   "affidabile": true
+  },
+  {
+   "posizione": 45,
+   "pilota": "pedro-rodriguez",
+   "indice": 61.7,
+   "sessioni": 83,
+   "affidabile": true
+  },
+  {
+   "posizione": 46,
+   "pilota": "heinz-harald-frentzen",
+   "indice": 61.5,
+   "sessioni": 245,
+   "affidabile": true
+  },
+  {
+   "posizione": 47,
+   "pilota": "jacky-ickx",
+   "indice": 61.4,
+   "sessioni": 187,
+   "affidabile": true
+  },
+  {
+   "posizione": 48,
+   "pilota": "jarno-trulli",
+   "indice": 61.2,
+   "sessioni": 415,
+   "affidabile": true
+  },
+  {
+   "posizione": 49,
+   "pilota": "gerhard-berger",
+   "indice": 61,
+   "sessioni": 326,
+   "affidabile": true
+  },
+  {
+   "posizione": 50,
+   "pilota": "mika-hakkinen",
+   "indice": 60.7,
+   "sessioni": 263,
+   "affidabile": true
+  },
+  {
+   "posizione": 51,
+   "pilota": "daniel-ricciardo",
+   "indice": 60.6,
+   "sessioni": 468,
+   "affidabile": true
+  },
+  {
+   "posizione": 52,
+   "pilota": "jean-pierre-jarier",
+   "indice": 60.6,
+   "sessioni": 203,
+   "affidabile": true
+  },
+  {
+   "posizione": 53,
+   "pilota": "rubens-barrichello",
+   "indice": 60.5,
+   "sessioni": 549,
+   "affidabile": true
+  },
+  {
+   "posizione": 54,
+   "pilota": "derek-warwick",
+   "indice": 60.4,
+   "sessioni": 222,
+   "affidabile": true
+  },
+  {
+   "posizione": 55,
+   "pilota": "jacques-laffite",
+   "indice": 60.2,
+   "sessioni": 266,
+   "affidabile": true
+  },
+  {
+   "posizione": 56,
+   "pilota": "damon-hill",
+   "indice": 59.9,
+   "sessioni": 194,
+   "affidabile": true
+  },
+  {
+   "posizione": 57,
+   "pilota": "alessandro-nannini",
+   "indice": 59.8,
+   "sessioni": 107,
+   "affidabile": true
+  },
+  {
+   "posizione": 58,
+   "pilota": "kimi-raikkonen",
+   "indice": 59.7,
+   "sessioni": 628,
+   "affidabile": true
+  },
+  {
+   "posizione": 59,
+   "pilota": "jochen-mass",
+   "indice": 59.7,
+   "sessioni": 176,
+   "affidabile": true
+  },
+  {
+   "posizione": 60,
+   "pilota": "patrick-tambay",
+   "indice": 59.6,
+   "sessioni": 173,
+   "affidabile": true
+  },
+  {
+   "posizione": 61,
+   "pilota": "jenson-button",
+   "indice": 59.4,
+   "sessioni": 535,
+   "affidabile": true
+  },
+  {
+   "posizione": 62,
+   "pilota": "robert-kubica",
+   "indice": 59.2,
+   "sessioni": 181,
+   "affidabile": true
+  },
+  {
+   "posizione": 63,
+   "pilota": "jean-pierre-beltoise",
+   "indice": 58.9,
+   "sessioni": 135,
+   "affidabile": true
+  },
+  {
+   "posizione": 64,
+   "pilota": "hans-joachim-stuck",
+   "indice": 58.8,
+   "sessioni": 106,
+   "affidabile": true
+  },
+  {
+   "posizione": 65,
+   "pilota": "jacques-villeneuve",
+   "indice": 58.6,
+   "sessioni": 266,
+   "affidabile": true
+  },
+  {
+   "posizione": 66,
+   "pilota": "pierre-gasly",
+   "indice": 58.2,
+   "sessioni": 370,
+   "affidabile": true
+  },
+  {
+   "posizione": 67,
+   "pilota": "mark-webber",
+   "indice": 58.1,
+   "sessioni": 372,
+   "affidabile": true
+  },
+  {
+   "posizione": 68,
+   "pilota": "thierry-boutsen",
+   "indice": 58.1,
+   "sessioni": 254,
+   "affidabile": true
+  },
+  {
+   "posizione": 69,
+   "pilota": "stefano-modena",
+   "indice": 58,
+   "sessioni": 107,
+   "affidabile": true
+  },
+  {
+   "posizione": 70,
+   "pilota": "clay-regazzoni",
+   "indice": 58,
+   "sessioni": 218,
+   "affidabile": true
+  },
+  {
+   "posizione": 71,
+   "pilota": "nico-hulkenberg",
+   "indice": 57.9,
+   "sessioni": 497,
+   "affidabile": true
+  },
+  {
+   "posizione": 72,
+   "pilota": "olivier-panis",
+   "indice": 57.9,
+   "sessioni": 251,
+   "affidabile": true
+  },
+  {
+   "posizione": 73,
+   "pilota": "pierluigi-martini",
+   "indice": 57.8,
+   "sessioni": 175,
+   "affidabile": true
+  },
+  {
+   "posizione": 74,
+   "pilota": "eddie-irvine",
+   "indice": 57.7,
+   "sessioni": 226,
+   "affidabile": true
+  },
+  {
+   "posizione": 75,
+   "pilota": "didier-pironi",
+   "indice": 57.5,
+   "sessioni": 115,
+   "affidabile": true
+  },
+  {
+   "posizione": 76,
+   "pilota": "ralf-schumacher",
+   "indice": 57.3,
+   "sessioni": 298,
+   "affidabile": true
+  },
+  {
+   "posizione": 77,
+   "pilota": "alexander-albon",
+   "indice": 57.3,
+   "sessioni": 267,
+   "affidabile": true
+  },
+  {
+   "posizione": 78,
+   "pilota": "isack-hadjar",
+   "indice": 57.2,
+   "sessioni": 80,
+   "affidabile": true
+  },
+  {
+   "posizione": 79,
+   "pilota": "nick-heidfeld",
+   "indice": 57.1,
+   "sessioni": 318,
+   "affidabile": true
+  },
+  {
+   "posizione": 80,
+   "pilota": "oliver-bearman",
+   "indice": 56.9,
+   "sessioni": 88,
+   "affidabile": true
+  },
+  {
+   "posizione": 81,
+   "pilota": "richie-ginther",
+   "indice": 56.7,
+   "sessioni": 91,
+   "affidabile": true
+  },
+  {
+   "posizione": 82,
+   "pilota": "harry-schell",
+   "indice": 56.5,
+   "sessioni": 86,
+   "affidabile": true
+  },
+  {
+   "posizione": 83,
+   "pilota": "alex-caffi",
+   "indice": 56.5,
+   "sessioni": 89,
+   "affidabile": true
+  },
+  {
+   "posizione": 84,
+   "pilota": "valtteri-bottas",
+   "indice": 56.4,
+   "sessioni": 498,
+   "affidabile": true
+  },
+  {
+   "posizione": 85,
+   "pilota": "antonio-giovinazzi",
+   "indice": 56.4,
+   "sessioni": 115,
+   "affidabile": true
+  },
+  {
+   "posizione": 86,
+   "pilota": "kimi-antonelli",
+   "indice": 56.3,
+   "sessioni": 89,
+   "affidabile": true
+  },
+  {
+   "posizione": 87,
+   "pilota": "oscar-piastri",
+   "indice": 56.2,
+   "sessioni": 178,
+   "affidabile": true
+  },
+  {
+   "posizione": 88,
+   "pilota": "jonathan-palmer",
+   "indice": 56.2,
+   "sessioni": 129,
+   "affidabile": true
+  },
+  {
+   "posizione": 89,
+   "pilota": "phil-hill",
+   "indice": 56,
+   "sessioni": 81,
+   "affidabile": true
+  },
+  {
+   "posizione": 90,
+   "pilota": "bruno-giacomelli",
+   "indice": 56,
+   "sessioni": 96,
+   "affidabile": true
+  },
+  {
+   "posizione": 91,
+   "pilota": "giancarlo-fisichella",
+   "indice": 55.9,
+   "sessioni": 384,
+   "affidabile": true
+  },
+  {
+   "posizione": 92,
+   "pilota": "derek-daly",
+   "indice": 55.9,
+   "sessioni": 85,
+   "affidabile": true
+  },
+  {
+   "posizione": 93,
+   "pilota": "marc-surer",
+   "indice": 55.7,
+   "sessioni": 136,
+   "affidabile": true
+  },
+  {
+   "posizione": 94,
+   "pilota": "juan-pablo-montoya",
+   "indice": 55.6,
+   "sessioni": 155,
+   "affidabile": true
+  },
+  {
+   "posizione": 95,
+   "pilota": "eddie-cheever",
+   "indice": 55.6,
+   "sessioni": 189,
+   "affidabile": true
+  },
+  {
+   "posizione": 96,
+   "pilota": "felipe-massa",
+   "indice": 55.4,
+   "sessioni": 494,
+   "affidabile": true
+  },
+  {
+   "posizione": 97,
+   "pilota": "heikki-kovalainen",
+   "indice": 55.3,
+   "sessioni": 200,
+   "affidabile": true
+  },
+  {
+   "posizione": 98,
+   "pilota": "maurice-trintignant",
+   "indice": 55.3,
+   "sessioni": 127,
+   "affidabile": true
+  },
+  {
+   "posizione": 99,
+   "pilota": "esteban-ocon",
+   "indice": 55,
+   "sessioni": 366,
+   "affidabile": true
+  },
+  {
+   "posizione": 100,
+   "pilota": "rene-arnoux",
+   "indice": 54.8,
+   "sessioni": 240,
+   "affidabile": true
+  }
+ ]
+}

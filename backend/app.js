@@ -75,7 +75,12 @@ const corsPubblico = cors({
     ],
     maxAge: 86400,
   });
-app.use((req, res, next) => req.path.startsWith("/api/admin") ? next() : corsPubblico(req, res, next));
+// Voti del sondaggio e iscrizione alle notifiche: gli unici percorsi pubblici che accettano scritture.
+const corsScritture = cors({ origin: "*", credentials: false, methods: ["GET", "POST", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Accept", "Content-Type", "X-Partecipante"], maxAge: 86400 });
+const PERCORSI_PERSONALI = require("./relational/funzioniApp").percorsiPersonali.map((p) => `/api/v2${p}`);
+app.use((req, res, next) => req.path.startsWith("/api/admin") ? next()
+  : PERCORSI_PERSONALI.includes(req.path) ? corsScritture(req, res, next) : corsPubblico(req, res, next));
 
 app.use(
   "/api",

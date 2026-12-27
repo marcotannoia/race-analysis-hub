@@ -9,7 +9,7 @@ async function scarica(url,maxBytes=30*1024*1024,{fetchImpl=fetch,attendi=ms=>ne
     throw new Error('Fonte post-GP non consentita');
   let r;
   for(let tentativo=0;tentativo<3;tentativo++){
-    r=await fetchImpl(url,{headers:{'User-Agent':'RaceAnalysisHub-post-gp','Accept':'application/json,text/html,application/pdf,*/*'},signal:AbortSignal.timeout(30000)});
+    r=await fetchImpl(url,{headers:{'User-Agent':'Mozilla/5.0 (compatible; document-reader)','Accept':'application/json,text/html,application/pdf,*/*'},signal:AbortSignal.timeout(30000)});
     if(r.ok)break;
     if(tentativo<2 && [429,500,502,503,504].includes(r.status)){
       await r.body?.cancel();await attendi(Math.min(5000,Math.max(1000*(tentativo+1),Number(r.headers.get('retry-after')||0)*1000)));
@@ -113,14 +113,18 @@ async function documentiEvento(slug) {
   return documenti;
 }
 
+// La più recente classifica finale pubblicata: una revisione sostituisce la precedente.
+function documentoFinale(documenti) {
+  return documenti.filter(d=>/\b(?:revised )?final race classification\b/i.test(d.titolo)&&!/provisional|recalled|withdrawn/i.test(d.titolo))
+    .sort((a,b)=>(b.pubblicatoIl||0)-(a.pubblicatoIl||0))[0]||null;
+}
+
 async function verificaFinale(slug,risultati) {
-  const documenti=await documentiEvento(slug);
-  const doc=documenti.filter(d=>/\b(?:revised )?final race classification\b/i.test(d.titolo)&&!/provisional/i.test(d.titolo))
-    .sort((a,b)=>(b.pubblicatoIl||0)-(a.pubblicatoIl||0))[0];
+  const doc=documentoFinale(await documentiEvento(slug));
   if(!doc)throw new Error('Classifica finale FIA non ancora disponibile');
   const buffer=await scarica(doc.url);
   confrontaClassifica(estraiClassifica(await estraiPaginePdf(buffer)),risultati);
   return {...doc,sha256:createHash('sha256').update(buffer).digest('hex')};
 }
 
-module.exports={scarica,ultimaRelease,leggiArchivio,acquisisciRelease,estraiClassifica,confrontaClassifica,verificaFinale,documentiEvento};
+module.exports={scarica,ultimaRelease,leggiArchivio,acquisisciRelease,estraiClassifica,confrontaClassifica,documentoFinale,verificaFinale,documentiEvento};

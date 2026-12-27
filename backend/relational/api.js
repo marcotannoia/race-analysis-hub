@@ -2,18 +2,19 @@ const express = require('express');
 
 function creaRouter({ readImpl = (tabella, parametri) => require('./letturaCatalogo').leggiCatalogo(tabella,parametri,require('../config/database').getPool()) } = {}) {
   const router = express.Router();
+  const funzioni=require('./funzioniApp');
   async function leggi(tabella, parametri = {}) {
     return readImpl(tabella, parametri);
   }
   router.use((req,res,next)=>{
     res.set('Cache-Control','no-store');
-    if (!['GET','HEAD','OPTIONS'].includes(req.method)) return res.status(405).set('Allow','GET, HEAD, OPTIONS').json({errore:'Sola lettura'});
+    if (!['GET','HEAD','OPTIONS'].includes(req.method) && !funzioni.scritturaConsentita(req.path,req.method)) return res.status(405).set('Allow','GET, HEAD, OPTIONS').json({errore:'Sola lettura'});
     if (req.method === 'OPTIONS') return res.sendStatus(204);
     next();
   });
   router.get('/',(req,res)=>res.json({versione:2,scala:{min:0,max:100,mancante:null},
     risorse:Object.keys(require('./risorse')),
-    servizi:require('./applicazione').percorsi.map(([p])=>p),
+    servizi:[...require('./applicazione').percorsi.map(([p])=>p),...funzioni.percorsiFunzioni],
     fonte:require('../data/f1db-v2026.17.0-derivato.json').metadati,documentazione:'/api/v2/openapi.json',automazione:'/api/v2/automazione'}));
   router.get('/openapi.json',(req,res)=>res.json(require('./openapi')));
   router.get('/automazione',async(req,res,next)=>{
@@ -55,6 +56,8 @@ function creaRouter({ readImpl = (tabella, parametri) => require('./letturaCatal
       } catch(e){next(e);}
     });
   }
+  // Prima dei servizi storici: i percorsi sono tutti nuovi e hanno una cache propria.
+  router.use(funzioni.creaRouterFunzioni());
   router.use(require('./applicazione').creaRouterApplicazione());
   router.use((req,res)=>res.status(404).json({errore:'ENDPOINT_NON_TROVATO'}));
   router.use((e,req,res,next)=>{

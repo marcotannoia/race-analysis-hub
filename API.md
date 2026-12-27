@@ -102,7 +102,7 @@ conditional requests to acknowledge an unchanged payload.
 | `GET` | `/api/v1/gare/{garaSlug}/scuderie/{scuderiaSlug}/analisi` | Single team analysis of the current GP |
 
 After qualifying, `/previsioni/piloti` (and the forecast in `/home`) switches from
-`fase: "pre_qualifica"` to `fase: "post_qualifica"`: the GP qualifying position weighs 50%
+`fase: "pre_qualifica"` to `fase: "post_qualifica"`: the GP qualifying position weighs 50% (80% at Monaco)
 and the other factors are scaled proportionally. The `qualifica` object reports source
 (`openf1` or `manuale`) and update time. Qualifying is fetched from OpenF1 every 10
 minutes after the session; the dashboard can force the fetch or enter the order manually
@@ -188,7 +188,7 @@ has 14 weighted criteria in nine groups and `confronti` also includes Sakhir and
 
 The response contains `fase` (`pre_qualifica` or `post_qualifica`) and `qualifica`
 (`disponibile`, `fonte`, `aggiornatoIl`, `pesoPercentuale`). After qualifying, the
-`qualificaGp` factor weighs 50% and the other factors are scaled proportionally;
+`qualificaGp` factor weighs 50% (80% at Monaco, see `qualifica.pesoPercentuale`) and the other factors are scaled proportionally;
 the team ranking uses `scuderiaQualificaGp`. Reconstructed backtest on rounds 2–20:
 Spearman 0.686 before qualifying and 0.718 after it; winners 3/19 and 12/19.
 Scores are descriptive indices, not win probabilities.
@@ -209,3 +209,40 @@ reliability index remains numeric in `analisi.affidabilita`,
 `analisi.valutazioni.affidabilita` and `analisi.recapNumerici.affidabilita.valore`.
 Do not replace the editorial field with a number: this prevents existing native
 clients from decoding driver profiles and comparisons.
+
+### App functions in API v2
+
+All routes are under `/api/v2`, accept `lingua` (`it`, `en`, `fr`, `pt`, `es`, `de`) and are described in the
+v2 OpenAPI contract, tag `Funzioni app`.
+
+| Area | Routes |
+| --- | --- |
+| Season | `/calendario`, `/calendario.ics`, `/calendario/favorevole` |
+| Tracks | `/piste`, `/piste/{circuitoId}`, `/piste/{circuitoId}/gomme`, `/piste/{circuitoId}/strategie` |
+| Archive | `/archivio/gare?anno=`, `/archivio/gare/{anno}/{round}`, `/accadde-oggi` |
+| Drivers | `/piloti/{pilotaSlug}/pagelle`, `/piloti/{pilotaSlug}/piste`, `/piloti/{pilotaSlug}/carriera`, `/traguardi`, `/confronti/multiplo?piloti=` |
+| Statistics | `/statistiche/affidabilita`, `/pit-stop`, `/rimonte`, `/parita-di-auto`, `/sorprese`; `/aggiornamenti-tecnici` |
+| Forecast | `/previsioni/weekend`, `/previsioni/simulatore`, `/previsioni/campionato`, `/previsioni/consigli` |
+| Survey | `/sondaggio`, `POST`/`DELETE /sondaggio/voto`, `/wrapped`, `/wrapped/personale` |
+| App | `/widget`, `/per-te?piloti=`, `/eventi?dopo=`, `/glossario`, `/automazione/weekend`, `POST`/`DELETE /dispositivi` |
+
+- `/sondaggio/voto` and `/dispositivi` are the only public routes that accept writes: 30 writes every 15 minutes
+  per address, bodies up to 4 kB. The participant is a random UUID v4 created on the device; no name, email or IP
+  address is stored. Send it in the body when voting and in `X-Partecipante` to read or delete one's own votes.
+  Personal answers are never cached.
+- Errors have the form `{"errore":"CODICE"}`. `404 PREVISIONE_NON_DISPONIBILE` means the automation has not run yet;
+  `503 FUNZIONE_NON_ATTIVA` means the survey and device tables are missing.
+- `tendenza` and `indiceFavore` compare a driver with their own average in the same car and season. In 2015–2026 a
+  clear tendency repeated in the same direction 55% of the time: present it as a hint, not a prediction.
+- `sostituzioni` in `/previsioni/weekend` lists the drivers replaced at this GP (`entra`, `esce`, `scuderia`).
+  A debutant without history has `slug` equal to the identifier and may lack number or nationality.
+- `null` means no data, never zero: `indiceFavore`, `tendenza`, `gareSuQuestaPista` and
+  `rimonteDiQuattroPostiPercentuale` are `null` without a sample. `gareConDati` and `pilotiConDati` give its size.
+- `/piste` returns `gareOsservate` and `affidabilita` next to `safetyCarPercentuale`: show them together, since the
+  sample is a few races per track.
+- Driver and team objects carry the same fields as v1: `abbreviazioneNome`, `numeroVettura`, `nazionalitaIso2`,
+  `nazionalitaIso3` and the team `abbreviazione`.
+- `/aggiornamenti-tecnici` quotes the FIA descriptions in their original language (`linguaDescrizioni: "en"`).
+- `/automazione/weekend` shows whether new results wait for the FIA (`risultati.inAttesaDellaFia`) and which rounds
+  already have ratings, tyre stints and safety car data (`risultati.roundsMisurati`).
+- `/eventi?dopo={ultimoId}` lists news in order. Use it for local notifications while push is not configured.

@@ -1,5 +1,36 @@
 # Changelog
 
+## App functions in API v2 — 2026-12-27
+
+- Add 35 `/api/v2` routes for the app: 2027 calendar with countdown and `.ics`, track pages, race archive,
+  driver ratings, careers and milestones, reliability, pit stops, positions gained, equal-car ranking,
+  surprises, technical upgrades, what-if simulator, championship simulation, picks, favourable calendar,
+  survey and wrapped, widget, favourites, 2–4 driver comparison, glossary, event feed and device registration.
+- Update the weekend forecast automatically with `motore-weekend-v1` after every session. Search grid
+  penalties in FIA documents and 11 news feeds 72, 55, 40, 24, 12, 6 and 1 hours before FP1 and 1, 6, 12 and
+  20 hours after the end of qualifying. News counts only when two independent publishers agree and state the
+  penalty as a fact: hypotheses, questions and predictions are discarded.
+- Import completed 2027 races from F1DB automatically, only after they match the FIA final classification.
+  Fix the import of tables that only have a key column.
+- Detect replaced drivers from the OpenF1 session lists and update forecast, survey and calendar.
+- Measure pace and tyre ratings, tyre stints and safety car periods of every new race automatically. Checked
+  against the published archive: 84 races, about 76,000 values, four differ by 0.1.
+- Return `null` instead of zero when a driver has no data on a track. Add the sample next to the safety car rate.
+- Name past Grands Prix in all six languages and check the app texts in `npm run verify-translations`.
+- Add `app.survey_vote` and `app.device` (migration `20261227100000`, not yet applied to production). Until
+  then those routes answer `503 FUNZIONE_NON_ATTIVA`. Push delivery also needs the `APNS_*` variables.
+
+## Monaco qualifying weight and weekend engine — 2026-12-26
+
+- After qualifying, the qualifying order weighs 80% at Monaco instead of 50%, for drivers and teams.
+  Twelve editions (2014–2026): mean error 2.01 → 1.73 positions.
+- Add the weekend engine `motore-weekend-v1` (`services/motoreWeekend.js`) and its command
+  `scripts/prevediWeekend.js`: ratings from times and gaps, weights estimated from past races, four
+  weekend stages, win probabilities, live OpenF1 sessions. The public API still uses the weighted model.
+- Held-out seasons 2023–2026 (87 GPs), regular-finisher error: Thursday 2.49 → 2.43, after Friday
+  practice 2.41, before qualifying 2.35, after qualifying 2.01 → 1.95. Winners 35 → 37 on Thursday,
+  51 → 53 after qualifying. Method and limits: `docs/modello-piloti/MOTORE-WEEKEND.md`.
+
 ## Startup resilience — 2026-12-26
 
 - Retry the startup database reads for up to three minutes when PostgreSQL is temporarily unavailable

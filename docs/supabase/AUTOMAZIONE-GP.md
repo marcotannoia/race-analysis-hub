@@ -61,7 +61,39 @@ almeno dieci piloti e tutti i numeri vettura presenti nel catalogo; altrimenti n
 salva nulla e riprova. Lo stato è in `editorial.automation_state` (`qualifica_gp`),
 viene ricaricato all'avvio e svuota la cache pubblica a ogni modifica. Un ordine
 inserito dalla dashboard non viene sovrascritto senza `forza`. La previsione passa
-a `post_qualifica` con la qualifica al 50%.
+a `post_qualifica` con la qualifica al 50% (80% a Monaco).
+
+## Previsione del weekend, penalità dalla rete e risultati 2027
+
+Con `AUTO_GP_ENABLED=true` il server esegue un giro ogni 5 minuti (`services/app/automazione.js`):
+
+1. **Orari**: ogni 12 ore rilegge da OpenF1 sessioni, spostamenti e cancellazioni.
+2. **Penalità**: cerca nei documenti FIA e in 11 testate 72, 55, 40, 24, 12, 6 e 1 ora prima della FP1 e 1, 6, 12 e
+   20 ore dopo la fine della qualifica. Un documento FIA basta da solo; una notizia vale solo se afferma la penalità
+   come un fatto e due editori diversi riportano la stessa, altrimenti resta `da_confermare` e non cambia la previsione.
+   L'indirizzo della stagione FIA viene trovato da solo.
+3. **Previsione**: la ricalcola dopo ogni ricerca e ogni sessione, in un processo separato.
+4. **Sostituzioni**: dalla seconda sessione del weekend legge da OpenF1 chi è in pista. Il sostituto entra in
+   previsione, sondaggio e calendario; il titolare torna da solo. Se la stessa sostituzione si ripete per due GP
+   di fila vale anche per il seguente. La prima libera non conta, perché vi girano i giovani.
+5. **Risultati**: dopo la gara controlla F1DB ogni 30 minuti. Una gara completa entra, in una transazione, solo se
+   posizioni e punti coincidono con l'ultima classifica finale FIA. Altrimenti aspetta e riprova ogni ora.
+6. **Voti, gomme e safety car**: importata la gara, scarica i giri da OpenF1 in un processo separato e salva voti di
+   passo e gomme, stint e neutralizzazioni. Se i giri sono incompleti riprova ogni ora; dopo tre giorni accetta le
+   gare con almeno il 40% dei giri.
+7. **Avvisi**: scrive le novità in `/api/v2/eventi` e, se le variabili `APNS_*` sono presenti, le invia ai telefoni.
+
+Un riavvio recupera gli orari saltati con una sola ricerca. Se la FIA limita le richieste, la lettura riprende dai
+documenti mancanti dopo 15 minuti, fino a quattro volte. Lo stato è in `editorial.automation_state` (`app_weekend`,
+`app_calendario`, `app_gare`) ed è leggibile da `/api/v2/automazione/weekend`.
+
+Verifica su cinque weekend del 2026 (Azerbaigian, Bahrein, San Paolo, Las Vegas, Qatar): le penalità lette dai
+documenti FIA coincidono con quelle di F1DB per tutti i piloti.
+
+Il sito della FIA a volte rifiuta le richieste automatiche: in quel caso i risultati nuovi restano in attesa e
+`/api/v2/automazione/weekend` lo segnala con `inAttesaDellaFia`.
+
+Restano manuali: i codici Pirelli (C1-C6) scelti per ogni gara 2027 e il prospetto 2027 pilota per pista.
 
 ## Persistenza e controlli
 

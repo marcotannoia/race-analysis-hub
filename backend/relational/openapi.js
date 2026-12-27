@@ -59,3 +59,5 @@ delete documento.components.schemas.GaraBreve.properties.stato.const;
 documento.components.schemas.GaraBreve.properties.stato.enum=['attuale'];
 for(const p of ['/api/v2/gare/{garaSlug}','/api/v2/gare/{garaSlug}/piloti/{pilotaSlug}/analisi','/api/v2/gare/{garaSlug}/scuderie/{scuderiaSlug}/analisi'])
   documento.paths[p].get.description='Disponibile esclusivamente il Gran Premio attuale; gli altri GP restituiscono 404. Valutazioni numeriche 0–100 o null.';
+Object.assign(documento.paths,require('./funzioniApp').contratto());
+documento.tags=[...(documento.tags || []),{name:'Funzioni app',description:'Calendario, piste, archivio, piloti, previsione automatica, sondaggio e servizi per l\'app.'}];

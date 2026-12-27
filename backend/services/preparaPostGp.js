@@ -161,4 +161,4 @@ function preparaPostGp({fonte,documenti,adesso=new Date(),rettifiche=[]}){
  return {current,target,conclusi,anno,modifiche,scores,sessioni,anagrafichePiloti,gare:gare.filter(g=>g.year===anno),
    runtime:{snapshot,campioni,evidenze:require('./runtimeF1db').evidenzeCorrenti(require('../data/evidenze-giri-2023-2026.json'))},ausiliarie,ultimoRound,stagioneCompletata:!successiva};
 }
-module.exports={preparaPostGp,giornataTerminata,righeSessione,snake,FUSI};
+module.exports={preparaPostGp,giornataTerminata,righeSessione,snake,FUSI,TIPI};

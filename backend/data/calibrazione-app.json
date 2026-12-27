@@ -1,0 +1,133 @@
+{
+ "versione": "calibrazione-app-v1",
+ "metodo": "Misure sulle gare 2014-2026 con previsioni fatte solo da dati anteriori.",
+ "gare": 275,
+ "penalita": {
+  "posizioniPerPosto": 0.135,
+  "casi": 265
+ },
+ "gara": {
+  "scalaGiovedi": 1.45,
+  "nonClassificati": 0.148
+ },
+ "deriva": {
+  "inizioStagione": 0.431,
+  "traGare": 0.086,
+  "perGara": 0.095,
+  "pilota": 0.105
+ },
+ "pioggia": {
+  "gareBagnate": 20,
+  "freno": 13,
+  "piloti": {
+   "max-verstappen": {
+    "posizioniGuadagnate": 0.23,
+    "gare": 19
+   },
+   "fernando-alonso": {
+    "posizioniGuadagnate": 0.55,
+    "gare": 19
+   },
+   "esteban-ocon": {
+    "posizioniGuadagnate": -0.37,
+    "gare": 18
+   },
+   "lewis-hamilton": {
+    "posizioniGuadagnate": -0.3,
+    "gare": 20
+   },
+   "george-russell": {
+    "posizioniGuadagnate": 0.06,
+    "gare": 17
+   },
+   "charles-leclerc": {
+    "posizioniGuadagnate": -1.55,
+    "gare": 17
+   },
+   "pierre-gasly": {
+    "posizioniGuadagnate": 0.33,
+    "gare": 18
+   },
+   "carlos-sainz-jr": {
+    "posizioniGuadagnate": -0.85,
+    "gare": 16
+   },
+   "lando-norris": {
+    "posizioniGuadagnate": 0.63,
+    "gare": 18
+   },
+   "oscar-piastri": {
+    "posizioniGuadagnate": -0.64,
+    "gare": 19
+   },
+   "valtteri-bottas": {
+    "posizioniGuadagnate": 0.27,
+    "gare": 10
+   },
+   "guanyu-zhou": {
+    "posizioniGuadagnate": 0.24,
+    "gare": 8
+   },
+   "alexander-albon": {
+    "posizioniGuadagnate": 0.68,
+    "gare": 14
+   },
+   "yuki-tsunoda": {
+    "posizioniGuadagnate": -0.21,
+    "gare": 17
+   },
+   "sergio-perez": {
+    "posizioniGuadagnate": -0.65,
+    "gare": 13
+   },
+   "nico-hulkenberg": {
+    "posizioniGuadagnate": 0.97,
+    "gare": 17
+   },
+   "logan-sargeant": {
+    "posizioniGuadagnate": 0.08,
+    "gare": 7
+   },
+   "lance-stroll": {
+    "posizioniGuadagnate": 1.1,
+    "gare": 16
+   },
+   "kevin-magnussen": {
+    "posizioniGuadagnate": 0.27,
+    "gare": 7
+   },
+   "daniel-ricciardo": {
+    "posizioniGuadagnate": 0.38,
+    "gare": 6
+   },
+   "liam-lawson": {
+    "posizioniGuadagnate": 0.63,
+    "gare": 7
+   },
+   "oliver-bearman": {
+    "posizioniGuadagnate": -0.21,
+    "gare": 9
+   },
+   "kimi-antonelli": {
+    "posizioniGuadagnate": 0.44,
+    "gare": 9
+   },
+   "isack-hadjar": {
+    "posizioniGuadagnate": -0.47,
+    "gare": 6
+   },
+   "franco-colapinto": {
+    "posizioniGuadagnate": 0.07,
+    "gare": 7
+   },
+   "gabriel-bortoleto": {
+    "posizioniGuadagnate": -0.64,
+    "gare": 7
+   },
+   "arvid-lindblad": {
+    "posizioniGuadagnate": -0.46,
+    "gare": 4
+   }
+  }
+ }
+}

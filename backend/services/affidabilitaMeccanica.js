@@ -11,4 +11,4 @@ function affidabilitaMeccanica(righe) {
     metodo:'100 × (partenze con causa nota − guasti tecnici) / partenze con causa nota. DNS esclusi; incidenti e collisioni non sono guasti. Esiti ambigui esclusi dal campione. Indice storico, non probabilità futura.',
     fonti:[require('./overallSemantici').FONTE]};
 }
-module.exports={affidabilitaMeccanica};
+module.exports={affidabilitaMeccanica,TECNICI,ESTERNI};

@@ -26,6 +26,22 @@ authors of F1DB. CC BY 4.0 also allows commercial use, but those who share
 or show derived data must maintain proper attribution, the reference
 to the license and the indication of the changes.
 
+## Session data
+
+Calendar sessions, live qualifying orders, lap times, tyre stints, pit stops, race control
+messages and safety car periods come from OpenF1, an unofficial project not associated with
+Formula 1. OpenF1 is distributed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0):
+
+- Project: https://openf1.org
+- License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Race Analysis Hub filters these data and derives its own ratings from them: race pace, tyre
+duration and degradation, safety car frequency, session forecasts. OpenF1 is intended for
+educational, personal, research and non-commercial fan use; other uses must be agreed with
+its authors. The permission to reuse the answers of Race Analysis Hub given in `LICENSE.md`
+does not extend to third-party data, which stay under their own licence.
+
 ## Driver and team master data
 
 Car numbers, sporting codes and driver nationalities are retained

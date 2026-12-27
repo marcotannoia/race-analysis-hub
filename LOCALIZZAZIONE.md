@@ -124,7 +124,8 @@ database. `npm start` keeps the normal production database behavior.
 
 ## Reusers and company integrations
 
-The official API is read-only. A company that changes an editorial field in
+The official API is read-only, except for survey votes and device registration in API v2.
+A company that changes an editorial field in
 its own software creates a derived content version and is responsible for all
 six translations of that change. Keep source text and translations together,
 invalidate translations when the source changes, rerun the same structural

@@ -1,0 +1,848 @@
+{
+ "stagione": 2027,
+ "fonte": "https://api.openf1.org/v1/sessions?year=2027",
+ "verificatoIl": "2026-12-27T00:00:00Z",
+ "unita": "istanti UTC; scartoOrario è il fuso locale del circuito",
+ "test": [
+  {
+   "meetingKey": 1309,
+   "luogo": "Sakhir",
+   "giorni": [
+    {
+     "inizio": "2027-02-24T04:00:00Z",
+     "fine": "2027-02-24T12:00:00Z"
+    },
+    {
+     "inizio": "2027-02-25T04:00:00Z",
+     "fine": "2027-02-25T12:00:00Z"
+    },
+    {
+     "inizio": "2027-02-26T04:00:00Z",
+     "fine": "2027-02-26T12:00:00Z"
+    },
+    {
+     "inizio": "2027-02-27T04:00:00Z",
+     "fine": "2027-02-27T12:00:00Z"
+    }
+   ]
+  }
+ ],
+ "gare": [
+  {
+   "round": 1,
+   "circuitId": "bahrain",
+   "meetingKey": 1310,
+   "scartoOrario": "03:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-03-12T11:30:00Z",
+     "fine": "2027-03-12T12:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-03-12T15:30:00Z",
+     "fine": "2027-03-12T16:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-03-13T12:00:00Z",
+     "fine": "2027-03-13T13:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-03-13T16:00:00Z",
+     "fine": "2027-03-13T17:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-03-14T15:00:00Z",
+     "fine": "2027-03-14T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "circuitId": "jeddah",
+   "meetingKey": 1311,
+   "scartoOrario": "03:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-03-19T13:30:00Z",
+     "fine": "2027-03-19T14:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-03-19T17:00:00Z",
+     "fine": "2027-03-19T18:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-03-20T13:30:00Z",
+     "fine": "2027-03-20T14:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-03-20T17:00:00Z",
+     "fine": "2027-03-20T18:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-03-21T18:00:00Z",
+     "fine": "2027-03-21T20:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "circuitId": "melbourne",
+   "meetingKey": 1312,
+   "scartoOrario": "10:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-04-02T02:30:00Z",
+     "fine": "2027-04-02T03:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-04-02T06:30:00Z",
+     "fine": "2027-04-02T07:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-04-03T02:00:00Z",
+     "fine": "2027-04-03T03:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-04-03T06:00:00Z",
+     "fine": "2027-04-03T07:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-04-04T05:00:00Z",
+     "fine": "2027-04-04T07:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "circuitId": "suzuka",
+   "meetingKey": 1313,
+   "scartoOrario": "09:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-04-09T02:30:00Z",
+     "fine": "2027-04-09T03:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-04-09T06:30:00Z",
+     "fine": "2027-04-09T07:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-04-10T02:00:00Z",
+     "fine": "2027-04-10T03:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-04-10T06:00:00Z",
+     "fine": "2027-04-10T07:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-04-11T06:00:00Z",
+     "fine": "2027-04-11T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "circuitId": "shanghai",
+   "meetingKey": 1314,
+   "scartoOrario": "08:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-04-16T05:30:00Z",
+     "fine": "2027-04-16T06:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-04-16T09:00:00Z",
+     "fine": "2027-04-16T10:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-04-17T04:30:00Z",
+     "fine": "2027-04-17T05:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-04-17T08:00:00Z",
+     "fine": "2027-04-17T09:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-04-18T07:00:00Z",
+     "fine": "2027-04-18T09:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "circuitId": "miami",
+   "meetingKey": 1315,
+   "scartoOrario": "-04:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-04-30T17:30:00Z",
+     "fine": "2027-04-30T18:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-04-30T21:00:00Z",
+     "fine": "2027-04-30T22:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-05-01T16:30:00Z",
+     "fine": "2027-05-01T17:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-05-01T20:00:00Z",
+     "fine": "2027-05-01T21:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-05-02T20:00:00Z",
+     "fine": "2027-05-02T22:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "circuitId": "montreal",
+   "meetingKey": 1316,
+   "scartoOrario": "-04:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-05-21T16:30:00Z",
+     "fine": "2027-05-21T17:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-05-21T20:30:00Z",
+     "fine": "2027-05-21T21:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-05-22T16:00:00Z",
+     "fine": "2027-05-22T17:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-05-22T20:00:00Z",
+     "fine": "2027-05-22T21:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-05-23T19:00:00Z",
+     "fine": "2027-05-23T21:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "circuitId": "monaco",
+   "meetingKey": 1317,
+   "scartoOrario": "02:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-06-04T10:30:00Z",
+     "fine": "2027-06-04T11:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-06-04T14:30:00Z",
+     "fine": "2027-06-04T15:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-06-05T10:00:00Z",
+     "fine": "2027-06-05T11:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-06-05T14:00:00Z",
+     "fine": "2027-06-05T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-06-06T13:00:00Z",
+     "fine": "2027-06-06T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "circuitId": "portimao",
+   "meetingKey": 1318,
+   "scartoOrario": "01:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-06-18T12:30:00Z",
+     "fine": "2027-06-18T13:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-06-18T16:00:00Z",
+     "fine": "2027-06-18T17:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-06-19T11:30:00Z",
+     "fine": "2027-06-19T12:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-06-19T15:00:00Z",
+     "fine": "2027-06-19T16:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-06-20T14:00:00Z",
+     "fine": "2027-06-20T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "circuitId": "silverstone",
+   "meetingKey": 1319,
+   "scartoOrario": "01:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-07-02T11:30:00Z",
+     "fine": "2027-07-02T12:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-07-02T15:30:00Z",
+     "fine": "2027-07-02T16:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-07-03T11:00:00Z",
+     "fine": "2027-07-03T12:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-07-03T15:00:00Z",
+     "fine": "2027-07-03T16:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-07-04T14:00:00Z",
+     "fine": "2027-07-04T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "circuitId": "spielberg",
+   "meetingKey": 1320,
+   "scartoOrario": "02:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-07-09T11:30:00Z",
+     "fine": "2027-07-09T12:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-07-09T15:00:00Z",
+     "fine": "2027-07-09T16:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-07-10T10:30:00Z",
+     "fine": "2027-07-10T11:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-07-10T14:00:00Z",
+     "fine": "2027-07-10T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-07-11T13:00:00Z",
+     "fine": "2027-07-11T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "circuitId": "spa-francorchamps",
+   "meetingKey": 1321,
+   "scartoOrario": "02:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-07-23T11:30:00Z",
+     "fine": "2027-07-23T12:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-07-23T15:00:00Z",
+     "fine": "2027-07-23T16:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-07-24T10:30:00Z",
+     "fine": "2027-07-24T11:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-07-24T14:00:00Z",
+     "fine": "2027-07-24T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-07-25T13:00:00Z",
+     "fine": "2027-07-25T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "circuitId": "hungaroring",
+   "meetingKey": 1322,
+   "scartoOrario": "02:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-07-30T11:30:00Z",
+     "fine": "2027-07-30T12:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-07-30T15:00:00Z",
+     "fine": "2027-07-30T16:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-07-31T10:30:00Z",
+     "fine": "2027-07-31T11:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-07-31T14:00:00Z",
+     "fine": "2027-07-31T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-08-01T13:00:00Z",
+     "fine": "2027-08-01T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "circuitId": "monza",
+   "meetingKey": 1323,
+   "scartoOrario": "02:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-09-03T10:30:00Z",
+     "fine": "2027-09-03T11:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-09-03T14:30:00Z",
+     "fine": "2027-09-03T15:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-09-04T10:00:00Z",
+     "fine": "2027-09-04T11:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-09-04T14:00:00Z",
+     "fine": "2027-09-04T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-09-05T13:00:00Z",
+     "fine": "2027-09-05T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "circuitId": "madring",
+   "meetingKey": 1324,
+   "scartoOrario": "02:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-09-10T11:30:00Z",
+     "fine": "2027-09-10T12:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-09-10T15:00:00Z",
+     "fine": "2027-09-10T16:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-09-11T10:30:00Z",
+     "fine": "2027-09-11T11:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-09-11T14:00:00Z",
+     "fine": "2027-09-11T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-09-12T13:00:00Z",
+     "fine": "2027-09-12T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "circuitId": "baku",
+   "meetingKey": 1325,
+   "scartoOrario": "04:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-09-24T08:30:00Z",
+     "fine": "2027-09-24T09:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-09-24T12:00:00Z",
+     "fine": "2027-09-24T13:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-09-25T08:30:00Z",
+     "fine": "2027-09-25T09:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-09-25T12:00:00Z",
+     "fine": "2027-09-25T13:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-09-26T11:00:00Z",
+     "fine": "2027-09-26T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "circuitId": "istanbul",
+   "meetingKey": 1326,
+   "scartoOrario": "03:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-10-01T10:30:00Z",
+     "fine": "2027-10-01T11:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-10-01T14:00:00Z",
+     "fine": "2027-10-01T15:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-10-02T09:30:00Z",
+     "fine": "2027-10-02T10:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-10-02T13:00:00Z",
+     "fine": "2027-10-02T14:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-10-03T12:00:00Z",
+     "fine": "2027-10-03T14:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "circuitId": "marina-bay",
+   "meetingKey": 1327,
+   "scartoOrario": "08:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-10-08T09:30:00Z",
+     "fine": "2027-10-08T10:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-10-08T13:00:00Z",
+     "fine": "2027-10-08T14:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-10-09T09:30:00Z",
+     "fine": "2027-10-09T10:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-10-09T13:00:00Z",
+     "fine": "2027-10-09T14:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-10-10T12:00:00Z",
+     "fine": "2027-10-10T14:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "circuitId": "austin",
+   "meetingKey": 1328,
+   "scartoOrario": "-05:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-10-22T17:30:00Z",
+     "fine": "2027-10-22T18:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-10-22T21:00:00Z",
+     "fine": "2027-10-22T22:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-10-23T17:30:00Z",
+     "fine": "2027-10-23T18:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-10-23T21:00:00Z",
+     "fine": "2027-10-23T22:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-10-24T20:00:00Z",
+     "fine": "2027-10-24T22:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "circuitId": "mexico-city",
+   "meetingKey": 1329,
+   "scartoOrario": "-06:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-10-29T17:30:00Z",
+     "fine": "2027-10-29T18:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-10-29T21:00:00Z",
+     "fine": "2027-10-29T22:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-10-30T17:30:00Z",
+     "fine": "2027-10-30T18:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-10-30T21:00:00Z",
+     "fine": "2027-10-30T22:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-10-31T20:00:00Z",
+     "fine": "2027-10-31T22:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "circuitId": "interlagos",
+   "meetingKey": 1330,
+   "scartoOrario": "-03:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-11-05T14:30:00Z",
+     "fine": "2027-11-05T15:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-11-05T18:30:00Z",
+     "fine": "2027-11-05T19:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-11-06T14:00:00Z",
+     "fine": "2027-11-06T15:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-11-06T18:00:00Z",
+     "fine": "2027-11-06T19:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-11-07T17:00:00Z",
+     "fine": "2027-11-07T19:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "circuitId": "las-vegas",
+   "meetingKey": 1331,
+   "scartoOrario": "-08:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-11-19T00:30:00Z",
+     "fine": "2027-11-19T01:30:00Z"
+    },
+    {
+     "tipo": "fp2",
+     "inizio": "2027-11-19T04:00:00Z",
+     "fine": "2027-11-19T05:00:00Z"
+    },
+    {
+     "tipo": "fp3",
+     "inizio": "2027-11-20T00:30:00Z",
+     "fine": "2027-11-20T01:30:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-11-20T04:00:00Z",
+     "fine": "2027-11-20T05:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-11-21T04:00:00Z",
+     "fine": "2027-11-21T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "circuitId": "lusail",
+   "meetingKey": 1332,
+   "scartoOrario": "03:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-12-03T13:30:00Z",
+     "fine": "2027-12-03T14:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-12-03T17:30:00Z",
+     "fine": "2027-12-03T18:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-12-04T14:00:00Z",
+     "fine": "2027-12-04T15:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-12-04T18:00:00Z",
+     "fine": "2027-12-04T19:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-12-05T16:00:00Z",
+     "fine": "2027-12-05T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "circuitId": "yas-marina",
+   "meetingKey": 1333,
+   "scartoOrario": "04:00",
+   "annullata": false,
+   "sessioni": [
+    {
+     "tipo": "fp1",
+     "inizio": "2027-12-10T09:30:00Z",
+     "fine": "2027-12-10T10:30:00Z"
+    },
+    {
+     "tipo": "qualifica_sprint",
+     "inizio": "2027-12-10T13:30:00Z",
+     "fine": "2027-12-10T14:14:00Z"
+    },
+    {
+     "tipo": "sprint",
+     "inizio": "2027-12-11T10:00:00Z",
+     "fine": "2027-12-11T11:00:00Z"
+    },
+    {
+     "tipo": "qualifica",
+     "inizio": "2027-12-11T14:00:00Z",
+     "fine": "2027-12-11T15:00:00Z"
+    },
+    {
+     "tipo": "gara",
+     "inizio": "2027-12-12T13:00:00Z",
+     "fine": "2027-12-12T15:00:00Z"
+    }
+   ]
+  }
+ ]
+}
