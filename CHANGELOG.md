@@ -1,5 +1,11 @@
 # Changelog
 
+## Calendar in race order — 2026-12-28
+
+- Keep the Grands Prix in the order they are run: when OpenF1 moves a race, it takes its new place in the list and in
+  the next Grand Prix, and keeps its round number.
+- Give the race day of the circuit in `/api/v2/stagione`: Las Vegas is on 20 November 2027, not on the 21st (UTC).
+
 ## Survey votes on the public domain — 2026-12-28
 
 - Accept votes, their deletion and the personal summary on `www.race-analysis-hub.it`: CloudFront rejected them, so the

@@ -15,6 +15,11 @@ const gpPerRound = (round) => dati.gare.find((g) => g.round === round) || null;
 const prossimoGp = (adesso = Date.now()) => valide().find((g) => fine(g, 'gara') + 2 * ORA > adesso) || null;
 const ultimoGp = (adesso = Date.now()) => valide().filter((g) => fine(g, 'gara') + 2 * ORA <= adesso).at(-1) || null;
 
+// L'ultimo GP corso prima di questo: conta la data, perché una gara spostata tiene il suo numero di round.
+const gpPrima = (gp) => valide().findLast((g) => inizio(g, 'gara') < inizio(gp, 'gara')) || null;
+// Il giorno della gara è quello del circuito: a Las Vegas si corre il sabato sera, quando in UTC è già domenica.
+const dataGara = (gp) => { const [, segno, ore, minuti] = /^([+-]?)(\d{2}):(\d{2})/.exec(gp.scartoOrario); return new Date(inizio(gp, 'gara') + (segno === '-' ? -1 : 1) * (ore * ORA + minuti * 60000)).toISOString().slice(0, 10); };
+
 function vista(gp, lingua = 'it', adesso = Date.now()) {
   if (!gp) return null;
   const f1 = inizio(gp, 'fp1'), termine = fine(gp, 'gara');
@@ -72,9 +77,10 @@ function unisciSessioni(righe, base = dati, adesso = Date.now()) {
     const annullata = mie.some((r) => TIPI[r.session_name] === 'gara' && r.is_cancelled === true);
     if (orari(sessioni) !== orari(g.sessioni) || annullata !== g.annullata) { cambi++; g.sessioni = sessioni; g.annullata = annullata; }
   }
+  nuovo.gare.sort((a, b) => inizio(a, 'gara') - inizio(b, 'gara')); // una gara spostata passa al suo posto nell'elenco
   nuovo.verificatoIl = new Date(adesso).toISOString();
   return { calendario: nuovo, cambi };
 }
 const imposta = (nuovo) => { if (nuovo?.stagione === BASE.stagione && nuovo.gare?.length === BASE.gare.length) dati = nuovo; };
 
-module.exports = { ORA, GIORNO, TIPI, valide, haSprint, prossimoGp, ultimoGp, gpPerRound, inizio, fine, vista, calendario, ics, unisciSessioni, imposta, corrente: () => dati, stagione: () => dati.stagione };
+module.exports = { ORA, GIORNO, TIPI, valide, haSprint, prossimoGp, ultimoGp, gpPerRound, gpPrima, dataGara, inizio, fine, vista, calendario, ics, unisciSessioni, imposta, corrente: () => dati, stagione: () => dati.stagione };

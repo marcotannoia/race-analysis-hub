@@ -67,7 +67,7 @@ async function cercaPenalita(s, gp, { adesso, dip }) {
   // Documenti FIA rimasti a metà: si completano da soli dopo un quarto d'ora, senza ripetere le notizie.
   const completa = !scadute.length && s.fiaRiprova?.tentativi > 0 && adesso >= s.fiaRiprova.dal;
   if (!scadute.length && !completa) return false;
-  const piloti = await dip.cognomi(), prima = cal.valide().filter((g) => g.round < gp.round).at(-1) ?? null;
+  const piloti = await dip.cognomi(), prima = cal.gpPrima(gp);
   // Solo notizie uscite dopo la gara precedente (o negli ultimi 10 giorni): prima riguardano un altro GP.
   const da = Math.max(prima ? cal.fine(prima, 'gara') : 0, cal.inizio(gp, 'fp1') - 10 * cal.GIORNO);
   const [n, f] = await Promise.allSettled([completa ? null : dip.notizie(piloti, { da, a: adesso }),

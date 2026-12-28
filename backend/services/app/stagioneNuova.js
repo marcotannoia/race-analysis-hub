@@ -67,7 +67,7 @@ async function stagione(lingua) {
     const [gara, qualifica] = await Promise.all([dati.sessione(g.raceId, 'RACE_RESULT'), dati.sessione(g.raceId, 'QUALIFYING_RESULT')]), chi = (r) => { const p = a.pilota(r.pilota); return { posizione: r.testo, pilota: p.nome, codice: p.codice }; };
     return { round: g.round, data: g.data, nome: nomeGp(g.circuitId, lingua), circuito: nome(g.circuitId), qualifiche: qualifica.map((r) => ({ ...chi(r), q1: r.q1, q2: r.q2, q3: r.q3 })), gara: gara.map((r) => ({ ...chi(r), tempo: r.tempo ?? r.distacco ?? r.ritiro, punti: r.punti ?? 0 })) };
   }));
-  return { stagione: anno, passati, prossimi: cal.valide().filter((g) => !fatti.has(g.round)).map((g) => ({ round: g.round, data: g.sessioni.find((s) => s.tipo === 'gara').inizio.slice(0, 10), nome: nomeGp(g.circuitId, lingua), circuito: nome(g.circuitId) })),
+  return { stagione: anno, passati, prossimi: cal.valide().filter((g) => !fatti.has(g.round)).map((g) => ({ round: g.round, data: cal.dataGara(g), nome: nomeGp(g.circuitId, lingua), circuito: nome(g.circuitId) })),
     fonte: { nome: 'F1DB', url: 'https://github.com/f1db/f1db', licenza: 'CC BY 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by/4.0/', versione: '', modifiche: '' } };
 }
 

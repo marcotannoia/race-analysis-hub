@@ -69,6 +69,14 @@ test('calendario: 24 GP, 10 sprint, inverno, cancellazioni e file per il telefon
   const f = cal.ics('fr'); assert.ok(f.endsWith('END:VCALENDAR\r\n')); assert.ok(f.split('\r\n').every((r) => Buffer.byteLength(r) <= 75)); assert.equal(f.match(/BEGIN:VEVENT/g).length, 120); assert.equal(new Set(f.match(/UID:.*/g)).size, 120);
 });
 
+test('calendario: i GP seguono l\'ordine in cui si corrono, anche dopo uno spostamento, con la data del circuito', () => {
+  const base = require('../data/sessioni-2027.json'), ufficiale = require('../data/calendario-2027.json').gare;
+  assert.deepEqual(base.gare.map((g) => [g.round, g.circuitId, cal.dataGara(g)]), ufficiale.map(([round, id, , , fine]) => [round, id, fine]));
+  const righe = [['Practice 1', '26T11:30'], ['Qualifying', '27T16:00'], ['Race', '28T15:00']].map(([session_name, d]) => ({ meeting_key: 1310, session_name, date_start: `2027-11-${d}:00+00:00`, date_end: `2027-11-${d.slice(0, 3)}18:00:00+00:00`, is_cancelled: false }));
+  const { calendario } = cal.unisciSessioni(righe, base); assert.deepEqual(calendario.gare.slice(-3).map((g) => g.circuitId), ['bahrain', 'lusail', 'yas-marina']);
+  cal.imposta(calendario); try { assert.equal(cal.prossimoGp(Date.parse('2027-03-01')).circuitId, 'jeddah'); assert.equal(cal.gpPrima(cal.gpPerRound(1)).circuitId, 'las-vegas'); assert.equal(cal.gpPrima(cal.gpPerRound(2)), null); } finally { cal.imposta(base); }
+});
+
 const griglia = (n = 22) => Array.from({ length: n }, (_, i) => ({ pilota: `p${i + 1}`, scuderia: `s${i >> 1}`, posizione: i + 1, punteggio: 1.8 - i * 0.17 }));
 test('penalità e pioggia spostano i piloti senza perderne nessuno', () => {
   const v = griglia(), { classifica, costi } = calcoli.applicaPenalita(v, [{ pilota: 'p1', posti: 10 }, { pilota: 'p2', fondo: true }, { pilota: 'p22', posti: 5 }]);
