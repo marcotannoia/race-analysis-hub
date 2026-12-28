@@ -66,27 +66,27 @@ npm run build:cloudfront
 ```
 
 The command generates `frontend/dist` configuring the frontend to call `/api`
-on the same domain. CloudFront then needs to forward `/api/v1*` and `/api/v2*` to the backend
-Render and keep queries in the cache key. Hashed files
+on the same domain. CloudFront then needs to forward the API paths to the
+Render backend, with their queries. Hashed files
 below `assets/` can be
 kept in cache for one year; `index.html` and favicon must instead use
 `no-cache`. After uploading to S3, you must invalidate at least `/*` on the
 CloudFront distribution.
 
-Verified configuration uses HTTPS origin
-`f1-stats-5v93.onrender.com`, `/api/v1*` and `/api/v2*` behaviors, and policy
-`race-analysis-hub-api-v1-cache` for both. The policy forwards and includes in the key all
-queries, so that the parameters that are not allowed reach validation and cannot be
-reuse a valid answer. Does not forward cookies and accepts Brotli/Gzip compression. TTL
-minimum, default, and maximum are 0, 60, and 300 seconds, respectively. This
-Configuration uses existing pay-as-you-go distribution and does not introduce
-A new service with a fixed fee.
+Configuration verified on December 28, 2026: HTTPS origin `f1-stats-5v93.onrender.com` and four behaviors, in this order.
 
-**Known limit (December 28, 2026).** Both behaviors allow only `GET`, `HEAD` and `OPTIONS` and do not forward
-`X-Partecipante`. Through the public domain, survey votes and device registration answer `403` and
-`/api/v2/wrapped/personale` answers `400`; on the Render host they work. To use them on the public domain,
-add behaviors for `/api/v2/sondaggio/voto`, `/api/v2/wrapped/personale` and `/api/v2/dispositivi` that allow all
-methods, disable the cache and forward `X-Partecipante`.
+| Path | Methods | Forwards |
+|---|---|---|
+| `/api/v2/sondaggio/voto` | all | all headers except `Host`, and the query |
+| `/api/v2/wrapped/personale` | `GET`, `HEAD`, `OPTIONS` | all headers except `Host`, and the query |
+| `/api/v1*`, `/api/v2*` | `GET`, `HEAD`, `OPTIONS` | the query only |
+
+CloudFront does not cache any API answer: the shared cache is the one in the backend. The first two must stay above
+`/api/v2*`, otherwise votes from the app answer `403`. `/api/v2/dispositivi` is not open on the public domain because the
+app does not use it yet: before enabling push notices add the same behavior as the first row.
+
+To check without voting, with a random UUID: `DELETE /api/v2/sondaggio/voto` with the `X-Partecipante` header must answer
+`200` and `{"cancellati":0}`.
 
 Full example, using dedicated variables to avoid publishing to the
 Wrong buckets or distribution:

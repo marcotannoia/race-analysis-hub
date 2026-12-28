@@ -1,5 +1,10 @@
 # Changelog
 
+## Survey votes on the public domain — 2026-12-28
+
+- Accept votes, their deletion and the personal summary on `www.race-analysis-hub.it`: CloudFront rejected them, so the
+  app could not send them. The app does not need an update.
+
 ## 2027 by default and Monday check — 2026-12-28
 
 - Answer for the 2027 season in API v2 and on the website. Standings, current Grand Prix, qualifying and driver forecast

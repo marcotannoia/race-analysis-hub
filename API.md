@@ -64,9 +64,9 @@ The v1 answers `2xx` explain (v2 is described in [Cache in API v2](#cache-in-api
 - `RateLimit` and `RateLimit-Policy`, with the boundary state applied.
 
 The backend's application cache considers a request without
-`lingua` is the same request with `?lingua=it`. CloudFront retains
-all queries in their own key for the bad parameters to arrive
-to validation. Errors and health checks use `Cache-Control: no-store`.
+`lingua` is the same request with `?lingua=it`. CloudFront
+forwards every query to the backend without caching, so the bad parameters
+arrive to validation. Errors and health checks use `Cache-Control: no-store`.
 
 The default limit is 1,000 requests per 15 minutes per IP address. If
 An external backend synchronizes the data and distributes it from its own cache, the
@@ -297,9 +297,8 @@ v2 OpenAPI contract, tag `Funzioni app`.
 | App | `/widget`, `/per-te?piloti=`, `/eventi?dopo=`, `/glossario`, `/automazione/weekend`, `POST`/`DELETE /dispositivi` |
 
 - `/sondaggio/voto` and `/dispositivi` are the only public routes that accept writes: 30 writes every 15 minutes
-  per address, bodies up to 4 kB. Send them, and `/wrapped/personale`, to `https://f1-stats-5v93.onrender.com`: the
-  public domain goes through CloudFront, which today rejects `POST` and `DELETE` with `403` and drops
-  `X-Partecipante`. The participant is a random UUID v4 created on the device; no name, email or IP
+  per address, bodies up to 4 kB. `/sondaggio/voto` works on the public domain; `/dispositivi` only on
+  `https://f1-stats-5v93.onrender.com`. The participant is a random UUID v4 created on the device; no name, email or IP
   address is stored. Send it in the body when voting and in `X-Partecipante` to read or delete one's own votes.
   Personal answers are never cached.
 - Survey answers live only until the next survey opens, on the Thursday of the next Grand Prix: then the automation
