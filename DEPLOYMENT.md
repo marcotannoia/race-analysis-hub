@@ -9,8 +9,8 @@ single service. In production, the frontend uses `/api` on the same domain if
 
 ```text
 NODE_ENV=production
-MONGO_URL=mongodb+srv://...
-DATABASE_NAME=f1_stats
+DATA_PROVIDER=postgres
+DATABASE_CONNECTION=postgresql://...
 PORT=5002
 HOST=0.0.0.0
 FRONTEND_URL=https://www.esempio.it
@@ -19,9 +19,21 @@ RATE_LIMIT_MAX=1000
 API_CACHE_TTL_SECONDS=300
 API_CACHE_MAX_ENTRIES=500
 SERVE_FRONTEND=true
+FIA_MONITOR_ENABLED=true
+AUTO_GP_ENABLED=true
+AUTO_GP_INTERVAL_MINUTES=30
+ADMIN_TOKEN=...
+ADMIN_PW=...
 ```
 
-`FRONTEND_URL` accepts multiple sources separated by commas. MongoDB credentials
+`AUTO_GP_ENABLED` also starts the weekend automation of the app functions
+([details](docs/supabase/AUTOMAZIONE-GP.md)). Push notifications stay off until `APNS_KEY_P8`, `APNS_KEY_ID`,
+`APNS_TEAM_ID` and `APNS_TOPIC` are all set; until then the app reads the news from `/api/v2/eventi`.
+
+A push to `master` publishes the server on Render and applies the new migrations in `supabase/migrations` to the
+production database. It does not update the static files on S3.
+
+`FRONTEND_URL` accepts multiple sources separated by commas. Database credentials
 must be configured in the platform secrets manager and not in a
 file included in the deployment.
 
@@ -54,7 +66,7 @@ npm run build:cloudfront
 ```
 
 The command generates `frontend/dist` configuring the frontend to call `/api`
-on the same domain. CloudFront then needs to forward `/api/v1*` to the backend
+on the same domain. CloudFront then needs to forward `/api/v1*` and `/api/v2*` to the backend
 Render and keep queries in the cache key. Hashed files
 below `assets/` can be
 kept in cache for one year; `index.html` and favicon must instead use
@@ -62,14 +74,19 @@ kept in cache for one year; `index.html` and favicon must instead use
 CloudFront distribution.
 
 Verified configuration uses HTTPS origin
-`f1-stats-5v93.onrender.com`, `/api/v1*` behavior, and policy
-`race-analysis-hub-api-v1-cache`. The policy forwards and includes in the key all
+`f1-stats-5v93.onrender.com`, `/api/v1*` and `/api/v2*` behaviors, and policy
+`race-analysis-hub-api-v1-cache` for both. The policy forwards and includes in the key all
 queries, so that the parameters that are not allowed reach validation and cannot be
-reuse a valid answer; lawful integrations only use
-`lingua`. Does not forward cookies and accepts Brotli/Gzip compression. TTL
+reuse a valid answer. Does not forward cookies and accepts Brotli/Gzip compression. TTL
 minimum, default, and maximum are 0, 60, and 300 seconds, respectively. This
 Configuration uses existing pay-as-you-go distribution and does not introduce
 A new service with a fixed fee.
+
+**Known limit (December 28, 2026).** Both behaviors allow only `GET`, `HEAD` and `OPTIONS` and do not forward
+`X-Partecipante`. Through the public domain, survey votes and device registration answer `403` and
+`/api/v2/wrapped/personale` answers `400`; on the Render host they work. To use them on the public domain,
+add behaviors for `/api/v2/sondaggio/voto`, `/api/v2/wrapped/personale` and `/api/v2/dispositivi` that allow all
+methods, disable the cache and forward `X-Partecipante`.
 
 Full example, using dedicated variables to avoid publishing to the
 Wrong buckets or distribution:
@@ -133,18 +150,26 @@ catalogue in six languages, with no cross-language fallback. For preview only,
 do not run `seed`, S3 syncs, or CloudFront invalidations.
 
 - rotate the credentials used during development;
-- limit the MongoDB Atlas IP Access List to service addresses;
-- assign the MongoDB user only the necessary permissions;
+- assign the database user only the necessary permissions;
 - use HTTPS exclusively;
 - configure variables in the platform secrets manager;
 - Run `npm audit`, build, lint, `npm --prefix backend test`, and verify
 the endpoint `/api/v1/health`;
 - Use a shared store for the rate limit if the backend will have multiple instances.
 
+For API v2, also verify that:
+
+- `npm --prefix backend run lint:api:v2` reports a valid contract;
+- `/api/docs` shows both versions in the menu;
+- `GET /api/v2/home` answers with 2027, 24 races and 22 drivers, and `GET /api/v2/home?anno=2026` with the archive;
+- `GET /api/v2/home?anno=2025` returns `404 STAGIONE_NON_DISPONIBILE`;
+- `GET /api/v2/automazione/weekend` returns `inErrore: false` and a recent `ultimoControlloIl`;
+- `GET /api/v2/sondaggio` does not return `503`, which would mean that the `app` tables are missing.
+
 For release `1.16.0`, also verify that:
 
 - `GET /api/v1` returns `"versione": "1.16.0"`;
-- `GET /api/v1/home` exhibits Baku as the current race and 22 participants;
+- `GET /api/v1/home` exhibits the current race and 22 participants;
 - `GET /api/v1/piloti` exhibits the complete seasonal catalog of 23 drivers;
 - the Red Bull and Racing Bulls cards derive their respective drivers from the
 current GP grid;
@@ -152,15 +177,8 @@ current GP grid;
 call only;
 - `GET /api/v1/home` exposes `garaAttuale.ordineCalendario` and
 `metadati.totaleGareCalendario`, separated from the internal editorial sequence;
-- the ranking uses the `statistico-editoriale-v3` model, with overall weights
-100%: 42% car-circuit compatibility, 28% results on the two most similar
-completed circuits, 10% relevant technical updates, 8% driver performance in
-the last three GPs, 5% 2026 driver trend, qualifying 3%, historical 2%, and
-team performance in the last three GPs 2%; the response also exposes the two
-selected circuits and their similarity percentages.
-With a penalty
-confirmed, the penalty can affect up to 35% and all other factors
-they are reproportioned to the remaining 65%;
+- the ranking uses the `dinamico-similarita-meteo-v2` model, with the weights described in
+[API.md](API.md#forecast-model--revised-november-12-2026); after qualifying `fase` becomes `post_qualifica`;
 - `GET /api/v1/lingue` lists the six languages exactly;
 - `GET /api/v1/stagione?lingua=de` returns `lingua: "de"`, 23 localized Grand
   Prix names and a localized F1DB transformation notice;
@@ -192,7 +210,7 @@ explicitly the provisional status and remain neutral in the forecast calculation
 The visible Grand Prix change does not require a new build. From the folder
 main just run `npm run gp`: the first run prepares the module
 `backend/data/aggiornamento-gp.json`, while the next one, after the
-compiling and setting `"pronto": true`, updating MongoDB and moving
+compiling and setting `"pronto": true`, updating PostgreSQL and moving
 automatically the flag `attuale` on the following race. The file used is
 kept in `backend/data/archivio-gp/` as an editorial source; do not insert
 credentials.

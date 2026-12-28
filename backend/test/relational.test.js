@@ -79,11 +79,11 @@ test('servizi v2: lingua, errori, cache e contratto numerico condiviso col clien
   const server=api.listen(0,'127.0.0.1');await new Promise(r=>server.once('listening',r));
   const base=`http://127.0.0.1:${server.address().port}/api/v2`;
   try{
-    const r=await fetch(`${base}/piloti/leclerc?lingua=en`);
+    const r=await fetch(`${base}/piloti/leclerc?lingua=en&anno=2026`);
     assert.equal(r.status,200);assert.equal(r.headers.get('content-language'),'en');
     const dati=await r.json();assert.deepEqual(dati.analisi.prestazioni,{passoGara:'testo v1 conservato',affidabilita:null});
     assert.equal(dati.analisi.valutazioni.passoGara,0);
-    const cached=await fetch(`${base}/piloti/leclerc?lingua=en`);
+    const cached=await fetch(`${base}/piloti/leclerc?lingua=en&anno=2026`);
     assert.deepEqual(await cached.json(),dati);assert.equal(chiamate,1);
     assert.equal((await fetch(`${base}/piloti/leclerc?foo=1`)).status,400);
     assert.equal((await fetch(`${base}/piloti/leclerc?lingua=xx`)).status,400);

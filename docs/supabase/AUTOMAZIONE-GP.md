@@ -3,7 +3,18 @@
 ## Funzionamento
 
 Il backend Render Starter esegue il controllo all'avvio e poi ogni 30 minuti.
-Non dipende dal computer locale. Il calendario configurato è quello del 2026.
+Non dipende dal computer locale.
+
+Ci sono due automazioni separate:
+
+| | Catalogo 2026 | Funzioni dell'app, stagione 2027 |
+|---|---|---|
+| Serve | API v1 e v2 con `anno=2026` | sito, API v2 e funzioni dell'app |
+| Prossimo GP | campo `attuale` nel database | calendario 2027 aggiornato da OpenF1 |
+| Frequenza | 30 minuti | 5 minuti |
+| Stato pubblico | `/api/v2/automazione` | `/api/v2/automazione/weekend` |
+
+Le sezioni fino a "Qualifica del sabato" riguardano la prima; la stagione 2026 è conclusa.
 
 Il passaggio al GP successivo avviene soltanto quando:
 
@@ -72,7 +83,7 @@ Con `AUTO_GP_ENABLED=true` il server esegue un giro ogni 5 minuti (`services/app
    20 ore dopo la fine della qualifica. Un documento FIA basta da solo; una notizia vale solo se afferma la penalità
    come un fatto e due editori diversi riportano la stessa, altrimenti resta `da_confermare` e non cambia la previsione.
    L'indirizzo della stagione FIA viene trovato da solo.
-3. **Previsione**: la ricalcola dopo ogni ricerca e ogni sessione, in un processo separato.
+3. **Previsione**: la ricalcola dopo ogni ricerca, ogni sessione e ogni gara importata, in un processo separato.
 4. **Sostituzioni**: dalla seconda sessione del weekend legge da OpenF1 chi è in pista. Il sostituto entra in
    previsione, sondaggio e calendario; il titolare torna da solo. Se la stessa sostituzione si ripete per due GP
    di fila vale anche per il seguente. La prima libera non conta, perché vi girano i giovani.
@@ -81,7 +92,31 @@ Con `AUTO_GP_ENABLED=true` il server esegue un giro ogni 5 minuti (`services/app
 6. **Voti, gomme e safety car**: importata la gara, scarica i giri da OpenF1 in un processo separato e salva voti di
    passo e gomme, stint e neutralizzazioni. Se i giri sono incompleti riprova ogni ora; dopo tre giorni accetta le
    gare con almeno il 40% dei giri.
-7. **Avvisi**: scrive le novità in `/api/v2/eventi` e, se le variabili `APNS_*` sono presenti, le invia ai telefoni.
+7. **Prospetto pilota per pista**: si ricalcola quando entra una gara o i suoi voti, con le formule
+   dell'[archivio](../archivio-stagioni-2027.md#gare-del-2027). Riscrive solo le righe cambiate.
+8. **Avvisi**: scrive le novità in `/api/v2/eventi` e, se le variabili `APNS_*` sono presenti, le invia ai telefoni.
+9. **Voti del sondaggio**: quando apre il sondaggio di un GP cancella le risposte dei precedenti. Da quel momento il
+   riepilogo della gara passata risponde `404 WRAPPED_NON_DISPONIBILE`.
+
+### Controllo del lunedì
+
+Ogni lunedì dalle 6 (ora italiana) i passi ripartono tutti, anche nelle settimane senza gara (`services/app/lunedi.js`).
+Il controllo si chiude quando sono vere tutte queste condizioni:
+
+| Voce | Condizione |
+|---|---|
+| `calendario` | orari riletti da OpenF1 in questa settimana |
+| `risultati` | ogni gara corsa è in archivio e coincide con la classifica FIA |
+| `voti` | passo, gomme e safety car misurati per ogni gara in archivio |
+| `prospetto` | ricalcolato con tutte le gare in archivio |
+| `previsione` | calcolata per il prossimo GP con i risultati dell'ultima gara |
+
+Ciò che manca si ritenta con i tempi indicati sopra finché non è completo; le voci aperte sono in
+`controlloLunedi.mancano`. Se il server era fermo, il controllo parte al riavvio. Il ricalcolo del lunedì non manda avvisi.
+
+Le classifiche delle sessioni (`/api/v2/sessioni/{round}/{sessione}`) non passano dall'automazione: si leggono da OpenF1
+quando qualcuno le chiede e restano solo in memoria. Se i tempi non ci sono ancora si riprova al massimo una volta al
+minuto. Qualifica, sprint e gara passano ai risultati in archivio appena vengono importati.
 
 Un riavvio recupera gli orari saltati con una sola ricerca. Se la FIA limita le richieste, la lettura riprende dai
 documenti mancanti dopo 15 minuti, fino a quattro volte. Lo stato è in `editorial.automation_state` (`app_weekend`,
@@ -93,7 +128,12 @@ documenti FIA coincidono con quelle di F1DB per tutti i piloti.
 Il sito della FIA a volte rifiuta le richieste automatiche: in quel caso i risultati nuovi restano in attesa e
 `/api/v2/automazione/weekend` lo segnala con `inAttesaDellaFia`.
 
-Restano manuali: i codici Pirelli (C1-C6) scelti per ogni gara 2027 e il prospetto 2027 pilota per pista.
+Il sito e i servizi v2 (home, classifiche, schede, confronti) usano gli stessi dati: iscritti, prossimo GP e punti si
+aggiornano da soli.
+
+Se GitHub limita le richieste, l'ultima release F1DB si legge dalla pagina delle release, con lo stesso controllo SHA-256.
+
+Restano manuali i codici Pirelli (C1-C6) scelti per ogni gara 2027.
 
 ## Persistenza e controlli
 
@@ -104,6 +144,9 @@ controlla che GP e documenti non siano cambiati durante l'acquisizione.
 la versione F1DB e lo snapshot runtime. Il backup viene costruito in PostgreSQL
 per contenere l'uso della memoria del backend. Le precedenti registrazioni manuali
 sono conservate nell'audit.
+
+Prima di rispondere, le API controllano al massimo ogni 30 secondi se c'è un aggiornamento post-GP. Il controllo
+legge solo la data dell'ultima modifica e, con i dati già in memoria, le pagine non lo aspettano.
 
 Non vengono esposti nuovi accessi diretti al database. L'endpoint pubblico è:
 

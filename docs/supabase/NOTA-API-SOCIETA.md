@@ -1,5 +1,14 @@
 # API FantaStats — nota per l'integrazione
 
+> **Aggiornamento del 28 dicembre 2026.** Le sezioni sotto descrivono il rilascio di ottobre. Da allora:
+>
+> - la v2 ha le funzioni dell'app: calendario, piste, archivio, pagelle, statistiche, previsione del weekend, sondaggio;
+> - home, stagione, classifiche, schede e confronti v2 rispondono sulla stagione 2027; con `anno=2026` su quella conclusa;
+> - v1: nessun percorso o campo tolto;
+> - i dettagli per GP riguardano solo il Gran Premio in archivio: gli altri rispondono `404`.
+>
+> Percorsi, differenze tra le stagioni, cache ed errori sono nella [guida API](../../API.md#api-v2).
+
 Stato al 18 ottobre 2026, ore 12:32 Europe/Rome: rilascio pubblicato su Render
 e verificato sul dominio pubblico (commit applicativo `d0c825a`).
 Il database Supabase sincronizzato è `druzzflduoeqfhywkumx`, organizzazione FantaStats.
@@ -84,8 +93,8 @@ Esempio di percorso:
 
 Il client web usa ora `/api/v2`. Gli endpoint v1 restano disponibili.
 Le analisi v2 contengono `valutazioni`, `valutazioniPerAnno`, `overall`, fonti e
-posizioni storiche strutturate. I campi legacy `prestazioni`, `datiPerAnno`,
-`considerazioniFinali` e le sintesi testuali dei risultati non sono presenti.
+posizioni storiche strutturate. Conservano anche i campi testuali della v1, come `prestazioni`,
+`datiPerAnno` e `considerazioniFinali`.
 Penalità e aggiornamenti tecnici confermati restano informazioni fattuali testuali.
 
 Oltre agli elenchi già documentati, la v2 aggiunge:
@@ -113,16 +122,13 @@ restano distinti: `{dati,paginazione}`, `limit` 1–100 e `offset` 0–1000000.
 
 `iscrizioni`: filtri `anno`, `gara`, `pilota`, `scuderia`.
 `risultati`: stessi filtri più `sessione` (per esempio `RACE_RESULT`).
-Dettagli e analisi per GP sono disponibili per tutti i 12 GP del catalogo,
-con stato `conclusa`, `attuale` o `futura`, non soltanto per il GP attuale.
-Il filtro `gara` dello storico seleziona il circuito del GP del catalogo; aggiungere
-`anno` per scegliere l'edizione. Senza filtri sono consultabili tutti i risultati
-importati, anche per piloti e circuiti non presenti nel catalogo applicativo.
+Dettagli, analisi ed elenchi per GP riguardano solo il Gran Premio in archivio e, per i risultati, le sue edizioni
+precedenti: aggiungere `anno` per scegliere l'edizione. Per le altre gare usare `/api/v2/archivio/gare`.
 Gli ID F1DB sono `gara_id`, `pilota_id`, `scuderia_id`, `circuito_id`.
 `dati` conserva le colonne della sessione e le loro unità originali, inclusi tempi,
 punti e stati: non sono indici 0–100.
 
-Esempio: `/api/v2/risultati?anno=2024&gara=usa-austin&pilota=leclerc&sessione=RACE_RESULT`.
+Esempio: `/api/v2/risultati?anno=2024&gara=abu-dhabi-yas-marina&pilota=leclerc&sessione=RACE_RESULT`.
 
 Questa estensione riutilizza il corpus F1DB v2026.17.0 già verificato; non dichiara
 risultati sportivi nuovi. La verifica del rilascio completo è registrata in

@@ -114,3 +114,10 @@ test('risultati: una gara vale solo se coincide con l’ultima classifica finale
   assert.deepEqual(await prova(finale, { finale: risultati }), { verificate: [1], problemi: [] }); assert.deepEqual((await prova(finale + revisione, { finale: sbagliata, revisione: risultati })).verificate, [1], 'conta la revisione');
   assert.match((await prova(finale, { finale: sbagliata })).problemi[0], /round 1: .*vettura 3/); assert.match((await prova(doc('p', 'Doc 50 - Provisional Race Classification', '18:00'), {})).problemi[0], /non ancora disponibile/);
 });
+
+test('il calendario riletto dal database, con i campi in altro ordine, non risulta cambiato', () => {
+  const base = require('../data/sessioni-2027.json'), nomi = Object.fromEntries(Object.entries(cal.TIPI).map(([k, v]) => [v, k])), girato = { ...base, gare: base.gare.map((g) => ({ ...g, sessioni: g.sessioni.map(({ tipo, inizio, fine }) => ({ fine, tipo, inizio })) })) };
+  const righe = base.gare.flatMap((g) => g.sessioni.map((s) => ({ meeting_key: g.meetingKey, session_name: nomi[s.tipo], date_start: s.inizio, date_end: s.fine, is_cancelled: g.annullata })));
+  assert.equal(cal.unisciSessioni(righe, girato).cambi, 0);
+  righe[0].date_start = new Date(Date.parse(righe[0].date_start) - 1800000).toISOString(); assert.equal(cal.unisciSessioni(righe, girato).cambi, 1);
+});

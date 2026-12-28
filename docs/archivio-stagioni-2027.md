@@ -40,11 +40,22 @@ Dati per pilota di ogni gara dal 2023 sui circuiti del calendario 2027, più l'i
   osservazioni convenzionali, come negli overall pubblicati. `basis` distingue
   `storico_circuito_e_stagione` da `solo_stagione`.
 
+## Gare del 2027
+
+Dalla prima gara del 2027 voti, stint e safety car si aggiungono da soli dopo ogni GP, con le stesse formule
+([automazione](supabase/AUTOMAZIONE-GP.md)). Restano manuali i codici Pirelli.
+
+Anche il prospetto si aggiorna da solo (`services/app/prospetto.js`), con formule e pesi invariati. La stagione di riferimento
+diventa l'insieme delle gare più recenti, lungo quanto la stagione precedente: ogni gara 2027 prende il posto della più
+vecchia del 2026. Prima della prima gara i valori coincidono con quelli dell'archivio (528 righe su 528).
+
 ## API v2 (sola lettura)
 
 - `/api/v2/prospetto`: tutti i circuiti 2027, in ordine di gara e poi di overall. Filtri `anno`,
   `circuito`, `pilota`, `scuderia`; esempio `/api/v2/prospetto?circuito=monza`.
 - `/api/v2/stint-gomme` e `/api/v2/mescole`: solo il circuito del GP attuale.
+- `/api/v2/piste/{circuitoId}/gomme`: durata e degrado su qualunque pista; con `anno` anche i singoli set.
+- `/api/v2/piloti/{pilotaSlug}/pagelle`: voti gara per gara.
 
 Massimo 100 righe per pagina: le 528 del prospetto si leggono con `limit` e `offset`.
 

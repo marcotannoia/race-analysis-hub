@@ -3,7 +3,7 @@ const cal = require('./calendario'), iscritti = require('./iscritti');
 const CHIAVE = 'app_weekend', CHIAVE_CALENDARIO = 'app_calendario';
 // La parte che riparte da zero a ogni Gran Premio.
 const gpVuoto = () => ({ gp: null, ricerche: {}, ultimaRicerca: null, notizie: [], fia: [], fiaEsaminati: {}, fiaRiprova: null, penalita: [], fase: null, classifica: [], calcolataIl: null, giovedi: [], sessioniViste: 0, iscritti: null, annunci: {}, votiPuliti: false });
-const vuoto = () => ({ versione: 1, ...gpVuoto(), modello: null, storico: [], eventi: [], prossimoEvento: 1, ultimoInviato: 0, iscrittiPrima: null, importazione: { versione: null, provataIl: 0, rounds: [], verificate: {}, inAttesa: [], misurate: {}, misureProvate: {} }, ultimoErrore: null, ultimoControlloIl: null, previsioneProvataIl: 0, calendarioProvatoIl: 0 });
+const vuoto = () => ({ versione: 1, ...gpVuoto(), modello: null, storico: [], eventi: [], prossimoEvento: 1, ultimoInviato: 0, iscrittiPrima: null, importazione: { versione: null, provataIl: 0, rounds: [], verificate: {}, inAttesa: [], misurate: {}, misureProvate: {} }, previsioneRisultati: '{}', prospetto: { firma: null, provatoIl: 0, calcolatoIl: null }, lunedi: null, ultimoErrore: null, ultimoControlloIl: null, previsioneProvataIl: 0, calendarioProvatoIl: 0 });
 let stato = vuoto(), lettoIl = 0, versioni = {}, lettura = null;
 const db = () => require('../../config/database');
 
@@ -15,7 +15,7 @@ async function scrivi(client, chiave, valore) {
 const segnaControllo = (client, chiave) => client.query('update editorial.automation_state set checked_at=now() where job_name=$1', [chiave]);
 
 // Uno stato scritto da una versione precedente riceve i campi nuovi.
-function usa(s) { const base = vuoto(); stato = { ...base, ...s, importazione: { ...base.importazione, ...s.importazione } }; iscritti.imposta(stato.iscritti); }
+function usa(s) { const base = vuoto(); stato = { ...base, ...s, importazione: { ...base.importazione, ...s.importazione }, prospetto: { ...base.prospetto, ...s.prospetto } }; iscritti.imposta(stato.iscritti); }
 
 // Scarica solo ciò che è cambiato dall'ultima lettura.
 async function ricarica(client = db().getPool()) {

@@ -1,12 +1,16 @@
 # Public API Guide
 
-The Race Analysis Hub v1 API is public, anonymous, read-only, and returns
-JSON. The full executable contract is available at
-[Swagger](https://f1-stats-5v93.onrender.com/api/docs) and the
-[OpenAPI 3.1 specification](https://f1-stats-5v93.onrender.com/api/v1/openapi.json).
+The Race Analysis Hub APIs are public, anonymous, and return JSON. There are two versions:
 
-The current application version is `1.16.0`. Integrations must use
-`GET`, `HEAD`, or `OPTIONS`; no API keys are required. The following examples
+| Version | Use it for | Contract |
+|---|---|---|
+| v1 | Published integrations: the Grand Prix in the archive and the 2026 season | [OpenAPI v1](https://f1-stats-5v93.onrender.com/api/v1/openapi.json) |
+| v2 | New integrations: everything in v1, the 2027 season, paginated lists and the app functions | [OpenAPI v2](https://f1-stats-5v93.onrender.com/api/v2/openapi.json) |
+
+[Swagger](https://f1-stats-5v93.onrender.com/api/docs) shows both: choose the version in the menu at the top.
+
+The current application version is `1.16.0`. No API keys are required. Integrations must use
+`GET`, `HEAD`, or `OPTIONS`; only survey votes and device registration in v2 accept writes. The following examples
 show relative paths, which can be used on the public domain or on the backend
 local `http://127.0.0.1:5002`.
 
@@ -51,7 +55,7 @@ of a team if one of the drivers lined up does not yet have such indicators.
 
 ## Cache and Request Limit
 
-The answers `2xx` explain:
+The v1 answers `2xx` explain (v2 is described in [Cache in API v2](#cache-in-api-v2)):
 
 - `Cache-Control: public, max-age=60, s-maxage=300, stale-while-revalidate=60`;
 - `ETag`, to be kept and returned with `If-None-Match`;
@@ -210,6 +214,72 @@ reliability index remains numeric in `analisi.affidabilita`,
 Do not replace the editorial field with a number: this prevents existing native
 clients from decoding driver profiles and comparisons.
 
+## API v2
+
+The v2 has three groups of routes, all under `/api/v2`. `GET /api/v2` lists them.
+
+| Group | Routes | Answer |
+|---|---|---|
+| Lists | `/piloti`, `/scuderie`, `/gare`, `/circuiti`, `/iscrizioni`, `/risultati`, `/metriche`, `/valutazioni`, `/stint-gomme`, `/mescole`, `/prospetto` | `{"dati": [], "paginazione": {}}`, at most 100 rows: use `limit` and `offset` |
+| Services | `/home`, `/stagione`, `/lingue`, `/previsioni/piloti`, `/classifiche/piloti`, `/classifiche/scuderie`, `/piloti/{pilotaSlug}`, `/scuderie/{scuderiaSlug}`, `/gare/attuale`, `/gare/attuale/qualifica`, `/gare/{garaSlug}`, `/gare/{garaSlug}/piloti/{pilotaSlug}/analisi`, `/gare/{garaSlug}/scuderie/{scuderiaSlug}/analisi`, `/confronti/piloti/{primoPilotaSlug}/{secondoPilotaSlug}`, `/confronti/scuderie/{primaScuderiaSlug}/{secondaScuderiaSlug}` | Same structure as v1, with numeric indices |
+| App functions | See [App functions in API v2](#app-functions-in-api-v2) | One object per function |
+
+`/health`, `/automazione` and `/revisione-post-gp` report the state of the service.
+In the lists, only `/prospetto` covers all 2027 circuits; the others that depend on a race follow the Grand Prix in
+the archive. The lists do not accept `lingua`.
+
+### Choosing the season: `anno`
+
+`/home`, `/stagione`, `/previsioni/piloti`, `/classifiche/*`, `/gare/attuale`, `/gare/attuale/qualifica`, driver and team
+profiles and the two comparisons answer for the season in the calendar and accept `anno`:
+
+| Request | Answer |
+|---|---|
+| no `anno`, or `anno=2027` | entrants, teams and next Grand Prix of 2027; points from 2027 races only |
+| `anno=2026` | the finished season, as in v1; the forecast in `/home` has no `pesi`, `fattori`, `circuitiSimili`, `confrontoCircuiti` and `calibrazione` |
+| any other value | `404 STAGIONE_NON_DISPONIBILE` |
+
+`/gare/{garaSlug}` and its analyses take the Grand Prix by name: they still serve the one in the archive. API v1 stays on
+the 2026 archive and has no `anno`.
+
+Among the app functions, `/per-te`, `/confronti/multiplo`, the archive, driver ratings and statistics also accept
+`anno`; without it they use the last season with results. `/aggiornamenti-tecnici` and `/piste/{circuitoId}/gomme` use
+it as a filter; without it they cover every season. The other services answer `400` when they receive it.
+
+The 2027 answers have their own schemas in the contract (`HomeStagioneNuova`, `DettaglioPilotaStagioneNuova` and
+similar). A client that already reads 2026 must handle these differences:
+
+- `classifica.posizione` is `null`, and `punti` and `vittorie` are `0`, until the first race;
+- `garaAttuale.slug` is the circuit identifier used by `/piste` (`bahrain`); `paese` and `ordineAnalisi` are `null`;
+- in `/home`, `circuitoTecnico` and `classificaPrevisionale` are `null`: use `/piste/{circuitoId}` and
+  `/previsioni/weekend`;
+- profiles have `analisi` without editorial texts, `andamentoStagioneCorrente: null` until the first race, and
+  drivers also have `previsione` (`posizione`, `totalePiloti`), `null` when there is no forecast;
+- team profiles have `profiloTecnico: null`;
+- `/stagione` has no `lingua` field: read `Content-Language`;
+- `/previsioni/piloti` has the same rows as `/previsioni/weekend`, without `indice`, `confidenza`, `pesi` and `fattori`;
+  it answers `404 PREVISIONE_NON_DISPONIBILE` when there is no forecast;
+- `/gare/attuale` has no editorial texts, and `/gare/attuale/qualifica` has `stato` and times as text (`1:29.306`).
+
+### Cache in API v2
+
+- Services: `max-age=60`, `s-maxage=300`, with `ETag`, as in v1.
+- App functions: the same, except those that change during the weekend, which use `max-age=15`, `s-maxage=30`:
+  `/calendario`, `/sessioni/{round}/{sessione}`, `/previsioni/weekend`, `/previsioni/simulatore`, `/sondaggio`,
+  `/widget`, `/per-te`, `/eventi`, `/automazione/weekend`.
+- `/calendario.ics`: `max-age=3600`.
+- Lists, personal answers and errors: `no-store`.
+
+### Errors in API v2
+
+There are two forms, so read `errore` as either an object or a string:
+
+| Where | Body |
+|---|---|
+| Services without `anno`, and invalid `lingua` or parameters on any service | `{"errore": {"codice": "...", "messaggio": "...", "requestId": "..."}}` as in v1 |
+| App functions, and services with `anno` | `{"errore": "CODICE"}` |
+| Lists | `{"errore": "..."}` with a short text, for example `Filtro non valido` |
+
 ### App functions in API v2
 
 All routes are under `/api/v2`, accept `lingua` (`it`, `en`, `fr`, `pt`, `es`, `de`) and are described in the
@@ -221,13 +291,15 @@ v2 OpenAPI contract, tag `Funzioni app`.
 | Tracks | `/piste`, `/piste/{circuitoId}`, `/piste/{circuitoId}/gomme`, `/piste/{circuitoId}/strategie` |
 | Archive | `/archivio/gare?anno=`, `/archivio/gare/{anno}/{round}`, `/accadde-oggi` |
 | Drivers | `/piloti/{pilotaSlug}/pagelle`, `/piloti/{pilotaSlug}/piste`, `/piloti/{pilotaSlug}/carriera`, `/traguardi`, `/confronti/multiplo?piloti=` |
-| Statistics | `/statistiche/affidabilita`, `/pit-stop`, `/rimonte`, `/parita-di-auto`, `/sorprese`; `/aggiornamenti-tecnici` |
+| Statistics | `/statistiche/affidabilita`, `/statistiche/pit-stop`, `/statistiche/rimonte`, `/statistiche/parita-di-auto`, `/statistiche/sorprese`; `/aggiornamenti-tecnici` |
 | Forecast | `/previsioni/weekend`, `/previsioni/simulatore`, `/previsioni/campionato`, `/previsioni/consigli` |
 | Survey | `/sondaggio`, `POST`/`DELETE /sondaggio/voto`, `/wrapped`, `/wrapped/personale` |
 | App | `/widget`, `/per-te?piloti=`, `/eventi?dopo=`, `/glossario`, `/automazione/weekend`, `POST`/`DELETE /dispositivi` |
 
 - `/sondaggio/voto` and `/dispositivi` are the only public routes that accept writes: 30 writes every 15 minutes
-  per address, bodies up to 4 kB. The participant is a random UUID v4 created on the device; no name, email or IP
+  per address, bodies up to 4 kB. Send them, and `/wrapped/personale`, to `https://f1-stats-5v93.onrender.com`: the
+  public domain goes through CloudFront, which today rejects `POST` and `DELETE` with `403` and drops
+  `X-Partecipante`. The participant is a random UUID v4 created on the device; no name, email or IP
   address is stored. Send it in the body when voting and in `X-Partecipante` to read or delete one's own votes.
   Personal answers are never cached.
 - Survey answers live only until the next survey opens, on the Thursday of the next Grand Prix: then the automation
@@ -236,9 +308,9 @@ v2 OpenAPI contract, tag `Funzioni app`.
   `qualifica_sprint`, `sprint`, `qualifica`, `gara`). `stato` is `futura`, `in_corso`, `in_attesa` (finished, times not
   published yet: retry after a minute) or `disponibile`. Times come from OpenF1 and stay in memory only; qualifying,
   sprint and race switch to the archive once imported. `slug` is `null` for a driver missing from the archive.
-- `/previsioni/simulatore?penalita=` accepts places (`leclerc:5`), back of the grid (`norris:fondo`) and pit lane
+- `/previsioni/simulatore?pioggia=true&penalita=` accepts up to six drivers, separated by commas: places (`leclerc:5`), back of the grid (`norris:fondo`) and pit lane
   start (`russell:box`).
-- Errors have the form `{"errore":"CODICE"}`. `404 PREVISIONE_NON_DISPONIBILE` means the automation has not run yet;
+- `404 PREVISIONE_NON_DISPONIBILE` means the automation has not run yet;
   `503 FUNZIONE_NON_ATTIVA` means the survey and device tables are missing.
 - `tendenza` and `indiceFavore` compare a driver with their own average in the same car and season. In 2015–2026 a
   clear tendency repeated in the same direction 55% of the time: present it as a hint, not a prediction.
@@ -253,4 +325,6 @@ v2 OpenAPI contract, tag `Funzioni app`.
 - `/aggiornamenti-tecnici` quotes the FIA descriptions in their original language (`linguaDescrizioni: "en"`).
 - `/automazione/weekend` shows whether new results wait for the FIA (`risultati.inAttesaDellaFia`) and which rounds
   already have ratings, tyre stints and safety car data (`risultati.roundsMisurati`).
+- in the same answer, `controlloLunedi` reports the Monday check: `completo`, `completatoIl`, the steps still open in
+  `mancano` (`calendario`, `risultati`, `voti`, `prospetto`, `previsione`) and the next date in `prossimo`.
 - `/eventi?dopo={ultimoId}` lists news in order. Use it for local notifications while push is not configured.

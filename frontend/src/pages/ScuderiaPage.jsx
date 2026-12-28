@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { posizioneMondiale } from '../formati.js'
 import { caricaScuderia } from '../services/api.js'
 import { Caricamento, ErrorePagina } from '../components/StatoPagina.jsx'
 import IntestazioneDettaglio from '../components/IntestazioneDettaglio.jsx'
@@ -46,11 +47,11 @@ function ScuderiaPage({ slug }) {
         sigla={dati.scuderia.nome.slice(0, 3).toUpperCase()}
         statistiche={[
           {
-            valore: `P${dati.scuderia.classifica2026.posizione}`,
-            etichetta: t.classifica2026,
+            valore: posizioneMondiale(dati.scuderia.classifica),
+            etichetta: t.classificaStagione(dati.analisi.gara.stagione),
           },
           {
-            valore: dati.scuderia.classifica2026.punti,
+            valore: dati.scuderia.classifica.punti,
             etichetta: t.punti,
           },
         ]}

@@ -86,19 +86,23 @@ function mescolePerSessione(uso, stint) {
   });
 }
 
-function prospettoCircuiti({ calendario, piloti, scuderie, risultati, qualifiche, evidenze, annoStagione, fonte }) {
+// `recenti` (gara → numero progressivo) sono le gare che descrivono la forma attuale; se manca, valgono quelle di `annoStagione`.
+function prospettoCircuiti({ calendario, piloti, scuderie, risultati, qualifiche, evidenze, annoStagione, fonte, recenti = null }) {
   const numerosita = new Map();
   for (const r of risultati) numerosita.set(r.raceId, (numerosita.get(r.raceId) || 0) + 1);
   const conFonte = (m) => ({ ...m, fonti: [fonte] });
+  const recente = (r) => (recenti ? recenti.has(r.raceId) : r.year === annoStagione);
+  // Le gare recenti possono stare a cavallo di due stagioni: per le stime contano come una sola, in ordine.
+  const forma = { sessioni: evidenze.sessioni.filter(recente).map((s) => ({ ...s, year: annoStagione, round: recenti?.get(s.raceId) ?? s.round })) };
+  const ultimo = Math.max(0, ...forma.sessioni.map((s) => s.round)) + 1;
   const out = [];
   for (const [slug, driverId] of Object.entries(piloti)) {
     const rs = risultati.filter((r) => r.driverId === driverId), qs = qualifiche.filter((r) => r.driverId === driverId);
-    const s26 = rs.filter((r) => r.year === annoStagione), q26 = qs.filter((r) => r.year === annoStagione);
-    const giri26 = selezionaEvidenze(evidenze, { year: annoStagione, driverId });
-    const ultimo = Math.max(0, ...evidenze.sessioni.filter((s) => s.year === annoStagione).map((s) => s.round)) + 1;
-    const stagione = { gara: conFonte(descriviCampione(s26, 'gara', numerosita)), qualifica: conFonte(descriviCampione(q26, 'qualifica', numerosita)),
-      passo: stimaEvidenze(giri26, 'passo', ultimo), gomme: stimaEvidenze(giri26, 'gomme', ultimo),
-      completamento: conFonte(completamento(s26)), affidabilita: conFonte(affidabilitaMeccanica(s26)) };
+    const sr = rs.filter(recente), qr = qs.filter(recente);
+    const giri = selezionaEvidenze(forma, { year: annoStagione, driverId });
+    const stagione = { gara: conFonte(descriviCampione(sr, 'gara', numerosita)), qualifica: conFonte(descriviCampione(qr, 'qualifica', numerosita)),
+      passo: stimaEvidenze(giri, 'passo', ultimo), gomme: stimaEvidenze(giri, 'gomme', ultimo),
+      completamento: conFonte(completamento(sr)), affidabilita: conFonte(affidabilitaMeccanica(sr)) };
     for (const c of calendario) {
       const qui = (r) => r.circuitId === c.circuitId, edizioni = rs.filter(qui), qe = qs.filter(qui);
       const giriQui = evidenze.sessioni.filter((s) => s.circuitId === c.circuitId).flatMap((s) => s.piloti.filter((p) => p.driverId === driverId).map((p) => ({ year: s.year, ...p })));

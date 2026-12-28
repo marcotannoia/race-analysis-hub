@@ -244,6 +244,8 @@ test("specifica OpenAPI e documentazione Swagger sono pubbliche", async () => {
     const documentazione = await fetch(`${baseUrl}/api/docs/`);
     assert.equal(documentazione.status, 200);
     assert.match(await documentazione.text(), /id="swagger-ui"/);
+    const avvio = await (await fetch(`${baseUrl}/api/docs/swagger-ui-init.js`)).text();
+    for (const versione of ["v1", "v2"]) assert.ok(avvio.includes(`/api/${versione}/openapi.json`));
     assert.match(
       documentazione.headers.get("content-security-policy"),
       /default-src 'none'/,

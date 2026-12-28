@@ -38,7 +38,10 @@ async function avviaServer() {
       ? require('./services/aggiornamentiFia').avviaMonitorAggiornamentiFia() : () => {};
     const fermaAggiornamentoGp = require('./services/aggiornamentoAutomaticoGp').avviaAggiornamentoAutomaticoGp();
     const fermaAggiornamentoQualifica = require('./services/qualificaGp').avviaAggiornamentoQualifica();
-    const fermaAutomazioneApp = require('./services/app/automazione').avviaAutomazioneApp({ alCambio: require('./relational/funzioniApp').svuotaCache });
+    const fermaAutomazioneApp = require('./services/app/automazione').avviaAutomazioneApp({
+      // Previsioni e risultati nuovi compaiono anche in home, schede e classifiche, che hanno una memoria propria.
+      alCambio: () => { require('./relational/funzioniApp').svuotaCache(); require('./middleware/cacheApiV1').svuota(); },
+    });
 
     server.on("error", (errore) => {
       console.error("Impossibile avviare il server:", errore.message);

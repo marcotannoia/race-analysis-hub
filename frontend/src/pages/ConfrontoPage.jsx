@@ -4,6 +4,7 @@ import {
   caricaConfrontoScuderie,
   caricaHome,
 } from '../services/api.js'
+import { posizioneMondiale } from '../formati.js'
 import AnalisiCircuito from '../components/AnalisiCircuito.jsx'
 import Collegamento from '../components/Collegamento.jsx'
 import IndicatoriProfilo from '../components/IndicatoriProfilo.jsx'
@@ -48,12 +49,12 @@ function ProfiloConfronto({ scheda, tipo }) {
         <p>{sottotitolo}</p>
         <div className="statistiche-confronto">
           <span>
-            <small>{t.classifica2026}</small>
-            <strong>P{entita.classifica2026.posizione}</strong>
+            <small>{t.classificaStagione(scheda.analisi.gara.stagione)}</small>
+            <strong>{posizioneMondiale(entita.classifica)}</strong>
           </span>
           <span>
             <small>{t.punti}</small>
-            <strong>{entita.classifica2026.punti}</strong>
+            <strong>{entita.classifica.punti}</strong>
           </span>
         </div>
       </header>

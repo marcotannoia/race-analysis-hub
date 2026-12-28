@@ -2,11 +2,18 @@
 
 ## Supported version
 
-Only the public API `/api/v1` is supported, currently at version
+The public APIs `/api/v1` and `/api/v2` are supported, currently at version
 application `1.16.0`. Endpoints are anonymous, read-only, and subject to
 validation, caching, and throttling. In `/api/v2` two routes accept writes, survey votes
-and device registration: 30 writes every 15 minutes per address, bodies up to 4 kB, no
-personal data, answers never cached. The cache retains only
+and device registration: 30 writes every 15 minutes per address, bodies up to 4 kB, answers never cached.
+
+- A vote is stored with a random code created by the app, without name, email or IP address. It is deleted when
+  the next survey opens, or at any time by the participant.
+- Device registration stores the Apple notification token, language, favourite drivers and topics. The token is
+  deleted on request or when Apple reports that it has expired. The iPhone app does not use this route today.
+- Both tables are in the private `app` schema, with row level security and no access for public roles.
+
+The cache retains only
 `2xx` responses; health checks and errors use `no-store`. Concurrent requests
 for the same URL are merged to avoid duplicate queries on the database.
 The request without a language parameter and the request with `?lingua=it` share the

@@ -2,6 +2,10 @@
 
 Data: 27 dicembre 2026. Ambito: solo API v2. Sito e app nativa vengono dopo.
 
+Questo è il progetto iniziale. Nello stesso giorno si sono aggiunti la stagione 2027 con `anno`, le classifiche di ogni
+sessione, la partenza dai box nel simulatore e la cancellazione automatica dei voti. Per lo stato attuale valgono
+[la guida API](../../../API.md) e [l'automazione](../../supabase/AUTOMAZIONE-GP.md).
+
 ## Perché
 
 L'app ha un solo GP alla volta e d'inverno resta ferma. Le nuove API danno contenuti tutto l'anno

@@ -79,7 +79,7 @@ function presentaRisposta(dati) {
     [chiave, presentaRisposta(valore)]));
 }
 
-// Con `anno` la stagione in calendario ha un servizio suo; senza, o per la stagione conclusa, rispondono i servizi di sempre.
+// Risponde la stagione in calendario, anche senza `anno`; per la stagione conclusa (anno=2026) rispondono i servizi del catalogo.
 // Chi sceglie la stagione riceve solo la classifica: i dettagli del calcolo pesano dieci volte tanto e l'app non li mostra.
 function senzaCalcoli({ circuitiSimili, confrontoCircuiti, pesi, calibrazione, ...previsione }) {
   const leggera = (righe) => righe?.map(({ fattori, dettagliFattori, ...riga }) => riga);
@@ -88,8 +88,8 @@ function senzaCalcoli({ circuitiSimili, confrontoCircuiti, pesi, calibrazione, .
 function scegliStagione(rispondi) {
   return async (req, res, next) => {
     const { anno } = req.query;
-    if (anno === undefined || anno === String(PRIMA_STAGIONE)) return next();
-    if (anno !== String(calendario.stagione())) return res.status(404).set('Cache-Control', 'no-store').json({ errore: 'STAGIONE_NON_DISPONIBILE' });
+    if (anno === String(PRIMA_STAGIONE)) return next();
+    if (anno !== undefined && anno !== String(calendario.stagione())) return res.status(404).set('Cache-Control', 'no-store').json({ errore: 'STAGIONE_NON_DISPONIBILE' });
     try { res.json(await rispondi(req.params, res.locals.lingua)); }
     catch (e) { if (e instanceof ErroreApp) return res.status(e.stato).set('Cache-Control', 'no-store').json({ errore: e.codice }); next(e); }
   };

@@ -24,10 +24,34 @@ async function scarica(url,maxBytes=30*1024*1024,{fetchImpl=fetch,attendi=ms=>ne
   return Buffer.concat(chunks);
 }
 
-async function ultimaRelease() {
-  const release=JSON.parse(await scarica('https://api.github.com/repos/f1db/f1db/releases/latest',1024*1024));
-  if(release.draft || release.prerelease || !/^v\d{4}\.\d+\.\d+$/.test(release.tag_name))throw new Error('Release F1DB non valida');
+const TAG=/^v\d{4}\.\d+\.\d+$/, ZIP='f1db-json-splitted.zip', PAGINE='https://github.com/f1db/f1db/releases';
+async function leggiDigest(tag,opzioni) {
+  const checksums=(await scarica(`${PAGINE}/download/${tag}/checksums_sha256.txt`,32000,opzioni)).toString('utf8');
+  const digest=checksums.split(/\r?\n/).find(l=>/\bf1db-json-splitted\.zip$/.test(l))?.match(/^[a-f0-9]{64}/i)?.[0];
+  if(!digest)throw new Error('Checksum F1DB assente');
+  return digest.toLowerCase();
+}
+// L'API di GitHub conta le richieste per indirizzo, e sul server l'indirizzo è condiviso: quando rifiuta,
+// la pagina delle release rimanda all'ultima e il file dei checksum dà la stessa impronta.
+async function releaseDallaPagina(opzioni) {
+  const r=await (opzioni?.fetchImpl ?? fetch)(`${PAGINE}/latest`,{method:'HEAD',redirect:'manual',signal:AbortSignal.timeout(30000)});
+  const [,tag]=(r.headers.get('location') || '').match(/^https:\/\/github\.com\/f1db\/f1db\/releases\/tag\/([^/?#]+)$/) || [];
+  if(!TAG.test(tag))throw new Error('Release F1DB non riconosciuta');
+  return {tag_name:tag,assets:[{name:ZIP,digest:`sha256:${await leggiDigest(tag,opzioni)}`}]};
+}
+async function ultimaRelease(opzioni) {
+  let testo;
+  try{testo=await scarica('https://api.github.com/repos/f1db/f1db/releases/latest',1024*1024,opzioni);}
+  catch(e){return releaseDallaPagina(opzioni).catch(()=>{throw e;});}
+  const release=JSON.parse(testo);
+  if(release.draft || release.prerelease || !TAG.test(release.tag_name))throw new Error('Release F1DB non valida');
   return release;
+}
+// "tag|data|impronta": la data manca quando la release è letta dalla pagina, il file è lo stesso se tag e impronta coincidono.
+function stessaFonte(a,b) {
+  if(a===b)return true;
+  const [[ta,,da],[tb,,db]]=[a,b].map(x=>String(x ?? '').split('|'));
+  return ta===tb && da===db && String(da).startsWith('sha256:');
 }
 
 function leggiArchivio(buffer,season=2026) {
@@ -53,13 +77,10 @@ function leggiArchivio(buffer,season=2026) {
 }
 
 async function acquisisciRelease(release,season) {
-  const root=`https://github.com/f1db/f1db/releases/download/${release.tag_name}/`;
-  const checksums=(await scarica(root+'checksums_sha256.txt',32000)).toString('utf8');
-  const digest=checksums.split(/\r?\n/).find(l=>/\bf1db-json-splitted\.zip$/.test(l))?.match(/^[a-f0-9]{64}/i)?.[0];
-  if(!digest)throw new Error('Checksum F1DB assente');
-  const buffer=await scarica(root+'f1db-json-splitted.zip');
-  if(createHash('sha256').update(buffer).digest('hex')!==digest.toLowerCase())throw new Error('Checksum F1DB errato');
-  return {...leggiArchivio(buffer,season),versione:release.tag_name,sha256:digest,url:root+'f1db-json-splitted.zip',pubblicatoIl:release.published_at};
+  const url=`${PAGINE}/download/${release.tag_name}/${ZIP}`,digest=await leggiDigest(release.tag_name);
+  const buffer=await scarica(url);
+  if(createHash('sha256').update(buffer).digest('hex')!==digest)throw new Error('Checksum F1DB errato');
+  return {...leggiArchivio(buffer,season),versione:release.tag_name,sha256:digest,url,pubblicatoIl:release.published_at};
 }
 
 function righePagina(pagina) {
@@ -127,4 +148,4 @@ async function verificaFinale(slug,risultati) {
   return {...doc,sha256:createHash('sha256').update(buffer).digest('hex')};
 }
 
-module.exports={scarica,ultimaRelease,leggiArchivio,acquisisciRelease,estraiClassifica,confrontaClassifica,documentoFinale,verificaFinale,documentiEvento};
+module.exports={scarica,ultimaRelease,stessaFonte,leggiArchivio,acquisisciRelease,estraiClassifica,confrontaClassifica,documentoFinale,verificaFinale,documentiEvento};

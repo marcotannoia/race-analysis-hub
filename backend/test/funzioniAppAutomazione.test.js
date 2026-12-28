@@ -5,10 +5,10 @@ const CALENDARIO = require('../data/sessioni-2027.json');
 const MIN = 60000, H = 60 * MIN, slug = Object.keys(ELENCO), t = (s) => Date.parse(s), FP1 = t('2027-03-12T11:30:00Z'), QUALI = t('2027-03-13T17:00:00Z') /* fine */, GARA = t('2027-03-14T15:00:00Z');
 
 function mondo() {
-  const m = { adesso: 0, ricerche: [], previsioni: 0, notizie: [], errore: false, importate: false, inviati: [], sostituti: null, misure: [], pulizie: [] };
+  const m = { adesso: 0, ricerche: [], previsioni: 0, notizie: [], errore: false, importate: false, inviati: [], sostituti: null, misure: [], pulizie: [], prospetti: [] };
   m.dip = { cognomi: async () => slug.map((s) => ({ slug: s, cognome: s })), sessioni: async () => [], risultatiPresenti: async () => m.importate, fia: async () => { if (m.errore) throw new Error('giù'); return { stato: 'stagione_non_pubblicata', penalita: null, esaminati: {} }; },
     notizie: async (_, { da }) => { m.ricerche.push(m.adesso); m.da = da; if (m.errore) return { notizie: [], errori: [], feedLetti: 0 }; return { notizie: m.notizie, errori: [], feedLetti: 12 }; },
-    iscritti: async (gp, viste) => (gp.sessioni.slice(0, viste).some((x) => x.tipo !== 'fp1') ? { iscritti: m.sostituti } : null), misura: async ({ gp, parziale }) => { m.misure.push([gp.round, parziale]); if (m.senzaGiri) throw new Error('giri incompleti'); return {}; }, salvaMisura: async () => {},
+    iscritti: async (gp, viste) => (gp.sessioni.slice(0, viste).some((x) => x.tipo !== 'fp1') ? { iscritti: m.sostituti } : null), misura: async ({ gp, parziale }) => { m.misure.push([gp.round, parziale]); if (m.senzaGiri) throw new Error('giri incompleti'); return {}; }, salvaMisura: async () => {}, prospetto: async () => { m.prospetti.push(m.adesso); return 1; },
     importa: async () => { if (m.adesso < GARA + 8 * H) return { versione: 'v1', verificate: {}, inAttesa: m.adesso > GARA + 4 * H ? ['round 1: classifica finale FIA non ancora disponibile'] : [] }; m.importate = true; return { versione: 'v2', fonte: 'https://x.it', verificate: { 1: 'abc' }, inAttesa: [] }; }, pulisciVoti: async (c, anno, round) => { m.pulizie.push(round); }, invia: async (e) => { m.inviati.push(...e.map((x) => x.id)); return e.at(-1)?.id ?? 0; },
     prevedi: async (anno, round, elenco) => { m.previsioni++; const base = elenco ? elenco.map((x) => x.id) : slug.map((x) => idDaSlug[x]), fase = m.adesso >= QUALI + 30 * MIN && round === 1 ? 'sabato' : m.adesso >= FP1 + 90 * MIN && round === 1 ? 'venerdi' : 'giovedi', ordine = fase === 'sabato' ? [...base].reverse() : base; return { modello: 'prova', anno, round, fase, classifica: ordine.map((id, i) => ({ pilota: id, posizione: i + 1, punteggio: 2 - i * 0.18 })) }; } };
   m.client = { query: async () => ({ rows: [] }) }; m.s = vuoto(); iscritti.imposta(null);
@@ -70,4 +70,31 @@ test('fine stagione: anche l’ultimo GP lascia la sua previsione; risultati e m
   const n = mondo(); await n.vai(GARA + 3 * H, GARA + 5 * H); assert.match(n.s.importazione.inAttesa[0], /round 1: classifica finale FIA/); assert.deepEqual(n.s.importazione.rounds, [], 'nessun risultato prima della conferma FIA');
   n.senzaGiri = true; await n.vai(GARA + 9 * H, GARA + 12 * H); assert.ok(n.s.importazione.rounds.includes(1)); const tentativi = n.misure.length; assert.ok(tentativi >= 3 && tentativi <= 5, String(tentativi)); assert.deepEqual(n.s.importazione.misurate, {});
   n.senzaGiri = false; await n.vai(GARA + 100 * H, GARA + 100 * H + 10 * MIN); assert.deepEqual(n.misure.at(-1), [1, true], 'dopo tre giorni accetta i giri disponibili'); assert.deepEqual(n.s.importazione.misurate, { 1: 'abc' });
+});
+
+const lunedi = require('../services/app/lunedi'), LUNEDI = t('2027-03-15T05:00:00Z'); // le 6 in Italia, dopo il GP del Bahrain
+test('la settimana comincia il lunedì alle 6 italiane, anche con l’ora legale e a cavallo dell’anno', () => {
+  assert.deepEqual(lunedi.settimana(LUNEDI), { data: '2027-03-15', apre: LUNEDI, prossimo: LUNEDI + 168 * H });
+  assert.equal(lunedi.settimana(LUNEDI - MIN).data, '2027-03-08'); assert.equal(lunedi.settimana(t('2027-03-21T22:00:00Z')).data, '2027-03-15');
+  assert.equal(lunedi.settimana(t('2027-03-27T10:00:00Z')).prossimo, t('2027-03-29T04:00:00Z'), 'la notte del 28 marzo cambia l’ora');
+  assert.equal(lunedi.settimana(t('2027-01-01T10:00:00Z')).data, '2026-12-28'); assert.equal(lunedi.settimana(t('2027-11-01T04:59:00Z')).data, '2027-10-25');
+});
+
+test('lunedì dopo la gara: aspetta FIA e giri, poi rifà prospetto e previsione del GP seguente e si chiude una volta sola', async () => {
+  cal.imposta(CALENDARIO); const m = mondo(); let calendari = 0; const importa = m.dip.importa; m.dip.sessioni = async () => { calendari++; return []; };
+  m.dip.importa = async (...a) => (m.adesso < LUNEDI + 3 * H ? { versione: 'v1', verificate: {}, inAttesa: ['round 1: classifica finale FIA non ancora disponibile'] } : importa(...a));
+  await m.vai(GARA - H, LUNEDI - 5 * MIN); assert.equal(m.s.lunedi.settimana, '2027-03-08'); assert.equal(m.s.gp.round, 2); const primaDi = { previsioni: m.previsioni, calendari };
+  m.senzaGiri = true; await m.vai(LUNEDI, LUNEDI + 2 * H);
+  assert.equal(m.s.lunedi.settimana, '2027-03-15'); assert.ok(calendari > primaDi.calendari, 'il calendario si rilegge anche se è di poche ore prima'); assert.equal(m.previsioni, primaDi.previsioni + 1); assert.deepEqual(m.s.lunedi.mancano, ['risultati']); assert.equal(m.s.lunedi.completatoIl, null);
+  await m.vai(LUNEDI + 3 * H, LUNEDI + 5 * H); assert.deepEqual(m.s.lunedi.mancano, ['voti'], 'risultati entrati, giri ancora incompleti'); assert.equal(m.previsioni, primaDi.previsioni + 2, 'la previsione conta la gara appena entrata');
+  m.senzaGiri = false; await m.vai(LUNEDI + 5 * H + 5 * MIN, LUNEDI + 8 * H); assert.deepEqual(m.s.lunedi.mancano, []); assert.ok(m.s.lunedi.completatoIl); assert.equal(m.s.previsioneRisultati, '{"1":"abc"}'); assert.equal(m.s.prospetto.firma, '[{"1":"abc"},{"1":"abc"}]');
+  const fatto = [m.previsioni, m.prospetti.length, m.s.lunedi.completatoIl]; await m.vai(LUNEDI + 8 * H, LUNEDI + 30 * H); assert.deepEqual([m.previsioni, m.prospetti.length, m.s.lunedi.completatoIl], fatto, 'finito il lavoro non lo ripete');
+  assert.equal(m.s.eventi.filter((e) => e.tipo === 'previsione_cambiata' && e.round === 2).length, 0, 'il ricalcolo del lunedì non manda avvisi');
+});
+
+test('lunedì senza gara e server fermo: il controllo si recupera al riavvio; un passo che fallisce resta segnato e si ritenta', async () => {
+  cal.imposta(CALENDARIO); const m = mondo(), MERCOLEDI = t('2027-02-03T09:00:00Z'); m.dip.prospetto = async () => { throw new Error('connessione'); };
+  await m.vai(MERCOLEDI, MERCOLEDI); assert.equal(m.s.lunedi.settimana, '2027-02-01'); assert.deepEqual(m.s.lunedi.mancano, ['prospetto']); assert.match(m.s.ultimoErrore, /prospetto: connessione/);
+  m.dip.prospetto = async () => 0; await m.vai(MERCOLEDI + 5 * MIN, MERCOLEDI + 15 * MIN); assert.deepEqual(m.s.lunedi.mancano, []); assert.ok(m.s.lunedi.completatoIl); assert.equal(m.s.gp.round, 1); assert.equal(m.previsioni, 1);
+  await m.vai(t('2027-02-08T05:00:00Z'), t('2027-02-08T05:30:00Z')); assert.equal(m.s.lunedi.settimana, '2027-02-08'); assert.ok(m.s.lunedi.completatoIl); assert.equal(m.previsioni, 2);
 });

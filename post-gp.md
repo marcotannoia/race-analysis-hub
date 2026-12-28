@@ -4,6 +4,12 @@ Documento operativo per aggiornare Race Analysis Hub e le API usate da FantaStat
 La richiesta «esegui il post-GP» comprende tutte le fasi qui descritte, inclusa la
 pubblicazione. Non richiede di inventare dati che le fonti non hanno pubblicato.
 
+**Stagione 2027.** Questa procedura riguarda il catalogo 2026, usato dalla v1 e dalla v2 con `anno=2026`. Le gare del
+2027 non la richiedono: risultati, voti, gomme, safety car, sostituzioni, prospetto e previsione si aggiornano da soli, e il
+lunedì un controllo verifica che tutto sia passato al GP seguente ([automazione](docs/supabase/AUTOMAZIONE-GP.md)). Per vederlo:
+[lo stato](https://f1-stats-5v93.onrender.com/api/v2/automazione/weekend): il round deve comparire in
+`risultati.rounds` e poi in `risultati.roundsMisurati`, con `inAttesaDellaFia: false`, `controlloLunedi.completo: true` e `inErrore: false`.
+
 ## 1. Risultato atteso
 
 | Area | Operazione | Verifica di completamento |

@@ -42,6 +42,25 @@ async function home(lingua) {
     metadati: { stagione: b.anno, totalePiloti: piloti.length, totaleScuderie: scuderie.length, totaleGareAnalisi: 0, totaleGareCalendario: cal.valide().length } };
 }
 
+// Classifiche, prossimo GP, qualifica e previsione nei percorsi che prima conoscevano solo il Gran Premio in archivio.
+async function classificaPiloti(lingua) {
+  const b = await base(lingua), righe = b.attuali.map(b.vistaPilota).sort(b.ordine).map(({ scuderia: s, classifica: c, nazionalita, ...p }) => ({ posizione: c.posizione, pilota: p, scuderia: s, punti: c.punti, vittorie: c.vittorie }));
+  return { stagione: b.anno, tipo: 'piloti', totale: righe.length, classifica: righe };
+}
+async function classificaScuderie(lingua) {
+  const b = await base(lingua), righe = [...b.squadre.values()].filter((s) => b.attuali.some((x) => x.scuderia === s.slug)).map((s) => ({ vista: b.vistaSquadra(s), breve: presentaScuderiaBreve(s) })).sort((x, y) => b.ordine(x.vista, y.vista))
+    .map(({ vista: { classifica: c }, breve }) => ({ posizione: c.posizione, scuderia: breve, punti: c.punti, vittorie: c.vittorie }));
+  return { stagione: b.anno, tipo: 'scuderie', totale: righe.length, classifica: righe };
+}
+async function qualifica(lingua) {
+  const { gara, gp } = await base(lingua), { stato, classifica: righe } = await require('./risultatiSessione').risultati(gp.round, 'qualifica', lingua);
+  return { garaAttuale: gara, disponibile: stato === 'disponibile', stato, classifica: righe.map((r) => ({ posizione: r.posizione, esito: r.testo, tempi: { q1: r.q1, q2: r.q2, q3: r.q3 }, pilota: r.pilota, scuderia: r.scuderia })) };
+}
+async function previsione(lingua) {
+  const w = await previsioni.weekend(lingua), { gara } = await base(lingua);
+  return { gara, modello: w.modello, fase: w.fase, aggiornatoIl: w.aggiornataIl, classifica: w.classifica };
+}
+
 async function stagione(lingua) {
   const anno = cal.stagione(), [a, corse, piste] = await Promise.all([dati.anagrafica(), dati.gare(anno), circuiti.piste()]), fatti = new Set(corse.map((g) => g.round)), nome = (id) => piste.get(id)?.nomeCompleto ?? id;
   const passati = await Promise.all(corse.map(async (g) => {
@@ -94,7 +113,9 @@ async function confronto(tipo, uno, due, lingua) {
 const unita = (f) => async (p, lingua) => ({ lingua, ...(await f(p, lingua)) });
 // Percorso dell'API e servizio che risponde per la stagione in calendario.
 const RISPOSTE = {
-  '/home': (p, l) => home(l), '/stagione': (p, l) => stagione(l),
+  '/home': (p, l) => home(l), '/stagione': (p, l) => stagione(l), '/previsioni/piloti': unita((p, l) => previsione(l)),
+  '/classifiche/piloti': unita((p, l) => classificaPiloti(l)), '/classifiche/scuderie': unita((p, l) => classificaScuderie(l)),
+  '/gare/attuale': unita(async (p, l) => ({ gara: (await base(l)).gara })), '/gare/attuale/qualifica': unita((p, l) => qualifica(l)),
   '/piloti/:pilotaSlug': unita((p, l) => pilota(p.pilotaSlug, l)), '/scuderie/:scuderiaSlug': unita((p, l) => scuderia(p.scuderiaSlug, l)),
   '/confronti/piloti/:primoPilotaSlug/:secondoPilotaSlug': (p, l) => confronto('piloti', p.primoPilotaSlug, p.secondoPilotaSlug, l),
   '/confronti/scuderie/:primaScuderiaSlug/:secondaScuderiaSlug': (p, l) => confronto('scuderie', p.primaScuderiaSlug, p.secondaScuderiaSlug, l),

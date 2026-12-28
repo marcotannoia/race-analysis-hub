@@ -1,5 +1,26 @@
 # Changelog
 
+## 2027 by default and Monday check — 2026-12-28
+
+- Answer for the 2027 season in API v2 and on the website. Standings, current Grand Prix, qualifying and driver forecast
+  have a 2027 form too; `anno=2026` returns the finished season. API v1 does not change.
+- Add a check every Monday from 6:00 Italian time: calendar, results, ratings, track outlook and forecast are read and
+  computed again for the next Grand Prix, and retried until complete. `/automazione/weekend` reports it.
+- Recompute the driver and track outlook after every 2027 race, with the same formulas.
+- Recompute the forecast when the results of the last race arrive: it used to wait for the next penalty search.
+- Stop the false "calendar changed" notice sent every 12 hours.
+- Read the latest F1DB release from its page when GitHub limits API requests.
+
+## Documentation and API v2 contract — 2026-12-28
+
+- Describe the 2027 answers in the v2 OpenAPI contract: home, season, profiles and comparisons had only the 2026
+  form. Add `anno`, the bodies of the errors and the `304` and `429` answers.
+- Fix the v1 contract where it was stricter than the real answers. No answer changes in either version.
+- Show both v1 and v2 in Swagger at `/api/docs`, starting from v2.
+- Rewrite the API guide for v2 and update the operating guides for the 2027 season and the weekend automation.
+- Correct the app privacy page: the favourite drivers are sent to the server to build the Home, without being
+  stored, and app requests also go through CloudFront.
+
 ## 2027 season in API v2 — 2026-12-27
 
 - Accept `anno` (2027 or 2026) on home, season, profiles, comparisons, favourites and technical upgrades. For

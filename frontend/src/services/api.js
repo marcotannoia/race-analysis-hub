@@ -56,24 +56,6 @@ async function richiesta(percorso, lingua = 'it') {
   return rispostaJson(risposta, t.erroreRisposta)
 }
 
-function adattaPilota(pilota) {
-  if (!pilota) return null
-
-  return {
-    ...pilota,
-    classifica2026: pilota.classifica,
-  }
-}
-
-function adattaScuderia(scuderia) {
-  if (!scuderia) return null
-
-  return {
-    ...scuderia,
-    classifica2026: scuderia.classifica,
-  }
-}
-
 function adattaAnalisi(analisi) {
   if (!analisi) return null
 
@@ -121,104 +103,50 @@ function adattaAnalisi(analisi) {
   }
 }
 
-function creaValutazioneFinale(home, scuderiaSlug, pilotaSlug = null) {
-  const compatibilita = home.circuitoTecnico?.compatibilita?.find(
-    (voce) => voce.scuderia.slug === scuderiaSlug,
-  )
-  const previsioni = (home.classificaPrevisionale?.classifica || [])
-    .filter((voce) =>
-      pilotaSlug
-        ? voce.pilota.slug === pilotaSlug
-        : voce.scuderia.slug === scuderiaSlug,
-    )
-    .map((voce) => ({
-      posizione: voce.posizione,
-      indice: voce.indice,
-      pilota: voce.pilota,
-    }))
+// Posto previsto nel prossimo Gran Premio. Senza previsione la scheda resta completa del resto.
+async function caricaPrevisioni(lingua, appartiene) {
+  const dati = await richiesta('/api/v2/previsioni/weekend', lingua).catch(() => null)
+  const previsioni = (dati?.classifica || [])
+    .filter(appartiene)
+    .map(({ posizione, pilota }) => ({ posizione, pilota }))
 
-  if (!compatibilita && !previsioni.length) return null
-
-  return {
-    compatibilita: compatibilita || null,
-    previsioni,
-  }
+  return previsioni.length ? { previsioni } : null
 }
 
-export async function caricaHome(lingua) {
-  const dati = await richiesta('/api/v2/home', lingua)
-
-  return {
-    ...dati,
-    piloti: dati.piloti.map(adattaPilota),
-    scuderie: dati.scuderie.map(adattaScuderia),
-  }
-}
+export const caricaHome = (lingua) => richiesta('/api/v2/home', lingua)
 
 export async function caricaPilota(slug, lingua) {
-  const [dati, home] = await Promise.all([
+  const [dati, valutazioneFinale] = await Promise.all([
     richiesta(`/api/v2/piloti/${encodeURIComponent(slug)}`, lingua),
-    richiesta('/api/v2/home', lingua),
+    caricaPrevisioni(lingua, (voce) => voce.pilota.slug === slug),
   ])
 
-  return {
-    ...dati,
-    pilota: adattaPilota(dati.pilota),
-    analisi: adattaAnalisi(dati.analisi),
-    andamentoStagioneCorrente:
-      dati.andamentoStagioneCorrente ?? dati.andamentoUltimoAnno,
-    valutazioneFinale: creaValutazioneFinale(
-      home,
-      dati.pilota.scuderia.slug,
-      dati.pilota.slug,
-    ),
-  }
+  return { ...dati, analisi: adattaAnalisi(dati.analisi), valutazioneFinale }
 }
 
 export async function caricaScuderia(slug, lingua) {
-  const [dati, home] = await Promise.all([
+  const [dati, valutazioneFinale] = await Promise.all([
     richiesta(`/api/v2/scuderie/${encodeURIComponent(slug)}`, lingua),
-    richiesta('/api/v2/home', lingua),
+    caricaPrevisioni(lingua, (voce) => voce.scuderia.slug === slug),
   ])
 
-  return {
-    ...dati,
-    scuderia: adattaScuderia(dati.scuderia),
-    piloti: dati.piloti.map(adattaPilota),
-    analisi: adattaAnalisi(dati.analisi),
-    andamentoStagioneCorrente:
-      dati.andamentoStagioneCorrente ?? dati.andamentoUltimoAnno,
-    valutazioneFinale: creaValutazioneFinale(home, dati.scuderia.slug),
-  }
+  return { ...dati, analisi: adattaAnalisi(dati.analisi), valutazioneFinale }
 }
 
-function adattaSchedaPilota(scheda) {
-  return {
+const adattaConfronto = (dati) => ({
+  ...dati,
+  elementi: dati.elementi.map((scheda) => ({
     ...scheda,
-    pilota: adattaPilota(scheda.pilota),
     analisi: adattaAnalisi(scheda.analisi),
-    andamentoStagioneCorrente:
-      scheda.andamentoStagioneCorrente ?? scheda.andamentoUltimoAnno,
-  }
-}
-
-function adattaSchedaScuderia(scheda) {
-  return {
-    ...scheda,
-    scuderia: adattaScuderia(scheda.scuderia),
-    piloti: scheda.piloti.map(adattaPilota),
-    analisi: adattaAnalisi(scheda.analisi),
-    andamentoStagioneCorrente:
-      scheda.andamentoStagioneCorrente ?? scheda.andamentoUltimoAnno,
-  }
-}
+  })),
+})
 
 export async function caricaConfrontoPiloti(primoSlug, secondoSlug, lingua) {
   const dati = await richiesta(
     `/api/v2/confronti/piloti/${encodeURIComponent(primoSlug)}/${encodeURIComponent(secondoSlug)}`,
     lingua,
   )
-  return { ...dati, elementi: dati.elementi.map(adattaSchedaPilota) }
+  return adattaConfronto(dati)
 }
 
 export async function caricaConfrontoScuderie(primoSlug, secondoSlug, lingua) {
@@ -226,7 +154,7 @@ export async function caricaConfrontoScuderie(primoSlug, secondoSlug, lingua) {
     `/api/v2/confronti/scuderie/${encodeURIComponent(primoSlug)}/${encodeURIComponent(secondoSlug)}`,
     lingua,
   )
-  return { ...dati, elementi: dati.elementi.map(adattaSchedaScuderia) }
+  return adattaConfronto(dati)
 }
 
 // Area admin: token conservato solo nella sessione del browser.

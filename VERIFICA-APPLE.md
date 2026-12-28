@@ -1,3 +1,15 @@
+# Apple verification
+
+## Version 3 — December 27, 2026
+
+Version 3 (build 23) was sent to Apple for review. Compared with the check of September 4 below:
+
+- Session times, tyres and safety car data now come from OpenF1, licensed CC BY-NC-SA 4.0: non-commercial use only.
+  The app is free, without ads or purchases. If that changes, agree on the use with the authors first.
+- Credits for F1DB, OpenF1 and f1-circuits are at the bottom of the app Settings: do not remove them, their licenses require them.
+- The weekend survey is declared in App Privacy as other user content, not linked to identity, without tracking.
+- The favourite drivers are sent to the server to build the Home. The privacy page now says so: check that App Privacy is consistent.
+
 # FIA License Verification and Removal — September 4, 2026
 
 ## Outcome

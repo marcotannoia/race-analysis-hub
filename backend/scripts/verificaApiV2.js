@@ -7,7 +7,8 @@ const esempi = {pilotaSlug:'leclerc',scuderiaSlug:'ferrari',garaSlug:'usa-austin
 
 function verificaAnalisi(dati) {
   if (!dati || typeof dati !== 'object') return;
-  if (Object.hasOwn(dati,'valutazioni') && Object.hasOwn(dati,'gara')) {
+  // Le schede della stagione in calendario hanno una forma propria, senza testi editoriali.
+  if (Object.hasOwn(dati,'valutazioni') && dati.gara?.stagione === 2026) {
     assert.ok(dati.prestazioni && typeof dati.prestazioni === 'object');
     assert.ok(dati.affidabilita===null || typeof dati.affidabilita==='number');
     assert.ok(dati.prestazioni.affidabilita===null || typeof dati.prestazioni.affidabilita==='string');
@@ -38,7 +39,9 @@ async function main() {
   }
   await controlla('/api/v2');
   assert.equal((await controlla('/api/v2/health')).database,'supabase');
-  const corrente=await controlla('/api/v2/gare/attuale');
+  const stagione=(await controlla('/api/v2/calendario')).anno;
+  assert.equal((await controlla('/api/v2/gare/attuale')).gara.stagione,stagione);
+  const corrente=await controlla('/api/v2/gare/attuale?anno=2026');
   esempi.garaSlug=corrente.gara.slug;
   for(const nome of Object.keys(require('../relational/risorse'))){
     const dati=await controlla(`/api/v2/${nome}?limit=5`);
@@ -52,6 +55,7 @@ async function main() {
   assert.ok(gare.dati.every(g=>g.slug===esempi.garaSlug && g.stato==='attuale'));
   assert.equal((await controlla('/api/v2/valutazioni?gara=non-attuale')).dati.length,0);
   await controlla('/api/v2/piloti/leclerc?lingua=en');
+  for(const p of ['home','piloti/leclerc','scuderie/ferrari','confronti/piloti/leclerc/hamilton','classifiche/piloti']) await controlla(`/api/v2/${p}?anno=2026`);
   for(const p of ['/api/v2/valutazioni?limit=101','/api/v2/risultati?foo=1','/api/v2/piloti/leclerc?lingua=xx']) await controlla(p,400);
   await controlla('/api/v2/inesistente',404);
   for(const p of ['/api/v1/health','/api/v1/home','/api/v1/piloti/leclerc','/api/v1/scuderie/ferrari','/api/v1/openapi.json']) await controlla(p);

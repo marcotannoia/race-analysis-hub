@@ -20,6 +20,9 @@ International (CC BY 4.0):
 - Release used: https://github.com/f1db/f1db/releases/tag/v2026.17.0
 - License: https://creativecommons.org/licenses/by/4.0/
 
+After each race the server imports the newer F1DB releases automatically. The release in use is stated in the
+`fonte` field of the API answers (`v2026.23.0` at the end of the 2026 season).
+
 Race Analysis Hub has filtered, renamed, and normalized a subset of the
 F1DB data. These transformations do not imply approval by the
 authors of F1DB. CC BY 4.0 also allows commercial use, but those who share

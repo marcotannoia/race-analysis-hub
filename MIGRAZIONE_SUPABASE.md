@@ -1,6 +1,6 @@
 # Migrazione MongoDB → Supabase PostgreSQL
 
-Stato al 16 ottobre 2026: dati importati e backend PostgreSQL implementato. `DATA_PROVIDER=postgres` attiva Supabase come unica connessione runtime; la configurazione Render nel repository usa questo provider. Nessuna variabile segreta è nel repository.
+Stato al 16 ottobre 2026, con schemi e dimensioni aggiornati al 28 dicembre: dati importati e backend PostgreSQL implementato. `DATA_PROVIDER=postgres` attiva Supabase come unica connessione runtime; la configurazione Render nel repository usa questo provider. Nessuna variabile segreta è nel repository.
 
 ## Modello
 
@@ -9,9 +9,10 @@ Stato al 16 ottobre 2026: dati importati e backend PostgreSQL implementato. `DAT
 - `editorial`: analisi e traduzioni, con uno snapshot JSONB privato delle schede Mongo per il confronto delle risposte API e il recupero di attributi non ancora normalizzati.
 - `ratings`: overall 0–100, dimensioni, campioni, URL delle fonti e statistiche cumulative di contesto. La confidenza resta `NULL` finché non viene calibrata. I punteggi senza campione e fonte sono esclusi.
 - `live_fia`: rapporti FIA collegati ai GP e aggiornamenti per scuderia con chiavi esterne. Il monitor scrive qui.
+- `app`: voti del sondaggio e telefoni iscritti alle notifiche, dal 27 dicembre 2026. I voti restano solo fino al sondaggio successivo.
 - `archive`: copie private dei metodi previsionali, dei rilasci e dei backup originari, conservate per audit.
 
-Tutti gli schemi sono privati e non accessibili ai ruoli `anon` e `authenticated`. L'accesso pubblico continua a passare da Express `/api/v1`.
+Tutti gli schemi sono privati e non accessibili ai ruoli `anon` e `authenticated`. L'accesso pubblico continua a passare da Express, con `/api/v1` e `/api/v2`.
 
 ## Provenienza e differenze
 
@@ -47,6 +48,6 @@ Il monitor FIA, `npm run set-current` e `npm run gp` scrivono su PostgreSQL. Gli
 
 La verifica `node backend/scripts/verificaParitaApi.js <URL_MONGO> <URL_POSTGRES>` ha confrontato 195 risposte effettive, incluse tutte le sei lingue, le schede di 23 piloti e 11 scuderie, le analisi accessibili e gli errori: JSON identici a eccezione del `requestId` generato per richiesta. Il processo PostgreSQL era avviato con `MONGO_URL` vuota. `npm run verify-postgres-writes` verifica anche indicatori e audit post-GP in una transazione annullata.
 
-Il database PostgreSQL occupa circa 127 MiB. Il limite del piano Free è 500 MB di database; monitorare anche traffico, egress e sospensione per inattività prima dell'uso da parte di clienti esterni.
+Il database PostgreSQL occupa 177 MB (misura del 28 dicembre 2026, con l'archivio delle gare 2014–2026). Il limite del piano Free è 500 MB di database; monitorare anche traffico, egress e sospensione per inattività prima dell'uso da parte di clienti esterni.
 
 La verifica di parità ha confrontato l'hash canonico di tutti gli 892 documenti MongoDB con gli snapshot PostgreSQL: nessuna differenza al momento della verifica.

@@ -130,9 +130,17 @@ app.use(
     next();
   },
   swaggerUi.serve,
-  swaggerUi.setup(documentoOpenApi, {
+  // Il menu in alto sceglie la versione: la v2 contiene anche le funzioni dell'app.
+  swaggerUi.setup(null, {
+    explorer: true,
     customSiteTitle: "Race Analysis Hub API - Documentazione",
-    swaggerOptions: { tryItOutEnabled: true },
+    swaggerOptions: {
+      tryItOutEnabled: true,
+      urls: [
+        { url: "/api/v2/openapi.json", name: "API v2" },
+        { url: "/api/v1/openapi.json", name: "API v1" },
+      ],
+    },
   }),
 );
 

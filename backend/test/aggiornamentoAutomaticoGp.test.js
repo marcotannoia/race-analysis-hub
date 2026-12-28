@@ -102,3 +102,14 @@ test('i punti null di F1DB e i decimali PostgreSQL non generano false rettifiche
  assert.equal(firmaRisultati(json),firmaRisultati(sql));
  assert.notEqual(firmaRisultati(json),firmaRisultati([{...sql[0],race_points:'1.00'}]));
 });
+
+test('quando GitHub limita le richieste la release si legge dalla pagina, con la stessa impronta',async()=>{
+ const {ultimaRelease,stessaFonte}=require('../services/fontiPostGp'),impronta='a'.repeat(64);let pagina=302;
+ const fetchImpl=async(url)=>url.startsWith('https://api.github.com')?{ok:false,status:403,url,headers:new Headers()}
+   :url.endsWith('/latest')?{status:pagina,headers:new Headers(pagina===302?{location:'https://github.com/f1db/f1db/releases/tag/v2027.1.0'}:{})}
+   :{ok:true,status:200,url,headers:new Headers(),body:new Blob([`${impronta}  f1db-json-splitted.zip\n`]).stream()};
+ assert.deepEqual(await ultimaRelease({fetchImpl}),{tag_name:'v2027.1.0',assets:[{name:'f1db-json-splitted.zip',digest:`sha256:${impronta}`}]});
+ pagina=500;await assert.rejects(ultimaRelease({fetchImpl}),/HTTP 403/);
+ assert.equal(stessaFonte(`v1|2026-12-06T21:46:06Z|sha256:${impronta}`,`v1||sha256:${impronta}`),true);
+ assert.equal(stessaFonte('v1|x|100','v1||100'),false);assert.equal(stessaFonte(`v1||sha256:${impronta}`,undefined),false);
+});

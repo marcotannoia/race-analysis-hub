@@ -1,6 +1,6 @@
-// Un giro ogni cinque minuti: orari, penalità, previsione, risultati, avvisi. Nessun passaggio manuale.
+// Un giro ogni cinque minuti: orari, penalità, previsione, risultati, prospetto, avvisi. Il lunedì tutto riparte per il GP seguente (lunedi.js).
 const path = require('node:path'), { execFile } = require('node:child_process');
-const cal = require('./calendario'), statoApp = require('./stato'), web = require('./penalitaWeb'), sond = require('./sondaggio'), notifiche = require('./notifiche'), dati = require('./dati');
+const cal = require('./calendario'), statoApp = require('./stato'), web = require('./penalitaWeb'), sond = require('./sondaggio'), notifiche = require('./notifiche'), dati = require('./dati'), lunedi = require('./lunedi');
 const { LINGUE, nomeGp } = require('../../i18n/app');
 const iscritti = require('./iscritti');
 const { conPenalita } = require('./previsioni');
@@ -25,7 +25,7 @@ async function importaRisultati(client, anno, { versione: precedente, verificate
   return { versione, fonte: `https://github.com/f1db/f1db/releases/tag/${release.tag_name}`, verificate: Object.fromEntries(pronte.map((g) => [g.round, g.impronta])), inAttesa: esito.problemi };
 }
 const predefinite = { prevedi: prevediInProcesso, sessioni: (anno) => leggiJson(`${OPENF1}/sessions?year=${anno}`), notizie: web.cercaNotizie, fia: (o) => require('./penalitaDocumentiFia').cercaFia(o), importa: importaRisultati, misura: misuraInProcesso, salvaMisura: (client, m) => require('./gareMisurate').salva(client, m), invia: notifiche.inviaNuovi,
-  pulisciVoti: sond.pulisciVoti,
+  prospetto: (client) => require('./prospetto').aggiorna(client), pulisciVoti: sond.pulisciVoti,
   iscritti: (gp, viste, sessioni) => require('./sostituzioni').leggiIscritti(gp, viste, { sessioni }),
   risultatiPresenti: async (client, anno, round) => (await client.query("select 1 from f1db.race r join f1db.race_data d on d.race_id=r.id and d.type='RACE_RESULT' where r.year=$1 and r.round=$2 limit 1", [anno, round])).rows.length > 0,
   cognomi: async () => { const a = await dati.anagrafica(); return iscritti.attuali().map((x) => ({ slug: x.slug, cognome: a.piloti.get(x.id)?.cognome ?? x.nome?.split(' ').at(-1) ?? x.slug })); } };
@@ -50,8 +50,9 @@ function iniziaGp(s, gp, anno) {
   Object.assign(s, statoApp.gpVuoto(), { gp: { anno, round: gp.round, circuitId: gp.circuitId }, iscritti: confermati, iscrittiPrima: prima }); iscritti.imposta(confermati);
 }
 
-async function aggiornaCalendario(s, { adesso, client, dip, anno }) {
-  if (adesso - Date.parse(cal.corrente().verificatoIl) <= 12 * cal.ORA || adesso - s.calendarioProvatoIl < cal.ORA) return;
+async function aggiornaCalendario(s, { adesso, client, dip, anno, apre }) {
+  const letto = Date.parse(cal.corrente().verificatoIl);
+  if ((adesso - letto <= 12 * cal.ORA && letto >= apre) || adesso - s.calendarioProvatoIl < cal.ORA) return;
   s.calendarioProvatoIl = adesso;
   const { calendario, cambi } = cal.unisciSessioni(await dip.sessioni(anno), cal.corrente(), adesso);
   cal.imposta(calendario);
@@ -94,7 +95,7 @@ async function aggiornaPrevisione(s, gp, viste, ctx) {
   if (viste > s.sessioniViste) await prova('iscritti', () => aggiornaIscritti(s, gp, viste, ctx));
   const o = await dip.prevedi(anno, gp.round, s.iscritti), squadraDi = Object.fromEntries(iscritti.attuali().map((x) => [x.id, iscritti.idScuderiaDaSlug[x.scuderia]])), firma = (v) => JSON.stringify(v.map((r) => [r.pilota, r.punteggio]));
   const nuova = o.classifica.map((r) => ({ pilota: r.pilota, scuderia: squadraDi[r.pilota] ?? null, posizione: r.posizione, punteggio: Number(r.punteggio.toFixed(4)) })), cambiata = firma(nuova) !== firma(s.classifica);
-  Object.assign(s, { classifica: nuova, fase: o.fase, modello: o.modello, calcolataIl: new Date(adesso).toISOString() });
+  Object.assign(s, { classifica: nuova, fase: o.fase, modello: o.modello, calcolataIl: new Date(adesso).toISOString(), previsioneRisultati: lunedi.firmaRisultati(s.importazione) });
   if (o.fase === 'giovedi' && (cambiata || !s.giovedi.length)) s.giovedi = nuova.map(({ pilota, posizione }) => ({ pilota, posizione }));
   // Una sessione è "vista" quando i suoi tempi sono entrati nella previsione, o dopo sei ore di attesa.
   const fineQualifica = cal.fine(gp, 'qualifica'), attendeQualifica = adesso >= fineQualifica + MARGINE_SESSIONE && o.fase !== 'sabato', ultimaFine = viste ? Date.parse(gp.sessioni[viste - 1].fine) : 0;
@@ -103,13 +104,15 @@ async function aggiornaPrevisione(s, gp, viste, ctx) {
 }
 
 async function seguiGp(s, gp, ctx) {
-  const { adesso, anno, prova } = ctx;
+  const { adesso, anno, prova, apre } = ctx;
   if (s.gp?.round !== gp.round || s.gp?.anno !== anno) iniziaGp(s, gp, anno);
   const prima = s.classifica.length ? conPenalita(s).classifica : null, cercato = await prova('penalità', () => cercaPenalita(s, gp, ctx));
   // Dopo una sessione si riprova ogni dieci minuti finché i suoi tempi non sono pubblicati.
   const viste = gp.sessioni.filter((x) => x.tipo !== 'gara' && Date.parse(x.fine) + MARGINE_SESSIONE <= adesso).length, riprovabile = adesso - s.previsioneProvataIl >= 10 * MINUTO;
-  if (cercato || (riprovabile && (!s.classifica.length || viste > s.sessioniViste))) await prova('previsione', () => aggiornaPrevisione(s, gp, viste, ctx));
-  if (prima && cambioRilevante(prima, conPenalita(s).classifica)) annuncia(s, 'previsione_cambiata', gp, adesso);
+  // La prima previsione esce la sera della gara: si rifà quando arrivano i risultati di quella gara, e comunque ogni lunedì.
+  const notizia = cercato || viste > s.sessioniViste, vecchia = s.previsioneRisultati !== lunedi.firmaRisultati(s.importazione) || Date.parse(s.calcolataIl) < apre;
+  if (cercato || (riprovabile && (!s.classifica.length || notizia || vecchia))) await prova('previsione', () => aggiornaPrevisione(s, gp, viste, ctx));
+  if (prima && notizia && cambioRilevante(prima, conPenalita(s).classifica)) annuncia(s, 'previsione_cambiata', gp, adesso);
   if (sond.attivo(adesso)?.stato === 'aperto') annunciaUnaVolta(s, 'sondaggio_aperto', gp, adesso);
   // Aperto il nuovo sondaggio, le risposte dei weekend passati non servono più.
   if (ctx.client && !s.votiPuliti && sond.finestra(gp).apre <= adesso) await prova('voti vecchi', async () => { await ctx.dip.pulisciVoti(ctx.client, anno, gp.round); s.votiPuliti = true; });
@@ -122,6 +125,13 @@ async function misuraGare(s, { adesso, client, dip, anno, prova }) {
   const round = i.rounds.find((r) => i.misurate[r] !== i.verificate[r] && adesso - (i.misureProvate[r] ?? 0) >= (recente(r) ? cal.ORA : cal.GIORNO)); if (round === undefined) return;
   i.misureProvate[round] = adesso;
   await prova(`misure round ${round}`, async () => { await dip.salvaMisura(client, await dip.misura({ anno, gp: cal.gpPerRound(round), fonte: i.fonte, parziale: !recente(round) })); i.misurate[round] = i.verificate[round]; dati.svuota(); });
+}
+// Il prospetto di tutte le piste segue le gare appena entrate.
+async function aggiornaProspetto(s, { adesso, client, dip, apre, prova }) {
+  const p = s.prospetto, firma = lunedi.firmaMisure(s.importazione);
+  if ((p.firma === firma && Date.parse(p.calcolatoIl) >= apre) || adesso - p.provatoIl < 10 * MINUTO) return;
+  p.provatoIl = adesso;
+  await prova('prospetto', async () => { const cambiate = await dip.prospetto(client); Object.assign(p, { firma, calcolatoIl: new Date(adesso).toISOString() }); if (cambiate) dati.svuota(); });
 }
 async function seguiRisultati(s, ultimo, ctx) {
   const { adesso, client, dip, anno, prova } = ctx, i = s.importazione, attesi = !(await dip.risultatiPresenti(client, anno, ultimo.round));
@@ -142,11 +152,13 @@ async function seguiRisultati(s, ultimo, ctx) {
 // Un passo che fallisce non ferma gli altri: l'errore resta nello stato e si riprova al giro dopo.
 async function ciclo(s, { adesso = Date.now(), client = null, dip = {} } = {}) {
   const errori = [], prova = async (nome, f) => { try { return await f(); } catch (e) { errori.push(`${nome}: ${e.message}`); return null; } };
-  const ctx = { adesso, client, dip: { ...predefinite, ...dip }, anno: cal.stagione(), prova };
+  const { data, apre } = lunedi.settimana(adesso), ctx = { adesso, client, dip: { ...predefinite, ...dip }, anno: cal.stagione(), prova, apre };
+  if (client) lunedi.apri(s, { adesso, data });
   await prova('calendario', () => aggiornaCalendario(s, ctx));
   const gp = cal.prossimoGp(adesso), ultimo = cal.ultimoGp(adesso);
   if (gp) await seguiGp(s, gp, ctx); else archiviaGp(s); // finita la stagione, anche l'ultimo GP lascia la sua previsione
   if (ultimo && client) await seguiRisultati(s, ultimo, ctx);
+  if (client) { await aggiornaProspetto(s, ctx); lunedi.chiudi(s, { adesso, apre, gp }); }
   if (client) await prova('notifiche', async () => { s.ultimoInviato = await ctx.dip.invia(s.eventi, s.ultimoInviato); });
   s.ultimoControlloIl = new Date(adesso).toISOString(); s.ultimoErrore = errori.length ? errori.join('; ').slice(0, 500) : null;
   return s;
@@ -160,7 +172,7 @@ async function esegui(alCambio) {
     if (JSON.stringify({ ...s, ultimoControlloIl: null }) === JSON.stringify({ ...prima, ultimoControlloIl: null })) await statoApp.segnaControllo(client, statoApp.CHIAVE);
     else await statoApp.scrivi(client, statoApp.CHIAVE, s);
     statoApp.imposta(s);
-    const novita = (x) => JSON.stringify([x.prossimoEvento, x.calcolataIl, x.iscritti, x.importazione.verificate, x.importazione.misurate]); if (novita(s) !== novita(prima)) alCambio();
+    const novita = (x) => JSON.stringify([x.prossimoEvento, x.calcolataIl, x.iscritti, x.importazione.verificate, x.importazione.misurate, x.prospetto.calcolatoIl]); if (novita(s) !== novita(prima)) alCambio();
     if (s.ultimoErrore) console.error('Automazione app:', s.ultimoErrore);
   } finally { if (mio) await client.query('select pg_advisory_unlock($1)', [LOCK]).catch(() => {}); client.release(); }
 }

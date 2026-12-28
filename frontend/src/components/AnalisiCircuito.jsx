@@ -106,42 +106,19 @@ function RisultatiStorici({ titolo, righe, t }) {
 }
 
 function ValutazioneFinale({ valutazione, t }) {
-  if (!valutazione) return null
-
-  const compatibilita = valutazione.compatibilita
-  const previsioni = valutazione.previsioni || []
-
-  if (!compatibilita && !previsioni.length) return null
-
   return (
     <div className="griglia-valutazione-finale">
-      {compatibilita && (
-        <article className="widget-valutazione compatibilita-finale">
-          <span>{t.compatibilitaCircuito}</span>
-          <div>
-            <strong>{compatibilita.scuderia.nome}</strong>
-            <b>{compatibilita.indice}%</b>
-          </div>
-          <i aria-hidden="true">
-            <span style={{ width: `${compatibilita.indice}%` }} />
-          </i>
-        </article>
-      )}
-
-      {previsioni.length > 0 && (
-        <article className="widget-valutazione classifica-finale">
-          <span>{t.classificaPrevisionale}</span>
-          <ol>
-            {previsioni.map((voce) => (
-              <li key={voce.pilota.slug}>
-                <b>P{voce.posizione}</b>
-                <strong>{voce.pilota.nome}</strong>
-                <small>{voce.indice}/100</small>
-              </li>
-            ))}
-          </ol>
-        </article>
-      )}
+      <article className="widget-valutazione classifica-finale">
+        <span>{t.classificaPrevisionale}</span>
+        <ol>
+          {valutazione.previsioni.map((voce) => (
+            <li key={voce.pilota.slug}>
+              <b>P{voce.posizione}</b>
+              <strong>{voce.pilota.nome}</strong>
+            </li>
+          ))}
+        </ol>
+      </article>
     </div>
   )
 }
@@ -193,7 +170,8 @@ function AggiornamentiWidget({ testo, t }) {
 }
 
 function PunteggiSintesi({ analisi, t }) {
-  const campi = [['passoGara', t.passoGara], ['gestioneGomme', t.gestioneGomme], ['rendimento', t.rendimento], ['qualifica', t.qualifica], ['completamento', t.completamento], ['formaRecente', t.forma2026], ['storicoGara', t.storicoGara], ['storicoQualifica', t.storicoQualifica]]
+  const campi = [['passoGara', t.passoGara], ['gestioneGomme', t.gestioneGomme], ['rendimento', t.rendimento], ['qualifica', t.qualifica], ['completamento', t.completamento], ['formaRecente', t.formaStagione(analisi.gara.stagione)], ['storicoGara', t.storicoGara], ['storicoQualifica', t.storicoQualifica]]
+    .filter(([campo]) => Object.hasOwn(analisi.valutazioni || {}, campo))
   return <dl className="punteggi-sintesi">{campi.map(([campo, nome]) => {
     const valore = analisi.valutazioni?.[campo]
     return <div key={campo}>
@@ -258,9 +236,7 @@ function AnalisiCircuito({
   const penalitaWidget = analisi.penalita
     ? creaPenalitaWidget(analisi.penalita)
     : null
-  const mostraValutazioneFinale = Boolean(
-    valutazioneFinale?.compatibilita || valutazioneFinale?.previsioni?.length,
-  )
+  const mostraValutazioneFinale = Boolean(valutazioneFinale)
   const numeroAggiornamenti = mostraValutazioneFinale ? '04' : '03'
   const numeroPenalita = mostraValutazioneFinale ? '05' : '04'
   const numeroAndamento = mostraValutazioneFinale
@@ -273,7 +249,7 @@ function AnalisiCircuito({
         <span className="sovratitolo">{t.circuitoAttuale}</span>
         <h2>{analisi.gara.nome}</h2>
         <p>
-          {analisi.gara.circuito} · {analisi.gara.paese}
+          {[analisi.gara.circuito, analisi.gara.paese].filter(Boolean).join(' · ')}
         </p>
       </section>
 

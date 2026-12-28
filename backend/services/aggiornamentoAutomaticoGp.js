@@ -51,7 +51,7 @@ async function controllaAggiornamentoGp({pool=getPool(),adesso=new Date(),dryRun
   status.fonteDisponibile=release.tag_name;
   const audit=(await client.query("select payload->>'chiaveFonte' chiave,applied_at,(payload->>'stagioneCompletata')::boolean stagione_completata from editorial.post_gp_update where payload->>'tipo'='automatico-f1db-fia-v1' order by applied_at desc limit 1")).rows[0];
   const ultimaApplicata=audit?.chiave || precedente.ultimaFonteApplicata;
-  if(chiaveFonte===ultimaApplicata){
+  if(fonti.stessaFonte(chiaveFonte,ultimaApplicata)){
     status.ultimaFonteApplicata=ultimaApplicata;
     if(audit){status.ultimoAggiornamentoIl=new Date(audit.applied_at).toISOString();status.stagioneCompletata=audit.stagione_completata;}
     // Ricontrolla l'ultima classifica ufficiale anche senza una nuova release F1DB.

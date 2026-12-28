@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { posizioneMondiale } from '../formati.js'
 import { caricaPilota } from '../services/api.js'
 import { Caricamento, ErrorePagina } from '../components/StatoPagina.jsx'
 import IntestazioneDettaglio from '../components/IntestazioneDettaglio.jsx'
@@ -43,11 +44,11 @@ function PilotaPage({ slug }) {
         sigla={dati.pilota.codice}
         statistiche={[
           {
-            valore: `P${dati.pilota.classifica2026.posizione}`,
-            etichetta: t.classifica2026,
+            valore: posizioneMondiale(dati.pilota.classifica),
+            etichetta: t.classificaStagione(dati.analisi.gara.stagione),
           },
           {
-            valore: dati.pilota.classifica2026.punti,
+            valore: dati.pilota.classifica.punti,
             etichetta: t.punti,
           },
         ]}

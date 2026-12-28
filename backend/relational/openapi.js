@@ -12,7 +12,12 @@ const Prospetto={type:'object',description:'Indice atteso di un pilota su un cir
     base:{type:'string',enum:['storico_circuito_e_stagione','solo_stagione','dati_insufficienti']},
     dettagli:{type:'object'},metodo:{type:'string'},calcolato_il:{type:'string',format:'date-time'},fonti:{type:'array',items:{type:'string',format:'uri'}}}};
 module.exports={openapi:'3.1.0',servers:[{url:'/'}],security:[],info:{title:'Race Analysis Hub — API relazionale',version:'2.0.0',license:require('../docs/openapi').info.license,
-  description:'Valutazioni numeriche da 0 a 100; null significa dati insufficienti. Le risorse GP sono limitate al GP attuale; i risultati includono le sue edizioni precedenti. Il prospetto copre invece tutti i circuiti della stagione nuova. Le risposte sono paginate, massimo 100 righe. I punteggi descrittivi non sono probabilità.'},
+  description:'API pubblica e anonima. Comprende tre gruppi: elenchi relazionali paginati (massimo 100 righe), servizi applicativi con la struttura della v1 e funzioni dell\'app. '+
+    'Sola lettura, tranne il voto al sondaggio e la registrazione di un telefono: 30 scritture ogni 15 minuti per indirizzo. '+
+    'Valutazioni numeriche da 0 a 100; null significa dati insufficienti. I punteggi descrittivi non sono probabilità. '+
+    'Le risorse GP sono limitate al GP in archivio; i risultati includono le sue edizioni precedenti. Il prospetto copre invece tutti i circuiti della stagione nuova. '+
+    'Home, stagione, classifiche, Gran Premio attuale, previsione, schede e confronti rispondono sulla stagione in calendario; anno=2026 richiama la stagione conclusa. '+
+    'Tempi e sessioni provengono da OpenF1 (CC BY-NC-SA 4.0, uso non commerciale); risultati e classifiche da F1DB (CC BY 4.0).'},
   paths:Object.fromEntries(risorse.map(r=>[`/api/v2/${r}`,{get:{operationId:`elenca_${r}_v2`,summary:`Elenco ${r}`,parameters:[
     {name:'limit',in:'query',schema:{type:'integer',minimum:1,maximum:100,default:100}},
     {name:'offset',in:'query',schema:{type:'integer',minimum:0,maximum:1000000,default:0}},
@@ -40,12 +45,13 @@ documento.components.schemas.Prestazioni.properties.affidabilita={type:['string'
 documento.components.schemas.ValutazioniNumeriche.properties.affidabilita={type:['number','null'],minimum:0,maximum:100};
 for(const campo of ['aggiornatoIl','calcolatoIl']) documento.components.schemas.ClassificaPrevisionale.properties[campo]={type:'string',format:'date-time'};
 documento.tags=originale.tags;
+const stagioneNuova=require('./schemiStagioneNuova');
+Object.assign(documento.components.schemas,stagioneNuova.crea(documento.components.schemas));
 for(const [percorso] of require('./applicazione').percorsi){
   const chiave=percorso.replace(/:([A-Za-z]+)/g,'{$1}');
   const definizione=structuredClone(originale.paths[chiave]);
   definizione.get.operationId += '_v2';
-  if (require('../services/app/stagioneNuova').RISPOSTE[percorso]) (definizione.get.parameters ??= []).push({name:'anno',in:'query',
-    description:'Stagione su cui rispondere: 2026 conclusa o quella in calendario. Senza il parametro vale il Gran Premio in archivio.',schema:{type:'integer',minimum:2026,maximum:2100}});
+  if (stagioneNuova.RISPOSTA[percorso]) stagioneNuova.descrivi(definizione.get,percorso);
   documento.paths['/api/v2'+chiave]=definizione;
 }
 documento.paths['/api/v2/health']={get:{operationId:'health_v2',summary:'Verifica accesso al database importato',responses:{200:{description:'Database disponibile'},503:{description:'Database non disponibile'}}}};

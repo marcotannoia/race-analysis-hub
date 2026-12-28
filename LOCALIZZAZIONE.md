@@ -14,8 +14,8 @@ French, European Portuguese, Spanish and German. Italian is the default.
 
 ## API contract
 
-Every v1 endpoint accepts the optional query parameter
-`?lingua=it|en|fr|pt|es|de`. An omitted parameter selects Italian; an unknown
+Every v1 endpoint, and in v2 every service and app function, accepts the optional query parameter
+`?lingua=it|en|fr|pt|es|de`. The paginated v2 lists do not. An omitted parameter selects Italian; an unknown
 code returns HTTP `400` with `LINGUA_NON_SUPPORTATA`. The effective language is
 reported by the `Content-Language` header and, for localized resource
 responses, by the top-level `lingua` field.
@@ -53,7 +53,8 @@ Italian. Visible text and accessibility labels use the same catalogue.
 The release source of truth is local and versioned:
 
 - `backend/data/dati-iniziali.json` contains localized editorial data;
-- `backend/i18n/` contains API, calendar, prediction and technical catalogues;
+- `backend/i18n/` contains API, calendar, prediction and technical catalogues; `app.js` holds the texts of the app
+  functions (sessions, survey, glossary, notices) and `granPremiStorici.js` the names of past Grands Prix;
 - `frontend/src/i18n/traduzioniInterfaccia.js` contains interface catalogues.
 
 Translations can be edited and reviewed entirely on the local computer. No

@@ -59,6 +59,8 @@ function ics(lingua = 'it', { solo = null } = {}) {
 const DURATA = { gara: 2 * ORA };
 const fineValida = (tipo, a, b) => new Date(Date.parse(b) > Date.parse(a) ? b : Date.parse(a) + (DURATA[tipo] || ORA)).toISOString().replace('.000', '');
 
+// Il database restituisce i campi in un altro ordine: si confrontano i valori, non il testo.
+const orari = (sessioni) => JSON.stringify(sessioni.map((s) => [s.tipo, Date.parse(s.inizio), Date.parse(s.fine)]));
 // Rilegge gli orari: spostamenti e cancellazioni entrano senza toccare il codice.
 function unisciSessioni(righe, base = dati, adesso = Date.now()) {
   const nuovo = structuredClone(base); let cambi = 0;
@@ -68,7 +70,7 @@ function unisciSessioni(righe, base = dati, adesso = Date.now()) {
     const sessioni = mie.map((r) => ({ tipo: TIPI[r.session_name], inizio: new Date(r.date_start).toISOString().replace('.000', ''), fine: fineValida(TIPI[r.session_name], r.date_start, r.date_end) }))
       .sort((a, b) => a.inizio.localeCompare(b.inizio));
     const annullata = mie.some((r) => TIPI[r.session_name] === 'gara' && r.is_cancelled === true);
-    if (JSON.stringify(sessioni) !== JSON.stringify(g.sessioni) || annullata !== g.annullata) { cambi++; g.sessioni = sessioni; g.annullata = annullata; }
+    if (orari(sessioni) !== orari(g.sessioni) || annullata !== g.annullata) { cambi++; g.sessioni = sessioni; g.annullata = annullata; }
   }
   nuovo.verificatoIl = new Date(adesso).toISOString();
   return { calendario: nuovo, cambi };

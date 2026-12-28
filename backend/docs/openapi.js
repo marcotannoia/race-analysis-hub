@@ -76,9 +76,11 @@ const documentoOpenApi = {
       "API REST pubblica, anonima e di sola lettura. Non richiede autenticazione e " +
       "consente esclusivamente GET, HEAD e OPTIONS. Le analisi editoriali sono " +
       "pubblicate soltanto per il Gran Premio attuale; gare future e relative " +
-      "analisi non vengono esposte. Classifiche e risultati quantitativi provengono " +
-      "da uno snapshot locale derivato da F1DB v2026.17.0 (CC BY 4.0), senza " +
-      "chiamate esterne a runtime, e sono visualizzati con Chart.js. " +
+      "analisi non vengono esposte. Classifiche e risultati quantitativi derivano da " +
+      "F1DB (CC BY 4.0): base v2026.17.0 e poi le release importate automaticamente " +
+      "dopo ogni gara. La versione usata è nel campo fonte delle risposte. " +
+      "La stagione 2027 e le funzioni dell'app sono soltanto nella v2 " +
+      "(/api/v2/openapi.json). " +
       "Le risposte pubbliche possono essere copiate, mostrate e adattate nel software " +
       "del riutilizzatore, anche per uso commerciale, secondo la CC BY 4.0. " +
       "La personalizzazione di campi come aggiornamentiInArrivo modifica soltanto la " +
@@ -1214,17 +1216,9 @@ const documentoOpenApi = {
       },
       StoricoEdizione: {
         type: "object",
-        required: [
-          "stagione",
-          "posizioneGara",
-          "posizioneQualifica",
-          "notaRisultato",
-          "passoGara",
-          "gestioneGomme",
-          "affidabilita",
-        ],
+        required: ["stagione", "posizioneGara", "posizioneQualifica"],
         description:
-          "Risultato registrato al termine di un GP della stagione corrente.",
+          "Risultato di un'edizione del GP. I testi sono presenti solo per le edizioni registrate al termine del GP.",
         properties: {
           stagione: { type: "integer" },
           posizioneGara: { type: "string", example: "P3" },
@@ -2051,9 +2045,9 @@ const documentoOpenApi = {
           fattori: {
             type: "array",
             minItems: 8,
-            maxItems: 9,
             description:
-              "Otto fattori ordinari per compatibilità; peso zero per fattori non utilizzati. Forma recente esponenziale e giri filtrati, con mondiale almeno al 50%; calibrazione sui tre GP precedenti. Migliora il confronto progressivo e un blocco diagnostico già esaminato, senza garanzia futura. Meteo e aggiornamenti non alterano il punteggio. Penalità confermate riducono l’indice fino al 35%.",
+              "Fattori del modello attivo, seguiti da quelli dei modelli precedenti con peso zero, mantenuti per compatibilità. " +
+              "Dopo la qualifica si aggiunge qualificaGp, al 50% (80% a Monaco). Penalità confermate riducono l’indice fino al 35%.",
             items: { $ref: "#/components/schemas/FattorePrevisionale" },
             example: esempioFattoriPrevisionali,
           },
@@ -2176,14 +2170,13 @@ const documentoOpenApi = {
             description: "Confronto con le altre sedi del 2026, più Sakhir e Jeddah: 14 criteri tecnici in nove gruppi pesati.",
             properties: {
               metodo: { type: "string" },
-              pesoInClassificaPercentuale: { type: "number", enum: [0] },
+              pesoInClassificaPercentuale: { type: "number", minimum: 0, maximum: 100 },
               confronti: { type: "array", maxItems: 24, items: { $ref: "#/components/schemas/SomiglianzaMulticriterio" } },
             },
           },
           pesi: {
             type: "array",
             minItems: 8,
-            maxItems: 8,
             items: { $ref: "#/components/schemas/PesoPrevisionale" },
             example: esempioPesiPrevisionali,
           },
@@ -2223,7 +2216,7 @@ const documentoOpenApi = {
           pilota: { type: "string" },
           codice: { type: "string" },
           tempo: { type: ["string", "null"] },
-          punti: { type: "number", minimum: 0 },
+          punti: { type: ["number", "null"], minimum: 0, description: "null quando la fonte non assegna punti." },
         },
       },
       GaraConclusa: {

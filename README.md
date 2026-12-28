@@ -36,9 +36,21 @@ which is separate from the internal order in which analyses are published.
 - [FantaStats GP on the App Store](https://apps.apple.com/it/app/fantastats-gp/id6808340219?l=en-GB)
 - [FantaStats GP support](https://www.race-analysis-hub.it/assistenza.html)
 - [Support page management](ASSISTENZA.md)
-- [Swagger documentation](https://f1-stats-5v93.onrender.com/api/docs)
-- [OpenAPI specification](https://f1-stats-5v93.onrender.com/api/v1/openapi.json)
+- [Swagger documentation, v1 and v2](https://f1-stats-5v93.onrender.com/api/docs)
+- [OpenAPI v1](https://f1-stats-5v93.onrender.com/api/v1/openapi.json) and
+  [OpenAPI v2](https://f1-stats-5v93.onrender.com/api/v2/openapi.json)
 - [Integration and caching guide](API.md)
+
+## Seasons and app functions
+
+API v2 and the website answer for the 2027 season: entrants, teams, standings and next Grand Prix. With `?anno=2026`
+API v2 returns the finished season; API v1 stays on that archive.
+
+API v2 also has the functions used by the app: calendar with countdown, classification of every session, tracks,
+race archive, driver ratings and careers, statistics, weekend forecast, simulator, championship simulation, weekend
+survey and widget data. During the weekend they update on their own, and every Monday a check moves everything to the
+next Grand Prix: see
+[the automation](docs/supabase/AUTOMAZIONE-GP.md). Routes and rules are in [`API.md`](API.md#api-v2).
 
 ## Languages and translations
 
@@ -271,6 +283,11 @@ or seasonal values when samples are small, so a single race no longer produces
 
 ## Data maintained manually
 
+For 2027, results, ratings, tyre stints, safety car periods, session times, replaced drivers and grid penalties are
+[collected automatically](docs/supabase/AUTOMAZIONE-GP.md). Only the Pirelli compounds chosen for each race and
+the 2027 driver-by-circuit outlook are entered by hand.
+
+The rest of this section concerns the 2026 catalogue used by the website and by requests without `anno`.
 No single update date can accurately describe the entire payload because each
 data group changes at a different cadence. Manual tasks include:
 
@@ -304,7 +321,9 @@ compatibility and always returns `null`.
 - [Changelog](CHANGELOG.md)
 - [API, endpoints, and caching](API.md)
 - [Deployment](DEPLOYMENT.md)
+- [Weekend and post-race automation](docs/supabase/AUTOMAZIONE-GP.md)
 - [Post-Grand-Prix update](post-gp.md)
+- [Weekend engine](docs/modello-piloti/MOTORE-WEEKEND.md)
 - [Editorial content](fix-frontend.md)
 - [Localisation](LOCALIZZAZIONE.md)
 

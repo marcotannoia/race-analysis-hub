@@ -1,8 +1,8 @@
 # Frontend Race Analysis Hub
 
-Project React/Lifetime interface. Consume only the v1 public API
-and view editorial analytics, rankings, Chart.js charts, and the
-explainable forecast standings of the current Grand Prix.
+React and Vite interface. It consumes the public API v2, without `anno`: it therefore shows the season
+in the calendar, with standings, expected indices on the next track, Chart.js charts after the first race, and
+the position forecast for the next Grand Prix.
 
 The `1.5.0` release of the API added ISO2/ISO3 codes to the pilots, the number
 and the abbreviation of the name; the object `scuderia` also includes
@@ -21,18 +21,18 @@ European Portuguese Catalog (`pt-PT`). The interface strings are in
 localized from the backend. The frontend does not contain Azure credentials and does not
 Send requests to external translation services.
 
-Since release `1.7.0` the landing page uses only `GET /api/v1/home`: the answer
+Since release `1.7.0` the landing page uses only one request, today `GET /api/v2/home`: the answer
 it also includes the forecast ranking. In production the frontend calls
 `/api` on the same domain, so CloudFront can serve repeated responses
-without reaching Render and MongoDB Atlas every time.
+without reaching Render and the database every time.
 
 Since the release `1.8.0` the driver and team pages show three indicators
 normalized percentages: skill in the wet, errors attributable to the driver and
 fatal or compromising errors. For wet weather, the API also exposes the two counts
 used in the calculation, so the percentage is verifiable. The page
 `/confronto` supports two drivers or two teams by re-proposing the complete sheets
-individual profiles; use dedicated endpoints `/api/v1/confronti/piloti/...`
-and `/api/v1/confronti/scuderie/...`.
+individual profiles; use dedicated endpoints `/api/v2/confronti/piloti/...`
+and `/api/v2/confronti/scuderie/...`.
 
 ## Local Boot
 
@@ -64,8 +64,8 @@ it deals only with the graphic representation and is distributed under license
 MIT. For API contract, deployment, sources, and reuse terms, see
 the `README.md`, `NOTICE.md`, and Swagger documentation of the project.
 
-The landing page uses `GET /api/v1/home` for general content and ranking. For
-each driver shows index, confidence, breakdown of the nine ordinary factors and
+The landing page uses `GET /api/v2/home` for general content and ranking. For
+each driver shows index, confidence, breakdown of the factors in the answer and
 processing of technical updates. The dedicated endpoint
 `GET /api/v1/previsioni/piloti` remains available for integrations that
 only require prediction. The warning about the fallible nature of the

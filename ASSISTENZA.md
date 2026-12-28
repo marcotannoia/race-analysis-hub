@@ -37,5 +37,15 @@ The page is also accessible via the headphones icon in the footer of the site.
 
 ## App Privacy Policy
 
-Public page: https://www.race-analysis-hub.it/privacy-app.html. Linked from the support page and native Settings in the next build. No scripts or trackers on the page.
+Public page: https://www.race-analysis-hub.it/privacy-app.html. Linked from the support page and the app Settings. No scripts or trackers on the page.
+
+Source: `frontend/public/privacy-app.html`. Update it, with its date, whenever the app sends or stores something new, and keep the answers in App Privacy on App Store Connect consistent with it. Since version 3 it covers the weekend survey, the favourite drivers sent to build the Home, reminders and notices.
+
+A push to `master` does not publish this page: like the support page, it is on S3. To publish it alone:
+
+```sh
+aws s3 cp frontend/public/privacy-app.html s3://f1stats3/privacy-app.html --content-type 'text/html; charset=utf-8' --cache-control no-cache
+aws cloudfront create-invalidation --distribution-id E39KL59ASJLD4 --paths /privacy-app.html
+```
+
 The operational management must respect the deletion of emails within 12 months of the closure of the request. Check in your Render account for log storage and supplier agreements/warranties: they are not certified by the publication of the page.

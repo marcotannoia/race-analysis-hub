@@ -47,6 +47,24 @@ acquisisce i dati, `analizzaEvidenzeGiri.py` e `analizzaStintGomme.py` li elabor
 `node backend/scripts/costruisciArchivioStagioni.js F1DB_JSON` li carica (simulazione, `--apply`
 per scrivere). `ricalcolaOverallV2.js --evidenze FILE` ricalcola gli overall con giri rettificati.
 
+## Previsione e funzioni dell'app
+
+In produzione girano da sole ([automazione](docs/supabase/AUTOMAZIONE-GP.md)). Questi comandi servono per provare o
+ricalcolare; leggono il database e non lo modificano.
+
+| Comando (da `backend/scripts/`) | Cosa fa |
+| --- | --- |
+| `prevediWeekend.js --anno 2027 --round 1` | Previsione di un GP con il motore del weekend. |
+| `misuraGara.js --anno 2027 --round 1 --meeting CHIAVE --fonte URL` | Mostra voti di passo e gomme, stint e safety car di una gara. `--parziale` accetta giri incompleti. |
+| `calcolaAtteseGare.js --da 2014 --a 2026` | Rigenera `attese-gare-2014-2026.json.gz`, usato da sorprese, consigli e simulatore. |
+| `riepilogaGareArchivio.js` | Rigenera `riepilogo-gare-2023-2026.json.gz`: safety car, pioggia e stint. |
+| `calibraFunzioniApp.js` | Rimisura costo delle penalità, effetto pioggia e classifica a parità di auto. |
+
+Gli ultimi tre riscrivono file in `backend/data`: controllare le differenze prima di pubblicarli.
+Stato in produzione: `/api/v2/automazione/weekend`.
+
+## Qualifica e revisione
+
 Qualifica del sabato: acquisita da OpenF1 in automatico. Per forzarla o inserirla
 a mano usare la dashboard oppure, con il token admin:
 `curl -X POST -H "Authorization: Bearer $ADMIN_TOKEN" -H "Content-Type: application/json" -d '{}' https://f1-stats-5v93.onrender.com/api/admin/qualifica`

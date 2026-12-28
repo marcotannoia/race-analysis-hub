@@ -1,7 +1,14 @@
 # Motore del weekend (`motore-weekend-v1`)
 
-**26 dicembre 2026.** Previsione dell'ordine d'arrivo senza pesi scelti a mano. Si usa da riga di comando; API, sito e app
-continuano a usare il modello a pesi.
+**26 dicembre 2026, aggiornato il 28 dicembre.** Previsione dell'ordine d'arrivo senza pesi scelti a mano.
+
+| Dove | Modello |
+|---|---|
+| Funzioni dell'app in API v2: `/previsioni/weekend`, simulatore, mondiale, consigli, widget | motore del weekend |
+| Sito, schede v2 (campo `previsione`) e `/api/v2/previsioni/piloti` | motore del weekend |
+| API v1 e API v2 con `anno=2026` | modello a pesi |
+
+In produzione [l'automazione](../supabase/AUTOMAZIONE-GP.md) lo ricalcola dopo ogni sessione. Da riga di comando:
 
 ```bash
 node backend/scripts/prevediWeekend.js --anno 2027 --round 1
@@ -61,5 +68,7 @@ di 2,31 posizioni.
 - L'idea della miscela col modello a pesi è nata dopo aver visto il 2023–2026; le quote sono scelte sul 2014–2022.
 - I valori di Monaco (80% e 60%) sono scelti sulle stesse 12 edizioni su cui sono misurati: sono ottimistici.
 - Le probabilità di vittoria sono indicative. Il giovedì i favoriti fra 35% e 50% nel 2023–2026 hanno vinto il 20% delle volte.
-- Penalità in griglia, meteo e aggiornamenti tecnici non entrano nel motore.
+- Penalità in griglia, meteo e aggiornamenti tecnici non entrano nel motore. Le API applicano dopo il costo delle
+  penalità confermate (0,135 posizioni per posto perso, 265 casi dal 2014 al 2026); la pioggia cambia solo il simulatore.
+- Le API pubblicano l'ordine, non le probabilità di vittoria.
 - La somiglianza usa misure in parte del 2026 anche per prevedere gare precedenti; non contiene risultati.

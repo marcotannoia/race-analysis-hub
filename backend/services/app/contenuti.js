@@ -1,5 +1,5 @@
 // Risposte compatte per widget, Apple Watch, Siri, home dei preferiti e confronto fra più piloti.
-const cal = require('./calendario'), dati = require('./dati'), previsioni = require('./previsioni'), pagelle = require('./pagelle'), carriera = require('./carriera'), statistiche = require('./statistiche'), statoApp = require('./stato'), sond = require('./sondaggio'), web = require('./penalitaWeb'), notifiche = require('./notifiche');
+const cal = require('./calendario'), dati = require('./dati'), previsioni = require('./previsioni'), pagelle = require('./pagelle'), carriera = require('./carriera'), statistiche = require('./statistiche'), statoApp = require('./stato'), sond = require('./sondaggio'), web = require('./penalitaWeb'), notifiche = require('./notifiche'), lunedi = require('./lunedi');
 const { noto, idDi, scuderiaDi } = require('./iscritti');
 const { ErroreApp } = require('./errore');
 const { frase, nomeGp } = require('../../i18n/app');
@@ -33,6 +33,7 @@ async function eventi(dopo, lingua) {
 async function automazione() {
   const s = await statoApp.aggiornato(), gp = cal.prossimoGp();
   return { ultimoControlloIl: s.ultimoControlloIl, gp: s.gp, fase: s.fase, previsioneCalcolataIl: s.calcolataIl, ricerche: gp ? web.scadenzeGp(gp).map((x) => ({ orario: x.chiave, prevista: new Date(x.quando).toISOString(), eseguita: s.gp?.round === gp.round ? s.ricerche[x.chiave] ?? null : null })) : [], ultimaRicerca: s.ultimaRicerca, sondaggio: sond.attivo(Date.now())?.stato ?? null,
-    risultati: { importatiIl: s.importazione.importataIl ?? null, rounds: s.importazione.rounds, inAttesaDellaFia: s.importazione.inAttesa.length > 0, roundsMisurati: Object.keys(s.importazione.misurate).map(Number) }, calendarioVerificatoIl: cal.corrente().verificatoIl, notificheAttive: notifiche.configurato(), inErrore: Boolean(s.ultimoErrore) };
+    risultati: { importatiIl: s.importazione.importataIl ?? null, rounds: s.importazione.rounds, inAttesaDellaFia: s.importazione.inAttesa.length > 0, roundsMisurati: Object.keys(s.importazione.misurate).map(Number) }, prospettoCalcolatoIl: s.prospetto.calcolatoIl,
+    controlloLunedi: { settimana: s.lunedi?.settimana ?? null, completo: Boolean(s.lunedi?.completatoIl), completatoIl: s.lunedi?.completatoIl ?? null, mancano: s.lunedi?.mancano ?? [], prossimo: new Date(lunedi.settimana(Date.now()).prossimo).toISOString() }, calendarioVerificatoIl: cal.corrente().verificatoIl, notificheAttive: notifiche.configurato(), inErrore: Boolean(s.ultimoErrore) };
 }
 module.exports = { widget, perTe, confronto, eventi, automazione };
