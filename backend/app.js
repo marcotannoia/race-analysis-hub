@@ -10,6 +10,7 @@ const swaggerUi = require("swagger-ui-express");
 const apiV1Routes = require("./routes/v1/apiRoutes");
 const gestoreErrori = require("./middleware/gestoreErrori");
 const ambiente = require("./config/ambiente");
+const { creaFiducia } = require("./config/intermediari");
 const documentoOpenApi = require("./docs/openapi");
 const { inviaErrore } = require("./utils/rispostaApi");
 const { linguaRichiesta } = require("./i18n/lingue");
@@ -23,7 +24,7 @@ app.disable("x-powered-by");
 app.set("query parser", "simple");
 
 if (ambiente.trustProxy > 0) {
-  app.set("trust proxy", ambiente.trustProxy);
+  app.set("trust proxy", creaFiducia(ambiente.trustProxy));
 }
 
 app.use((richiesta, risposta, next) => {

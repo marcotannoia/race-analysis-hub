@@ -4,6 +4,8 @@
 
 - Accept votes, their deletion and the personal summary on `www.race-analysis-hub.it`: CloudFront rejected them, so the
   app could not send them. The app does not need an update.
+- Count request limits per caller. They counted the Cloudflare node in front of Render, so people on the same node shared
+  the 30 survey answers, the 1,000 requests and the 5 dashboard sign-in attempts every 15 minutes.
 
 ## 2027 by default and Monday check — 2026-12-28
 

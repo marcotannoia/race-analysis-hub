@@ -88,6 +88,11 @@ app does not use it yet: before enabling push notices add the same behavior as t
 To check without voting, with a random UUID: `DELETE /api/v2/sondaggio/voto` with the `X-Partecipante` header must answer
 `200` and `{"cancellati":0}`.
 
+**Request limits.** Requests reach Render through Cloudflare, and from the public domain through CloudFront too. With
+`TRUST_PROXY` active the backend skips the networks in `backend/data/reti-intermediari.json` and counts the first address
+left, which is the caller. If a new network is missing from the file, people behind it share one limit again: copy the
+updated lists from the two sources named in the file.
+
 Full example, using dedicated variables to avoid publishing to the
 Wrong buckets or distribution:
 
