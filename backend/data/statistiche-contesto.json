@@ -2,7 +2,7 @@
   "metadati": {
     "versioneMetodologia": "2.0.0",
     "ultimoGpIncluso": "2026:singapore-marina-bay",
-    "descrizione": "Statistiche cumulative fino a Gran Premio di Singapore 2026 incluso. La percentuale sul bagnato misura le gare con pioggia concluse con una prestazione positiva, non la sola percentuale di vittorie.",
+    "descrizione": "Statistiche cumulative. Bagnato: fino ad Abu Dhabi 2026 incluso; conta solo le gare in cui sono state usate gomme intermedie o da bagnato (Olanda 2026 esclusa perché corsa solo con gomme da asciutto, San Paolo 2026 inclusa). Gare disputate ed errori: fino a Singapore 2026 incluso. La percentuale sul bagnato misura le gare con pioggia concluse con una prestazione positiva, non la sola percentuale di vittorie.",
     "metodologiaPioggia": {
       "garaValutata": "Gran Premio disputato almeno in parte con pneumatici intermedi o da bagnato; DNS esclusi.",
       "prestazionePositiva": "Vittoria, arrivo davanti a un compagno classificato oppure arrivo davanti ad almeno metà dei rivali diretti classificati.",
@@ -21,7 +21,10 @@
       "https://www.fia.com/sites/default/files/2026_14_esp_f1_r0_timing_raceracecontrolmessages_v01.pdf",
       "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-azerbaijan-2026.7FI05LpHsKH1PaUiI8SyVF",
       "https://www.fia.com/news/f1-verstappen-wins-dramatic-bahrain-grand-prix-malaysia-ahead-antonelli-and-hamilton",
-      "https://www.formula1.com/en/latest/article/verstappen-seals-commanding-singapore-grand-prix-victory-from-leclerc-and-antonelli.49wDzysiVqi5cloGjle40A"
+      "https://www.formula1.com/en/latest/article/verstappen-seals-commanding-singapore-grand-prix-victory-from-leclerc-and-antonelli.49wDzysiVqi5cloGjle40A",
+      "https://openf1.org",
+      "https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix",
+      "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_Grand_Prix"
     ],
     "aggiornamentiApplicati": [
       "2026:olanda-zandvoort",
@@ -44,7 +47,7 @@
     "hamilton": {
       "gareDisputate": 397,
       "gareConPioggiaDisputate": 50,
-      "gareConPioggiaPositive": 36,
+      "gareConPioggiaPositive": 35,
       "vittorieConPioggia": 16,
       "erroriPilota": 16,
       "erroriFatali": 5
@@ -76,7 +79,7 @@
     "max_verstappen": {
       "gareDisputate": 250,
       "gareConPioggiaDisputate": 28,
-      "gareConPioggiaPositive": 24,
+      "gareConPioggiaPositive": 25,
       "vittorieConPioggia": 9,
       "erroriPilota": 15,
       "erroriFatali": 5
@@ -84,15 +87,15 @@
     "piastri": {
       "gareDisputate": 85,
       "gareConPioggiaDisputate": 11,
-      "gareConPioggiaPositive": 5,
+      "gareConPioggiaPositive": 6,
       "vittorieConPioggia": 1,
       "erroriPilota": 5,
       "erroriFatali": 2
     },
     "hadjar": {
       "gareDisputate": 38,
-      "gareConPioggiaDisputate": 5,
-      "gareConPioggiaPositive": 2,
+      "gareConPioggiaDisputate": 6,
+      "gareConPioggiaPositive": 3,
       "vittorieConPioggia": 0,
       "erroriPilota": 4,
       "erroriFatali": 3
@@ -108,7 +111,7 @@
     "gasly": {
       "gareDisputate": 194,
       "gareConPioggiaDisputate": 20,
-      "gareConPioggiaPositive": 9,
+      "gareConPioggiaPositive": 8,
       "vittorieConPioggia": 0,
       "erroriPilota": 14,
       "erroriFatali": 0
@@ -124,7 +127,7 @@
     "colapinto": {
       "gareDisputate": 43,
       "gareConPioggiaDisputate": 5,
-      "gareConPioggiaPositive": 2,
+      "gareConPioggiaPositive": 3,
       "vittorieConPioggia": 0,
       "erroriPilota": 6,
       "erroriFatali": 2
@@ -132,7 +135,7 @@
     "bearman": {
       "gareDisputate": 44,
       "gareConPioggiaDisputate": 7,
-      "gareConPioggiaPositive": 4,
+      "gareConPioggiaPositive": 5,
       "vittorieConPioggia": 0,
       "erroriPilota": 5,
       "erroriFatali": 1
@@ -148,7 +151,7 @@
     "sainz": {
       "gareDisputate": 246,
       "gareConPioggiaDisputate": 28,
-      "gareConPioggiaPositive": 10,
+      "gareConPioggiaPositive": 9,
       "vittorieConPioggia": 0,
       "erroriPilota": 19,
       "erroriFatali": 7
@@ -156,14 +159,14 @@
     "albon": {
       "gareDisputate": 144,
       "gareConPioggiaDisputate": 16,
-      "gareConPioggiaPositive": 8,
+      "gareConPioggiaPositive": 9,
       "vittorieConPioggia": 0,
       "erroriPilota": 13,
       "erroriFatali": 2
     },
     "ocon": {
       "gareDisputate": 197,
-      "gareConPioggiaDisputate": 23,
+      "gareConPioggiaDisputate": 22,
       "gareConPioggiaPositive": 7,
       "vittorieConPioggia": 1,
       "erroriPilota": 5,
@@ -195,7 +198,7 @@
     },
     "bottas": {
       "gareDisputate": 263,
-      "gareConPioggiaDisputate": 28,
+      "gareConPioggiaDisputate": 27,
       "gareConPioggiaPositive": 14,
       "vittorieConPioggia": 1,
       "erroriPilota": 9,

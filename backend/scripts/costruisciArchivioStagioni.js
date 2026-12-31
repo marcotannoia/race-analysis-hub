@@ -6,13 +6,14 @@ const { Client } = require('pg');
 const { configurazione } = require('../relational/connessione');
 const a = require('../services/archivioStagioni');
 const { inserisci, inserisciVoti, inserisciStint } = require('../services/archivioTabelle');
+const { conCorrezioni } = require('../services/correzioniF1db');
 
 const MIGRAZIONE = '20261226160000_race_archive_and_tyre_ratings.sql';
 const dati = (n) => path.join(__dirname, '../data', n);
 const json = (f) => JSON.parse(f.endsWith('.gz') ? gunzipSync(fs.readFileSync(f)) : fs.readFileSync(f));
 
-function calcola(f1db) {
-  const J = (n) => json(path.join(f1db, `f1db-${n}.json`));
+function calcola(f1db, correggi = conCorrezioni) {
+  const leggi = correggi((n) => json(path.join(f1db, n))), J = (n) => leggi(`f1db-${n}.json`);
   const cal = json(dati('calendario-2027.json')), gomme = json(dati('stint-gomme-2025-2026.json.gz')), evidenze = json(dati('evidenze-giri-archivio-2023-2026.json.gz'));
   const gareF1 = new Map(J('races').map((g) => [g.id, g]));
   const circuiti = new Set(cal.gare.map((g) => g[1]));

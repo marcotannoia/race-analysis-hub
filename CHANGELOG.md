@@ -1,5 +1,13 @@
 # Changelog
 
+## Data checked field by field from 2023 — 2026-12-31
+
+- Compare every field of the 93 races from 2023 to 2026 with other sources and correct those that at least two sources
+  contradict: session times, distances, penalties, grids, pit stops, retirements, disqualified laps and career totals.
+- Keep the 133 corrections, with their sources, in `backend/data/correzioni-f1db.json` and apply them to every F1DB release.
+- Update entrants, engines and engine manufacturer totals when a 2027 race is imported.
+- Report: `docs/verifica-database-2026-12-31/RAPPORTO.md`.
+
 ## Calendar in race order — 2026-12-28
 
 - Keep the Grands Prix in the order they are run: when OpenF1 moves a race, it takes its new place in the list and in

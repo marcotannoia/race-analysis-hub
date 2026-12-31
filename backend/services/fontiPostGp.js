@@ -2,6 +2,7 @@ const {createHash}=require('node:crypto');
 const {unzipSync,strFromU8}=require('fflate');
 const {estraiDocumentiFia,estraiPaginePdf}=require('./aggiornamentiFia');
 const {configurazioneEvento}=require('./profiliTecnici');
+const {conCorrezioni}=require('./correzioniF1db');
 
 async function scarica(url,maxBytes=30*1024*1024,{fetchImpl=fetch,attendi=ms=>new Promise(r=>setTimeout(r,ms))}={}) {
   const u=new URL(url);
@@ -80,7 +81,9 @@ async function acquisisciRelease(release,season) {
   const url=`${PAGINE}/download/${release.tag_name}/${ZIP}`,digest=await leggiDigest(release.tag_name);
   const buffer=await scarica(url);
   if(createHash('sha256').update(buffer).digest('hex')!==digest)throw new Error('Checksum F1DB errato');
-  return {...leggiArchivio(buffer,season),versione:release.tag_name,sha256:digest,url,pubblicatoIl:release.published_at};
+  const archivio=leggiArchivio(buffer,season);
+  // Le correzioni verificate valgono anche per le release successive, finché la fonte non cambia il valore.
+  return {...archivio,carica:conCorrezioni(archivio.carica),versione:release.tag_name,sha256:digest,url,pubblicatoIl:release.published_at};
 }
 
 function righePagina(pagina) {

@@ -10,8 +10,8 @@ const {
 
 test("la percentuale sul bagnato usa le prestazioni positive nelle gare con pioggia", () => {
   const hamilton = indicatoriPilota("hamilton");
-  assert.equal(hamilton.bravuraBagnatoPercentuale, 72);
-  assert.equal(hamilton.gareConPioggiaPositive, 36);
+  assert.equal(hamilton.bravuraBagnatoPercentuale, 70);
+  assert.equal(hamilton.gareConPioggiaPositive, 35);
   assert.equal(hamilton.gareConPioggiaDisputate, 50);
   assert.equal(hamilton.erroriPilotaPercentuale, 4);
   assert.equal(hamilton.erroriFataliPercentuale, 1.3);
@@ -52,8 +52,8 @@ test("l'indicatore scuderia è un aggregato ponderato dei piloti attuali", () =>
   ]);
   const indicatori = presentaIndicatori(aggregato);
 
-  assert.equal(indicatori.bravuraBagnatoPercentuale, 69);
-  assert.equal(indicatori.gareConPioggiaPositive, 49);
+  assert.equal(indicatori.bravuraBagnatoPercentuale, 67.6);
+  assert.equal(indicatori.gareConPioggiaPositive, 48);
   assert.equal(indicatori.gareConPioggiaDisputate, 71);
   assert.ok(indicatori.erroriFataliPercentuale <= indicatori.erroriPilotaPercentuale);
 });

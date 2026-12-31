@@ -2,7 +2,7 @@
 const { createHash } = require('node:crypto');
 const { TIPI, righeSessione, snake } = require('../preparaPostGp');
 const { inserisciRecord } = require('../salvaPostGpAutomatico');
-const riga = (r) => Object.fromEntries(Object.entries(r).map(([k, v]) => [snake(k), v]));
+const riga = (r) => Object.fromEntries(Object.entries(r).map(([k, v]) => [snake(k), Array.isArray(v) ? v.join(';') : v]));
 
 const lettore = (fonte) => (n) => (fonte.nomi.includes(`f1db-${n}.json`) ? fonte.carica(`f1db-${n}.json`) : []);
 
@@ -15,18 +15,28 @@ function gareComplete(fonte, anno) {
   return file('races').filter((r) => r.year === anno && nr.get(r.id) >= 10 && nq.get(r.id) >= 10).map((g) => { const mie = (v) => v.filter((r) => r.raceId === g.id), gara = mie(risultati);
     return { raceId: g.id, round: g.round, circuitId: g.circuitId, risultati: gara, impronta: createHash('sha256').update(JSON.stringify([gara, mie(qualifiche), mie(file('races-starting-grid-positions')), mie(file('races-pit-stops'))])).digest('hex').slice(0, 16) }; });
 }
+// Iscritti, telai, motori e totali dei motoristi: cambiano a ogni gara insieme ai risultati.
+function iscritti(annuali, scelti) {
+  const base = ['year', 'entrant_id', 'constructor_id', 'engine_manufacturer_id'], di = (n, k) => new Set(annuali(n).map((r) => r[k]));
+  return [['f1db.entrant', ['id'], scelti('entrants', di('seasons-entrants', 'entrant_id'))], ['f1db.chassis', ['id'], scelti('chassis', di('seasons-entrants-chassis', 'chassis_id'))], ['f1db.engine', ['id'], scelti('engines', di('seasons-entrants-engines', 'engine_id'))],
+    ['f1db.season_entrant', ['year', 'entrant_id'], annuali('seasons-entrants')], ['f1db.season_entrant_constructor', base, annuali('seasons-entrants-constructors')],
+    ['f1db.season_entrant_chassis', [...base, 'chassis_id'], annuali('seasons-entrants-chassis')], ['f1db.season_entrant_engine', [...base, 'engine_id'], annuali('seasons-entrants-engines')],
+    ['f1db.season_entrant_tyre_manufacturer', [...base, 'tyre_manufacturer_id'], annuali('seasons-entrants-tyre-manufacturers')], ['f1db.season_entrant_driver', [...base, 'driver_id'], annuali('seasons-entrants-drivers')],
+    ['f1db.season_engine_manufacturer', ['year', 'engine_manufacturer_id'], annuali('seasons-engine-manufacturers')], ['f1db.season_tyre_manufacturer', ['year', 'tyre_manufacturer_id'], annuali('seasons-tyre-manufacturers')]];
+}
 // `rounds`: le gare da scrivere, cioè quelle già confrontate con la classifica FIA.
 function prepara(fonte, anno, rounds) {
   const file = lettore(fonte), gare = file('races').filter((r) => r.year === anno && rounds.includes(r.round)), id = new Set(gare.map((g) => g.id));
   const sessioni = Object.entries(TIPI).flatMap(([n, [tipo, prefisso]]) => righeSessione(file(`races-${n}`).filter((r) => id.has(r.raceId)), tipo, prefisso));
-  const usati = (k) => new Set(sessioni.map((r) => r[k]).filter(Boolean)), scelti = (n, ids) => file(n).filter((r) => ids.has(r.id)).map(riga);
+  // Anche chi è iscritto ma non ha ancora girato: le tabelle degli iscritti lo richiamano.
+  const elenco = file('seasons-entrants-drivers').filter((r) => r.year === anno).map(riga), usati = (k) => new Set([...sessioni, ...elenco].map((r) => r[k]).filter(Boolean)), scelti = (n, ids) => file(n).filter((r) => ids.has(r.id)).map(riga);
   const circuiti = new Set(gare.map((g) => g.circuitId)), tracciati = new Set(gare.map((g) => g.circuitLayoutId)), gp = new Set(gare.map((g) => g.grandPrixId));
   const annuali = (n) => file(n).filter((r) => r.year === anno && (r.raceId === undefined || id.has(r.raceId))).map(riga);
   const tabelle = [['f1db.season', ['year'], file('seasons').filter((r) => r.year === anno).map(riga)], ['f1db.driver', ['id'], scelti('drivers', usati('driver_id'))], ['f1db.constructor', ['id'], scelti('constructors', usati('constructor_id'))],
     ['f1db.engine_manufacturer', ['id'], scelti('engine-manufacturers', usati('engine_manufacturer_id'))], ['f1db.tyre_manufacturer', ['id'], scelti('tyre-manufacturers', usati('tyre_manufacturer_id'))], ['f1db.grand_prix', ['id'], scelti('grands-prix', gp)],
     ['f1db.circuit', ['id'], scelti('circuits', circuiti)], ['f1db.circuit_layout', ['id'], scelti('circuits-layouts', tracciati)], ['f1db.race', ['id'], gare.map(riga)], ['f1db.race_data', ['race_id', 'type', 'position_display_order'], sessioni],
     ['f1db.race_driver_standing', ['race_id', 'position_display_order'], annuali('races-driver-standings')], ['f1db.race_constructor_standing', ['race_id', 'position_display_order'], annuali('races-constructor-standings')],
-    ['f1db.season_driver', ['year', 'driver_id'], annuali('seasons-drivers')], ['f1db.season_constructor', ['year', 'constructor_id'], annuali('seasons-constructors')]];
+    ['f1db.season_driver', ['year', 'driver_id'], annuali('seasons-drivers')], ['f1db.season_constructor', ['year', 'constructor_id'], annuali('seasons-constructors')], ...iscritti(annuali, scelti)];
   return { gare: gare.map((g) => ({ raceId: g.id, round: g.round, circuitId: g.circuitId })), tabelle };
 }
 async function salva(client, piano) {
