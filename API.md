@@ -216,13 +216,14 @@ clients from decoding driver profiles and comparisons.
 
 ## API v2
 
-The v2 has three groups of routes, all under `/api/v2`. `GET /api/v2` lists them.
+The v2 has four groups of routes, all under `/api/v2`. `GET /api/v2` lists them.
 
 | Group | Routes | Answer |
 |---|---|---|
 | Lists | `/piloti`, `/scuderie`, `/gare`, `/circuiti`, `/iscrizioni`, `/risultati`, `/metriche`, `/valutazioni`, `/stint-gomme`, `/mescole`, `/prospetto` | `{"dati": [], "paginazione": {}}`, at most 100 rows: use `limit` and `offset` |
 | Services | `/home`, `/stagione`, `/lingue`, `/previsioni/piloti`, `/classifiche/piloti`, `/classifiche/scuderie`, `/piloti/{pilotaSlug}`, `/scuderie/{scuderiaSlug}`, `/gare/attuale`, `/gare/attuale/qualifica`, `/gare/{garaSlug}`, `/gare/{garaSlug}/piloti/{pilotaSlug}/analisi`, `/gare/{garaSlug}/scuderie/{scuderiaSlug}/analisi`, `/confronti/piloti/{primoPilotaSlug}/{secondoPilotaSlug}`, `/confronti/scuderie/{primaScuderiaSlug}/{secondaScuderiaSlug}` | Same structure as v1, with numeric indices |
 | App functions | See [App functions in API v2](#app-functions-in-api-v2) | One object per function |
+| MotoGP | See [MotoGP in API v2](#motogp-in-api-v2) | One object per function |
 
 `/health`, `/automazione` and `/revisione-post-gp` report the state of the service.
 In the lists, only `/prospetto` covers all 2027 circuits; the others that depend on a race follow the Grand Prix in
@@ -267,6 +268,8 @@ similar). A client that already reads 2026 must handle these differences:
 - App functions: the same, except those that change during the weekend, which use `max-age=15`, `s-maxage=30`:
   `/calendario`, `/sessioni/{round}/{sessione}`, `/previsioni/weekend`, `/previsioni/simulatore`, `/sondaggio`,
   `/widget`, `/per-te`, `/eventi`, `/automazione/weekend`.
+- MotoGP: the same two durations; the short one is for `/calendario`, `/accadde-oggi`, `/previsioni/weekend`,
+  `/previsioni/simulatore`, `/widget`, `/per-te` and `/automazione`.
 - `/calendario.ics`: `max-age=3600`.
 - Lists, personal answers and errors: `no-store`.
 
@@ -277,7 +280,7 @@ There are two forms, so read `errore` as either an object or a string:
 | Where | Body |
 |---|---|
 | Services without `anno`, and invalid `lingua` or parameters on any service | `{"errore": {"codice": "...", "messaggio": "...", "requestId": "..."}}` as in v1 |
-| App functions, and services with `anno` | `{"errore": "CODICE"}` |
+| App functions, MotoGP, and services with `anno` | `{"errore": "CODICE"}` |
 | Lists | `{"errore": "..."}` with a short text, for example `Filtro non valido` |
 
 ### App functions in API v2
@@ -327,3 +330,35 @@ v2 OpenAPI contract, tag `Funzioni app`.
 - in the same answer, `controlloLunedi` reports the Monday check: `completo`, `completatoIl`, the steps still open in
   `mancano` (`calendario`, `risultati`, `voti`, `prospetto`, `previsione`) and the next date in `prossimo`.
 - `/eventi?dopo={ultimoId}` lists news in order. Use it for local notifications while push is not configured.
+
+### MotoGP in API v2
+
+Premier class from 1949 (500cc, then MotoGP) and the 2027 season. All routes are under `/api/v2/motogp`, are read-only,
+accept `lingua` and are described in the v2 OpenAPI contract, tag `MotoGP`. Errors are `{"errore": "CODICE"}`.
+
+| Area | Routes |
+| --- | --- |
+| Season | `/calendario`, `/calendario.ics`, `/calendario/favorevole`, `/regolamento?anno=` |
+| Archive | `/stagioni`, `/classifiche/{tipo}?anno=` (`piloti`, `costruttori`, `squadre`), `/archivio/gare?anno=`, `/archivio/gare/{anno}/{round}`, `/accadde-oggi` |
+| Riders | `/piloti`, `/piloti/{pilotaSlug}/carriera`, `/piloti/{pilotaSlug}/pagelle`, `/piloti/{pilotaSlug}/piste`, `/traguardi`, `/record/{tipo}`, `/confronti?piloti=` |
+| Tracks | `/piste`, `/piste/{circuitoId}` |
+| Statistics | `/statistiche/affidabilita`, `/statistiche/rimonte`, `/statistiche/parita-di-moto`, `/statistiche/sorprese` |
+| Forecast | `/previsioni/weekend`, `/previsioni/simulatore`, `/previsioni/campionato`, `/previsioni/consigli` |
+| App | `/widget`, `/per-te?piloti=`, `/glossario`, `/automazione` |
+
+- `controllo` on every result says how it was verified: `confermato`, `maggioranza`, `confermato_dai_punti`, `una_fonte` or
+  `discorde`. Show the last two as not confirmed.
+- `null` means no data, never zero. Lap times, race pace, tyre choices, top speeds and session times are not available:
+  no source allows reuse. `orariDisponibili` is always `false`, and the calendar gives days only.
+- `prove` in a race holds `libere1`, `pratica`, `libere2`, `libere3`, `qualificaSprint` (from 2027) and `warmUp`; an empty list means not
+  available. Practice exists for 37 of the 84 Grands Prix from 2023. `proveConfermate` names the sessions checked against a second source.
+- `giroVeloceSprint` is the fastest Sprint lap. In a track, `curve` is the official number of corners, or `null` when sources disagree;
+  the corners in `caratteristicheStimate` are counted on the map.
+- `conferme` in `/calendario` tells what may still change: `iscritti` is `provvisorio` until the first race.
+- `squadra` in a race is the name used in that race. Statistics and the championship simulation use the name of the team
+  standings, because sponsors change the name during a season.
+- `caratteristicheStimate` and `meteoStimato` are estimates, not official measures.
+- A new race appears when its page and the season table agree, usually within hours. Races still waiting are in
+  `/automazione`, field `inAttesa`.
+- Data are under CC BY-SA 4.0: see [`NOTICE.md`](NOTICE.md#motogp-data). Sources, checks and limits are in
+  [the MotoGP method](docs/motogp/METODO.md) (Italian).

@@ -8,6 +8,20 @@
 - Update entrants, engines and engine manufacturer totals when a 2027 race is imported.
 - Report: `docs/verifica-database-2026-12-31/RAPPORTO.md`.
 
+## MotoGP in API v2 — 2026-12-31
+
+- Add 30 routes under `/api/v2/motogp`: premier class from 1949, 2027 calendar and entries, careers, tracks, statistics,
+  weekend forecast, simulator and championship simulation, in six languages.
+- Take the data from open sources and mark every result with the outcome of the comparison between them.
+- Update the season on its own: a race enters only when its page and the season table agree.
+- Keep closed seasons in a 0.6 MB file; the database holds one row for the current season.
+- Compare every 2023-2026 value with other sources and correct 130 of them, kept in
+  `backend/data/motogp/correzioni.json` with old value, new value, reason and sources.
+- Add practice, warm-up, the missing 2024-2025 qualifying, fastest Sprint laps and official corner counts.
+- Prepare 2027: new weekend format with two grids, provisional entries marked as such.
+- Report: `docs/motogp/RAPPORTO-VERIFICA-2026-12-31.md`.
+- No change to the Formula 1 routes, data and forecasts.
+
 ## Calendar in race order — 2026-12-28
 
 - Keep the Grands Prix in the order they are run: when OpenF1 moves a race, it takes its new place in the list and in

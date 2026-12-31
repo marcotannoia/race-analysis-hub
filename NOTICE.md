@@ -45,6 +45,28 @@ educational, personal, research and non-commercial fan use; other uses must be a
 its authors. The permission to reuse the answers of Race Analysis Hub given in `LICENSE.md`
 does not extend to third-party data, which stay under their own licence.
 
+## MotoGP data
+
+The MotoGP section is independent and unofficial. It is not associated with, sponsored or endorsed by Dorna Sports S.L.,
+the FIM, the teams, the manufacturers or the riders. MotoGP and related marks belong to their owners and are used only to
+describe the championship. No data, image or logo comes from motogp.com, whose terms do not allow reuse.
+
+| Source | Used for | Licence |
+|---|---|---|
+| [English Wikipedia](https://en.wikipedia.org/wiki/Grand_Prix_motorcycle_racing) and [Italian Wikipedia](https://it.wikipedia.org/wiki/Motomondiale) contributors | Results, practice, standings, calendar, entries, corner counts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Wikidata](https://www.wikidata.org) | Births, nationalities, coordinates | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | Track measures | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| [Open-Meteo](https://open-meteo.com) with ERA5 data from the Copernicus Climate Change Service | Estimated race-day weather | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+Spanish, Dutch and French Wikipedia, MCNews.com.au and TheSportsDB were used only to check the 2023-2026 values. No table
+from MCNews or TheSportsDB is republished.
+
+Race Analysis Hub has selected, compared, corrected and normalised these data; the changes do not imply approval by the
+sources. Each race in `/api/v2/motogp/archivio/gare/{anno}/{round}` names in `fonti` the pages it comes from. The MotoGP
+archive and the API answers derived from it are distributed under CC BY-SA 4.0, and the track measures under ODbL 1.0:
+who reuses them must give the same attribution and keep the same licence. The free Open-Meteo service is for
+non-commercial use; it was used once to collect past weather, and the server never calls it.
+
 ## Driver and team master data
 
 Car numbers, sporting codes and driver nationalities are retained

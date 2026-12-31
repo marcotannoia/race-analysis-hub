@@ -1,0 +1,26 @@
+{
+"nota": "Curve numerate dal circuito per il tracciato moto. 'confermato': due fonti indipendenti concordi (Wikipedia e presentazioni dei gran premi); 'una_fonte': solo Wikipedia, o solo la presentazione per Adelaide. Assenti dove le fonti si contraddicono: Goiânia (11, 13 o 14), Aragón (16, 17 o 18), Red Bull Ring (10 o 11); assenti anche Le Mans e Buenos Aires.",
+"piste": {
+"adelaide-street-circuit": {"curve": 15, "km": 4.13, "stato": "una_fonte"},
+"algarve-international-circuit": {"curve": 15, "destra": 9, "sinistra": 6, "stato": "confermato"},
+"autodromo-termas-de-rio-hondo": {"curve": 14, "destra": 9, "sinistra": 5, "stato": "confermato"},
+"balaton-park-circuit": {"curve": 17, "stato": "una_fonte"},
+"brno-circuit": {"curve": 14, "destra": 8, "sinistra": 6, "stato": "confermato"},
+"buddh-international-circuit": {"curve": 13, "stato": "una_fonte"},
+"buriram-international-circuit": {"curve": 12, "stato": "una_fonte"},
+"circuit-de-barcelona-catalunya": {"curve": 14, "stato": "una_fonte"},
+"circuit-of-the-americas": {"curve": 20, "destra": 9, "sinistra": 11, "stato": "confermato"},
+"circuit-ricardo-tormo": {"curve": 14, "stato": "una_fonte"},
+"circuito-de-jerez": {"curve": 13, "stato": "confermato"},
+"lusail-international-circuit": {"curve": 16, "destra": 10, "sinistra": 6, "stato": "confermato"},
+"mandalika-international-street-circuit": {"curve": 17, "destra": 11, "sinistra": 6, "stato": "confermato"},
+"misano-world-circuit": {"curve": 16, "destra": 10, "sinistra": 6, "stato": "una_fonte"},
+"motegi-circuit": {"curve": 14, "stato": "una_fonte"},
+"mugello-circuit": {"curve": 15, "stato": "una_fonte"},
+"phillip-island-grand-prix-circuit": {"curve": 12, "stato": "una_fonte"},
+"sachsenring": {"curve": 13, "destra": 3, "sinistra": 10, "stato": "confermato"},
+"sepang-international-circuit": {"curve": 15, "destra": 10, "sinistra": 5, "stato": "confermato"},
+"silverstone-circuit": {"curve": 18, "stato": "una_fonte"},
+"tt-circuit-assen": {"curve": 18, "destra": 12, "sinistra": 6, "stato": "confermato"}
+}
+}

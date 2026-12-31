@@ -2,7 +2,7 @@ const express = require('express');
 
 function creaRouter({ readImpl = (tabella, parametri) => require('./letturaCatalogo').leggiCatalogo(tabella,parametri,require('../config/database').getPool()) } = {}) {
   const router = express.Router();
-  const funzioni=require('./funzioniApp');
+  const funzioni=require('./funzioniApp'), motogp=require('./funzioniMotogp');
   async function leggi(tabella, parametri = {}) {
     return readImpl(tabella, parametri);
   }
@@ -14,7 +14,7 @@ function creaRouter({ readImpl = (tabella, parametri) => require('./letturaCatal
   });
   router.get('/',(req,res)=>res.json({versione:2,scala:{min:0,max:100,mancante:null},
     risorse:Object.keys(require('./risorse')),
-    servizi:[...require('./applicazione').percorsi.map(([p])=>p),...funzioni.percorsiFunzioni],
+    servizi:[...require('./applicazione').percorsi.map(([p])=>p),...funzioni.percorsiFunzioni,...motogp.percorsiMotogp],
     fonte:require('../data/f1db-v2026.17.0-derivato.json').metadati,documentazione:'/api/v2/openapi.json',automazione:'/api/v2/automazione'}));
   router.get('/openapi.json',(req,res)=>res.json(require('./openapi')));
   router.get('/automazione',async(req,res,next)=>{
@@ -57,6 +57,7 @@ function creaRouter({ readImpl = (tabella, parametri) => require('./letturaCatal
     });
   }
   // Prima dei servizi storici: i percorsi sono tutti nuovi e hanno una cache propria.
+  router.use(motogp.BASE,motogp.creaRouterMotogp());
   router.use(funzioni.creaRouterFunzioni());
   router.use(require('./applicazione').creaRouterApplicazione());
   router.use((req,res)=>res.status(404).json({errore:'ENDPOINT_NON_TROVATO'}));

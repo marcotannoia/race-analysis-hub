@@ -1,0 +1,26 @@
+// Risposte compatte: widget, home dei preferiti, confronto fra piloti, stato degli aggiornamenti.
+const D = require('./dati'), cal = require('./calendario'), P = require('./piloti'), prev = require('./previsioni'), stat = require('./statistiche'), { pagelle } = require('./pagelle'), { ErroreApp } = require('../app/errore'), { frase, nomeGp } = require('../../i18n/motogp');
+const oppure = (f) => { try { return f(); } catch (e) { if (e instanceof ErroreApp && e.stato === 404) return null; throw e; } };
+function scelti(c, testo, min, max) { const v = testo.split(','); if (v.length < min || v.length > max || new Set(v).size !== v.length || !v.every((p) => c.piloti.has(p))) throw new ErroreApp(400, 'PILOTI_NON_VALIDI'); return v; }
+const data = (g, lingua) => new Intl.DateTimeFormat(lingua, { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(g.data));
+function widget(c, pilota, lingua) {
+  const [slug] = pilota ? scelti(c, pilota, 1, 1) : [], gp = cal.prossima(c), w = oppure(() => prev.weekend(c, lingua)), mio = w?.classifica.find((r) => r.pilota.slug === slug), v = cal.vista(c, gp, lingua);
+  return { prossimoGp: v && { round: v.round, circuitoId: v.circuitoId, nome: v.nome, data: v.data, giornoSprint: v.giornoSprint, giorniAllaGara: v.giorniAllaGara }, primi: w?.classifica.slice(0, 3).map((r) => ({ posizione: r.posizione, slug: r.pilota.slug, nome: r.pilota.nome, numero: r.pilota.numero, costruttore: r.costruttore?.nome ?? null })) ?? [], pilota: mio ? { slug, nome: mio.pilota.nome, numero: mio.pilota.numero, posizione: mio.posizione, variazioneDaGiovedi: mio.variazioneDaGiovedi } : null, previsioneAggiornataIl: w?.aggiornataIl ?? null, frasi: { prossimaGara: gp ? frase('prossimaGara', lingua, { gp: nomeGp(gp.nome, lingua), data: data(gp, lingua) }) : null, pilota: mio ? frase('previsto', lingua, { pilota: mio.pilota.nome, posizione: mio.posizione }) : null } };
+}
+const annoVoti = (c, anno) => anno ?? c.stagioni.at(-1).anno;
+function perTe(c, testo, anno, lingua) {
+  const v = scelti(c, testo, 1, 6), scelto = annoVoti(c, anno), w = oppure(() => prev.weekend(c, lingua)), fav = prev.favorevole(c, {}, lingua);
+  return { prossimoGp: cal.vista(c, cal.prossima(c), lingua), piloti: v.map((slug) => { const s = P.carriera(c, slug, lingua), pag = oppure(() => pagelle(c, slug, scelto, lingua)), r = w?.classifica.find((x) => x.pilota.slug === slug), u = pag?.gare.at(-1); return { pilota: s.pilota, previsione: r ? { posizione: r.posizione, variazioneDaGiovedi: r.variazioneDaGiovedi } : null, ultimaPagella: u ? { anno: scelto, round: u.round, gp: u.gp, arrivo: u.arrivo, overall: u.voti.overall } : null, mediaPagelle: pag?.media ?? null, traguardi: s.traguardi, indiceFavoreProssimeGare: fav.piloti.find((x) => x.pilota.slug === slug)?.indiceFavore ?? null }; }) };
+}
+function confronto(c, testo, anno, lingua) {
+  const v = scelti(c, testo, 2, 4), scelto = annoVoti(c, anno), w = oppure(() => prev.weekend(c, lingua)), t = P.totali(c), par = stat.paritaDiMoto(c, 'attuale').classifica, rim = oppure(() => stat.rimonte(c, scelto))?.classifica, aff = oppure(() => stat.affidabilita(c, scelto))?.piloti, fav = prev.favorevole(c, {}, lingua).piloti, di = (x, slug) => x?.find((r) => r.pilota.slug === slug);
+  const righe = v.map((slug) => { const x = t.get(slug) ?? {}, g = c.griglia.get(slug); return { pilota: c.pilota(slug), squadra: c.squadra(g?.team), costruttore: c.casa(g?.casa), valori: { posizionePrevista: di(w?.classifica, slug)?.posizione ?? null, mediaPagelle: oppure(() => pagelle(c, slug, scelto, lingua))?.media ?? null, paritaDiMoto: di(par, slug)?.indice ?? null, posizioniGuadagnateMedia: di(rim, slug)?.media ?? null, arrivoAlTraguardoPercentuale: di(aff, slug)?.arrivoPercentuale ?? null, indiceFavoreProssimeGare: di(fav, slug)?.indiceFavore ?? null, titoli: x.titoli ?? 0, vittorie: x.vittorie ?? 0, vittorieSprint: x.vittorieSprint ?? 0, podi: x.podi ?? 0, pole: x.pole ?? 0 } }; });
+  const migliori = Object.fromEntries(Object.keys(righe[0].valori).map((k) => { const x = righe.filter((r) => r.valori[k] !== null), y = x.map((r) => r.valori[k]), top = k === 'posizionePrevista' ? Math.min(...y) : Math.max(...y); return [k, x.filter((r) => r.valori[k] === top).map((r) => r.pilota.slug)]; }));
+  // Nelle gare corse insieme, quante volte ognuno è arrivato davanti a tutti gli altri scelti.
+  let insieme = 0; const davanti = Object.fromEntries(v.map((p) => [p, 0])); for (const s of c.stagioni) for (const g of D.corse(s)) { const r = v.map((p) => g.gara.find((x) => x.p === p && x.pos)); if (r.every(Boolean)) { insieme++; davanti[r.reduce((m, x) => (x.pos < m.pos ? x : m)).p]++; } }
+  return { anno: scelto, piloti: righe, migliori, scontriDiretti: { gareConcluseDaTutti: insieme, davanti } };
+}
+function automazione(c) {
+  const a = c.viva.aggiornamento ?? {}; return { anno: c.viva.anno, attiva: Boolean(c.viva.aggiornataIl), ultimoControlloIl: a.controllatoIl ?? null, stagioneAggiornataIl: c.viva.aggiornataIl, gareInArchivio: c.viva.gare.map((g) => g.round), inAttesa: (a.attesa ?? []).map(({ round, motivo }) => ({ round, motivo })), previsione: c.viva.previsione ? { round: c.viva.previsione.round, fase: c.viva.previsione.fase, calcolataIl: c.viva.previsione.calcolataIl } : null, inErrore: Boolean(a.errore) };
+}
+module.exports = { widget, perTe, confronto, automazione };

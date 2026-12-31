@@ -91,7 +91,7 @@ function leggiParametri(regole = {}, req) {
     if (v === undefined) { if (r.obbligatorio) throw new ErroreApp(400, 'PARAMETRO_MANCANTE'); continue; }
     if (typeof v !== 'string' || v.length > 400) throw new ErroreApp(400, 'PARAMETRO_NON_VALIDO');
     if (r.tipo === 'intero') { const n = Number(v); if (!/^\d{1,10}$/.test(v) || n < r.min || n > r.max) throw new ErroreApp(400, 'PARAMETRO_NON_VALIDO'); out[k] = n; continue; }
-    if (r.valori ? !r.valori.includes(v) : !new RegExp(r.schema).test(v)) throw new ErroreApp(400, 'PARAMETRO_NON_VALIDO');
+    if (r.valori ? !r.valori.includes(v) : !new RegExp(r.schema, 'u').test(v)) throw new ErroreApp(400, 'PARAMETRO_NON_VALIDO');
     out[k] = v;
   }
   return out;
@@ -125,13 +125,17 @@ const scritturaConsentita = (percorso, metodo) => PERSONALI[percorso.replace(/\/
 
 // Codice d'errore 404 da mostrare come esempio, secondo il gruppo di percorsi; gli altri gruppi non ne hanno uno tipico.
 const ASSENTI = { archivio: 'STAGIONE_NON_DISPONIBILE', statistiche: 'STAGIONE_NON_DISPONIBILE', 'aggiornamenti-tecnici': 'SCUDERIA_NON_TROVATA', sessioni: 'SESSIONE_NON_TROVATA', piste: 'CIRCUITO_NON_TROVATO', piloti: 'PILOTA_NON_TROVATO', previsioni: 'PREVISIONE_NON_DISPONIBILE', sondaggio: 'SONDAGGIO_NON_DISPONIBILE', wrapped: 'WRAPPED_NON_DISPONIBILE' };
+const LINGUA = { name: 'lingua', in: 'query', schema: { type: 'string', enum: Object.keys(LINGUE_SUPPORTATE), default: 'it' } }, errore = (description, codice) => ({ description, content: { 'application/json': { schema: { $ref: '#/components/schemas/ErroreBreve' }, ...(codice ? { example: { errore: codice } } : {}) } } });
+const NON_VALIDI = errore('Parametri non validi', 'PARAMETRO_NON_VALIDO'), ERRORI = { 400: NON_VALIDI, 503: errore('Database non disponibile (SUPABASE_NON_DISPONIBILE) o tabelle della funzione assenti (FUNZIONE_NON_ATTIVA)', 'FUNZIONE_NON_ATTIVA') };
+const param = (k, r, dove) => ({ name: k, in: dove, ...(dove === 'path' || r.obbligatorio ? { required: true } : {}), ...(r.descrizione ? { description: r.descrizione } : {}), schema: r.tipo === 'intero' ? { type: 'integer', minimum: r.min, maximum: r.max } : r.valori ? { type: 'string', enum: r.valori } : { type: 'string', pattern: r.schema } });
+const json = (schema) => ({ content: { 'application/json': { schema } } }), id = (p) => `${p.replace(/:/g, '').replace(/[^A-Za-z]+(.)?/g, (_, c) => (c ? `_${c}` : '')).replace(/^_/, '')}_v2`;
+// Contratto di una voce di sola lettura; lo usano anche le API MotoGP.
+function descriviVoce({ percorso: p, titolo, parametri: regole = {}, campi }, { base = '', etichetta = 'Funzioni app', assenti = ASSENTI, tipo = null } = {}) {
+  const inPath = new Set([...p.matchAll(/:([A-Za-z]+)/g)].map((m) => m[1])), corpo = tipo ? { content: { [tipo]: { schema: { type: 'string' } } } } : json({ type: 'object', required: campi, properties: Object.fromEntries(campi.map((c) => [c, {}])) });
+  return { [`/api/v2${base}${p.replace(/:([A-Za-z]+)/g, '{$1}')}`]: { get: { operationId: id(base + p), tags: [etichetta], summary: titolo, parameters: [...Object.entries(regole).map(([k, r]) => param(k, r, inPath.has(k) ? 'path' : 'query')), LINGUA], responses: { 200: { description: titolo, ...corpo }, 304: { description: 'La copia indicata con If-None-Match è ancora valida' }, 404: errore('Dato non ancora disponibile o inesistente', assenti[p.split('/')[1]]), 429: { description: 'Oltre 1000 richieste in 15 minuti dallo stesso indirizzo' }, ...ERRORI } } } };
+}
 function contratto() {
-  const linguaP = { name: 'lingua', in: 'query', schema: { type: 'string', enum: Object.keys(LINGUE_SUPPORTATE), default: 'it' } }, errore = (description, codice) => ({ description, content: { 'application/json': { schema: { $ref: '#/components/schemas/ErroreBreve' }, ...(codice ? { example: { errore: codice } } : {}) } } }),
-    NON_VALIDI = errore('Parametri non validi', 'PARAMETRO_NON_VALIDO'), errori = { 400: NON_VALIDI, 503: errore('Database non disponibile (SUPABASE_NON_DISPONIBILE) o tabelle della funzione assenti (FUNZIONE_NON_ATTIVA)', 'FUNZIONE_NON_ATTIVA') }, paths = {};
-  const param = (k, r, dove) => ({ name: k, in: dove, ...(dove === 'path' || r.obbligatorio ? { required: true } : {}), ...(r.descrizione ? { description: r.descrizione } : {}), schema: r.tipo === 'intero' ? { type: 'integer', minimum: r.min, maximum: r.max } : r.valori ? { type: 'string', enum: r.valori } : { type: 'string', pattern: r.schema } });
-  const json = (schema) => ({ content: { 'application/json': { schema } } }), id = (p, m = '') => `${m}${p.replace(/:/g, '').replace(/[^A-Za-z]+(.)?/g, (_, c) => (c ? `_${c}` : '')).replace(/^_/, '')}_v2`;
-  for (const { percorso: p, titolo, parametri: regole = {}, campi } of VOCI) { const inPath = new Set([...p.matchAll(/:([A-Za-z]+)/g)].map((m) => m[1]));
-    paths[`/api/v2${p.replace(/:([A-Za-z]+)/g, '{$1}')}`] = { get: { operationId: id(p), tags: ['Funzioni app'], summary: titolo, parameters: [...Object.entries(regole).map(([k, r]) => param(k, r, inPath.has(k) ? 'path' : 'query')), linguaP], responses: { 200: { description: titolo, ...json({ type: 'object', required: campi, properties: Object.fromEntries(campi.map((c) => [c, {}])) }) }, 304: { description: 'La copia indicata con If-None-Match è ancora valida' }, 404: errore('Dato non ancora disponibile o inesistente', ASSENTI[p.split('/')[1]]), 429: { description: 'Oltre 1000 richieste in 15 minuti dallo stesso indirizzo' }, ...errori } } }; }
+  const linguaP = LINGUA, errori = ERRORI, paths = Object.assign({}, ...VOCI.map((v) => descriviVoce(v)));
   const partecipante = { name: 'X-Partecipante', in: 'header', required: true, description: 'UUID v4 casuale creato dall\'app sul dispositivo', schema: { type: 'string', format: 'uuid' } }, slug = { type: 'string', pattern: SLUG }, { ARGOMENTI } = require('../services/app/notifiche'), { slugNoti } = require('../services/app/iscritti'), { FASCE_RITIRI } = require('../i18n/app'), { DOMANDE } = require('../services/app/sondaggio');
   const risposta = ({ tipo, risposte: n }) => { const una = tipo === 'fascia' ? { type: 'string', enum: Object.keys(FASCE_RITIRI) } : slug; return n > 1 ? { type: 'array', items: una, minItems: n, maxItems: n, uniqueItems: true } : una; };
   const risposte = { type: 'object', minProperties: 1, additionalProperties: false, properties: Object.fromEntries(Object.entries(DOMANDE).map(([k, d]) => [k, risposta(d)])) }, ok = (d) => ({ description: d, ...json({ type: 'object' }) }), limite = { 429: errore('Oltre 30 scritture in 15 minuti dallo stesso indirizzo', 'TROPPE_RICHIESTE') };
@@ -143,4 +147,4 @@ function contratto() {
   paths['/api/v2/calendario.ics'] = { get: { operationId: 'calendario_ics_v2', tags: ['Funzioni app'], summary: 'Calendario da aggiungere al telefono', parameters: [param('sessioni', { valori: ['tutte', 'principali'] }, 'query'), linguaP], responses: { 200: { description: 'File iCalendar', content: { 'text/calendar': { schema: { type: 'string' } } } }, 400: NON_VALIDI } } };
   return paths;
 }
-module.exports = { creaRouterFunzioni, contratto, scritturaConsentita, percorsiPersonali: Object.keys(PERSONALI), percorsiFunzioni: [...VOCI.map((v) => v.percorso), '/calendario.ics', ...Object.keys(PERSONALI)], VOCI, svuotaCache: () => { cache.svuota(); } };
+module.exports = { creaRouterFunzioni, contratto, leggiParametri, rispondiErrore, descriviVoce, scritturaConsentita, percorsiPersonali: Object.keys(PERSONALI), percorsiFunzioni: [...VOCI.map((v) => v.percorso), '/calendario.ics', ...Object.keys(PERSONALI)], VOCI, svuotaCache: () => { cache.svuota(); } };

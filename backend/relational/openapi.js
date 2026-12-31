@@ -67,5 +67,5 @@ delete documento.components.schemas.GaraBreve.properties.stato.const;
 documento.components.schemas.GaraBreve.properties.stato.enum=['attuale'];
 for(const p of ['/api/v2/gare/{garaSlug}','/api/v2/gare/{garaSlug}/piloti/{pilotaSlug}/analisi','/api/v2/gare/{garaSlug}/scuderie/{scuderiaSlug}/analisi'])
   documento.paths[p].get.description='Disponibile esclusivamente il Gran Premio attuale; gli altri GP restituiscono 404. Valutazioni numeriche 0–100 o null.';
-Object.assign(documento.paths,require('./funzioniApp').contratto());
-documento.tags=[...(documento.tags || []),{name:'Funzioni app',description:'Calendario, piste, archivio, piloti, previsione automatica, sondaggio e servizi per l\'app.'}];
+Object.assign(documento.paths,require('./funzioniApp').contratto(),require('./funzioniMotogp').contratto());
+documento.tags=[...(documento.tags || []),{name:'Funzioni app',description:'Calendario, piste, archivio, piloti, previsione automatica, sondaggio e servizi per l\'app.'},{name:'MotoGP',description:'Classe regina dal 1949 e stagione in corso. Dati da Wikipedia (CC BY-SA 4.0), Wikidata (CC0), OpenStreetMap (ODbL 1.0) e Open-Meteo (CC BY 4.0). Servizio non affiliato a MotoGP o Dorna.'}];

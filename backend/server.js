@@ -42,6 +42,7 @@ async function avviaServer() {
       // Previsioni e risultati nuovi compaiono anche in home, schede e classifiche, che hanno una memoria propria.
       alCambio: () => { require('./relational/funzioniApp').svuotaCache(); require('./middleware/cacheApiV1').svuota(); },
     });
+    const fermaAutomazioneMotogp = require('./services/motogp/aggiorna').avviaAutomazioneMotogp({ alCambio: () => require('./relational/funzioniMotogp').svuotaCache() });
 
     server.on("error", (errore) => {
       console.error("Impossibile avviare il server:", errore.message);
@@ -61,6 +62,7 @@ async function avviaServer() {
       fermaAggiornamentoGp();
       fermaAggiornamentoQualifica();
       fermaAutomazioneApp();
+      fermaAutomazioneMotogp();
       console.log(`Arresto del server richiesto da ${segnale}`);
 
       const arrestoForzato = setTimeout(() => process.exit(1), 10000);

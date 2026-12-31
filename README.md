@@ -52,6 +52,14 @@ survey and widget data. During the weekend they update on their own, and every M
 next Grand Prix: see
 [the automation](docs/supabase/AUTOMAZIONE-GP.md). Routes and rules are in [`API.md`](API.md#api-v2).
 
+## MotoGP
+
+API v2 also covers the MotoGP premier class under `/api/v2/motogp`: results, standings and careers from 1949, tracks,
+statistics, the 2027 calendar and entries, weekend forecast and championship simulation. The data come from open sources,
+are compared with each other and carry the outcome of the check. Routes are in [`API.md`](API.md#motogp-in-api-v2);
+sources, rules and limits in [the method](docs/motogp/METODO.md), checks in
+[the verification report](docs/motogp/RAPPORTO-VERIFICA-2026-12-31.md). The website and the app do not show MotoGP yet.
+
 ## Languages and translations
 
 The frontend and API support six languages:
@@ -215,6 +223,8 @@ filters and normalises the data. Editorial content is original to the project
 and, when returned by the public API, may also be reused under the terms in
 `LICENSE.md`.
 
+MotoGP data are under CC BY-SA 4.0 and derive from Wikipedia, Wikidata, OpenStreetMap and Open-Meteo.
+
 See [`NOTICE.md`](NOTICE.md) and [`LICENSE.md`](LICENSE.md) for attribution,
 trademark information, and reuse terms.
 
@@ -324,6 +334,7 @@ compatibility and always returns `null`.
 - [Weekend and post-race automation](docs/supabase/AUTOMAZIONE-GP.md)
 - [Post-Grand-Prix update](post-gp.md)
 - [Weekend engine](docs/modello-piloti/MOTORE-WEEKEND.md)
+- [MotoGP: data, rules and forecast](docs/motogp/METODO.md)
 - [Editorial content](fix-frontend.md)
 - [Localisation](LOCALIZZAZIONE.md)
 

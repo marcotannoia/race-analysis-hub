@@ -1,0 +1,218 @@
+{
+ "versione": "motogp-calibrazione-v1",
+ "metodo": "Misure sulle gare 2014-2026 con previsioni fatte solo da gare precedenti.",
+ "gare": 244,
+ "penalita": {
+  "posizioniPerPosto": 0.249,
+  "casi": 24
+ },
+ "gara": {
+  "scalaGiovedi": 1,
+  "nonClassificati": 0.195
+ },
+ "deriva": {
+  "inizioStagione": 0.396,
+  "traGare": 0.162,
+  "perGara": 0.099,
+  "pilota": 0.494
+ },
+ "codaIntervallo": 0.03,
+ "pioggia": {
+  "gareBagnate": 13,
+  "accordoFraMeta": 0.44,
+  "freno": 5,
+  "piloti": {
+   "valentino-rossi": {
+    "posizioniGuadagnate": -1.2,
+    "gare": 6
+   },
+   "danilo-petrucci": {
+    "posizioniGuadagnate": 1.82,
+    "gare": 6
+   },
+   "andrea-dovizioso": {
+    "posizioniGuadagnate": 1.41,
+    "gare": 7
+   },
+   "jorge-lorenzo": {
+    "posizioniGuadagnate": -2.37,
+    "gare": 6
+   },
+   "dani-pedrosa": {
+    "posizioniGuadagnate": -1.2,
+    "gare": 7
+   },
+   "scott-redding": {
+    "posizioniGuadagnate": 1.09,
+    "gare": 7
+   },
+   "bradley-smith": {
+    "posizioniGuadagnate": 0.7,
+    "gare": 6
+   },
+   "andrea-iannone": {
+    "posizioniGuadagnate": -1.69,
+    "gare": 4
+   },
+   "aleix-espargaro": {
+    "posizioniGuadagnate": -1.49,
+    "gare": 8
+   },
+   "alvaro-bautista": {
+    "posizioniGuadagnate": -0.6,
+    "gare": 6
+   },
+   "maverick-vinales": {
+    "posizioniGuadagnate": -1.52,
+    "gare": 11
+   },
+   "hector-barbera": {
+    "posizioniGuadagnate": 1.25,
+    "gare": 5
+   },
+   "loris-baz": {
+    "posizioniGuadagnate": 0.62,
+    "gare": 4
+   },
+   "eugene-laverty": {
+    "posizioniGuadagnate": 0.92,
+    "gare": 4
+   },
+   "marc-marquez": {
+    "posizioniGuadagnate": -0.05,
+    "gare": 9
+   },
+   "cal-crutchlow": {
+    "posizioniGuadagnate": -0.11,
+    "gare": 7
+   },
+   "stefan-bradl": {
+    "posizioniGuadagnate": 1.03,
+    "gare": 5
+   },
+   "jack-miller": {
+    "posizioniGuadagnate": 2.44,
+    "gare": 7
+   },
+   "pol-espargaro": {
+    "posizioniGuadagnate": 0.14,
+    "gare": 8
+   },
+   "alex-rins": {
+    "posizioniGuadagnate": 1.08,
+    "gare": 5
+   },
+   "johann-zarco": {
+    "posizioniGuadagnate": 1.78,
+    "gare": 8
+   },
+   "takaaki-nakagami": {
+    "posizioniGuadagnate": 0.99,
+    "gare": 6
+   },
+   "alex-marquez": {
+    "posizioniGuadagnate": 1.51,
+    "gare": 4
+   },
+   "miguel-oliveira": {
+    "posizioniGuadagnate": 1.53,
+    "gare": 4
+   },
+   "fabio-quartararo": {
+    "posizioniGuadagnate": -1.66,
+    "gare": 5
+   },
+   "joan-mir": {
+    "posizioniGuadagnate": -1.49,
+    "gare": 4
+   },
+   "brad-binder": {
+    "posizioniGuadagnate": -0.98,
+    "gare": 4
+   },
+   "francesco-bagnaia": {
+    "posizioniGuadagnate": -2.89,
+    "gare": 6
+   },
+   "franco-morbidelli": {
+    "posizioniGuadagnate": -0.77,
+    "gare": 4
+   },
+   "enea-bastianini": {
+    "posizioniGuadagnate": -3.26,
+    "gare": 4
+   },
+   "luca-marini": {
+    "posizioniGuadagnate": -0.94,
+    "gare": 4
+   },
+   "raul-fernandez": {
+    "posizioniGuadagnate": 2.24,
+    "gare": 4
+   },
+   "fabio-di-giannantonio": {
+    "posizioniGuadagnate": 0.93,
+    "gare": 5
+   },
+   "marco-bezzecchi": {
+    "posizioniGuadagnate": -1.59,
+    "gare": 4
+   }
+  }
+ },
+ "verifiche": {
+  "parita": {
+   "giusti": 106,
+   "casi": 148
+  },
+  "tendenza": {
+   "giusti": 1230,
+   "casi": 2208
+  },
+  "tendenzaPercentuale": 56
+ },
+ "prove": {
+  "2014-22 giovedi": {
+   "gare": 161,
+   "accordo": 0.513,
+   "errore": 2.85,
+   "vincitore %": 36,
+   "podio su 3": 1.48
+  },
+  "2014-22 ordine di griglia": {
+   "gare": 161,
+   "accordo": 0.529,
+   "errore": 2.54,
+   "vincitore %": 37.9,
+   "podio su 3": 1.66
+  },
+  "2014-22 sabato": {
+   "gare": 161,
+   "accordo": 0.554,
+   "errore": 2.35,
+   "vincitore %": 37.9,
+   "podio su 3": 1.75
+  },
+  "2023-26 giovedi": {
+   "gare": 83,
+   "accordo": 0.475,
+   "errore": 2.8,
+   "vincitore %": 41,
+   "podio su 3": 1.66
+  },
+  "2023-26 ordine di griglia": {
+   "gare": 83,
+   "accordo": 0.512,
+   "errore": 2.53,
+   "vincitore %": 38.6,
+   "podio su 3": 1.63
+  },
+  "2023-26 sabato": {
+   "gare": 83,
+   "accordo": 0.543,
+   "errore": 2.2,
+   "vincitore %": 44.6,
+   "podio su 3": 1.87
+  }
+ }
+}
