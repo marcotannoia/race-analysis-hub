@@ -1,4 +1,5 @@
 const {getPool,usaPostgres}=require('../config/database');
+const {testoAggiornamentiFia}=require('../i18n/metodi');
 
 async function aggiornaAnalisiTecniche(garaSlug,documento,{pool,dryRun=false}={}){
  if((!usaPostgres() && !pool) || documento.scuderie?.length!==11)return;
@@ -16,10 +17,10 @@ async function aggiornaAnalisiTecniche(garaSlug,documento,{pool,dryRun=false}={}
     const info={fonte:'FIA',documentoUrl:documento.documentoUrl,sha256:documento.sha256,acquisitoIl:documento.acquisitoIl,
       stato:documento.ritirato?'ritirato':'pubblicato',nessunAggiornamento:voce.nessunAggiornamento,
       componenti:documento.ritirato?[]:voce.componenti,vantaggioMisurato:null};
-    const testo=documento.ritirato?'FIA: documento ritirato; aggiornamenti da verificare.':voce.nessunAggiornamento?'FIA: nessun nuovo componente dichiarato per questo GP.':`FIA: ${voce.componenti.join(', ')}. Vantaggio prestazionale non misurato.`;
-    const payload={...a.payload,aggiornamentiInArrivo:testo,aggiornamentiTecniciUfficiali:info,
+    const testo=lingua=>testoAggiornamentiFia({ritirato:documento.ritirato,nessunAggiornamento:voce.nessunAggiornamento,componenti:voce.componenti},lingua);
+    const payload={...a.payload,aggiornamentiInArrivo:testo('it'),aggiornamentiTecniciUfficiali:info,
       vantaggioAggiornamentiTecnici:null,statoAggiornamentiTecnici:documento.ritirato?'':voce.nessunAggiornamento?'nessunPacchetto':'confermato'};
-    for(const traduzione of Object.values(payload.traduzioni||{}))delete traduzione.aggiornamentiInArrivo;
+    if(payload.traduzioni)payload.traduzioni=Object.fromEntries(Object.entries(payload.traduzioni).map(([l,t])=>[l,{...t,aggiornamentiInArrivo:testo(l)}]));
     await client.query('update editorial.source_document set payload=$1::jsonb,imported_at=now() where collection_name=$2 and mongo_id=$3',[JSON.stringify(payload),a.collection_name,a.mongo_id]);
   }
   await client.query(`update editorial.driver_analysis a set technical_upgrade_advantage=null,

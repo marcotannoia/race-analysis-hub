@@ -297,7 +297,7 @@ const TESTI_PREVISIONI = Object.freeze({
       qualifica2026: "Qualifying 2026",
       andamentoScuderiaRecente: "Teamleistung in den letzten 3 Grands Prix",
       storicoPersonale: "Persönliche Streckenbilanz",
-      passoGaraRecente: "Trend der letzten 3 Grand Prix",
+      passoGaraRecente: "Trend der letzten 3 Grands Prix",
       gestioneGomme: "Reifenmanagement",
       affidabilitaERischi: "Zuverlässigkeit und Risiken",
       penalita: "Startplatzstrafe",

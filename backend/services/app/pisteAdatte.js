@@ -13,7 +13,7 @@ async function piste(slug, lingua) {
     .sort((x, y) => (x.tendenza === null) - (y.tendenza === null) || y.tendenza - x.tendenza || x.postoFraIPiloti - y.postoFraIPiloti); // le piste senza storico in fondo
   const forti = righe.filter((r) => r.tendenza > 0).slice(0, 5);
   return { pilota: a.pilota(id), anno: cal.stagione(), migliori: forti, peggiori: righe.filter((r) => r.tendenza !== null && r.tendenza < 0).slice(-5).reverse(), tutte: righe, accuratezzaPercentuale: affinita.ACCURATEZZA,
-    metodo: 'La tendenza confronta ogni gara con la media del pilota nella stessa stagione e scuderia: zero è neutro. È un indizio debole, non una previsione.',
+    metodo: require('../../i18n/metodi').metodo('pisteAdatte', lingua),
     guardaAnche: forti.map((r) => { const v = storico.filter((x) => x.circuitId === r.circuitoId).map((x) => x.posizione); return { circuitoId: r.circuitoId, gp: r.gp, migliorArrivo: v.length ? Math.min(...v) : null, simili: circuiti.simili(r.circuitoId, 3).map((x) => ({ ...x, gp: nomeGp(x.circuitoId, lingua) })) }; }).filter((x) => x.simili.length) };
 }
 module.exports = { scartiPiste, piste };

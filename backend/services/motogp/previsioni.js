@@ -1,5 +1,5 @@
 // Previsione del prossimo Gran Premio, scenari, campionato, scelte e calendario favorevole.
-const D = require('./dati'), cal = require('./calendario'), camp = require('./campionato'), stat = require('./statistiche'), schede = require('./piloti'), affinita = require('../app/affinita'), { ErroreApp } = require('../app/errore'), { arrotonda, media } = require('../app/calcoli'), { nomeGp } = require('../../i18n/motogp');
+const D = require('./dati'), cal = require('./calendario'), camp = require('./campionato'), stat = require('./statistiche'), schede = require('./piloti'), affinita = require('../app/affinita'), { ErroreApp } = require('../app/errore'), { arrotonda, media } = require('../app/calcoli'), { nomeGp } = require('../../i18n/motogp'), { metodo } = require('../../i18n/metodi');
 const C = require('../../data/motogp/calibrazione.json'), INIZIALE = require('../../data/motogp/previsione-iniziale.json');
 // La previsione salvata vale solo per il prossimo GP; prima della stagione risponde quella preparata con l'archivio.
 function corrente(c, adesso = Date.now()) {
@@ -25,7 +25,7 @@ function campionato(c, lingua) {
   const o = D.una(c, `campionato|${v.round}|${v.calcolataIl}`, () => camp.simula({ piloti: partenza, gare: restanti, costruttori, squadre, calibrazione: C, inizioStagione: !corse })), stima = (r, davanti, massimo) => ({ distaccoDalPrimo: davanti - r.puntiAttuali, puoAncoraVincere: r.puntiAttuali + massimo >= davanti }), top = (m) => Math.max(0, ...m.values()), uno = camp.inPalio(restanti), due = camp.inPalio(restanti, 2);
   return { anno: c.viva.anno, gareDisputate: disputate, gareRestanti: restanti.length, sprintRestanti: restanti.length, puntiDisponibili: { piloti: uno, costruttori: uno, squadre: due }, simulazioni: o.simulazioni,
     piloti: o.piloti.map(({ pilota, casa, squadra, ...r }) => ({ pilota: c.pilota(pilota), costruttore: c.casa(casa), squadra: nomi.get(squadra) ?? null, ...r, ...stima(r, top(punti), uno) })), costruttori: o.costruttori.map(({ casa, ...r }) => ({ costruttore: c.casa(casa), ...r, ...stima(r, top(costruttori), uno) })), squadre: o.squadre.map(({ squadra, ...r }) => ({ squadra: nomi.get(squadra) ?? null, ...r, ...stima(r, top(squadre), due) })),
-    metodo: 'Ogni sprint e ogni gara restante è simulata dalla forza prevista per il prossimo GP. Il regolamento 2027 cambia moto e gomme: a inizio stagione le stime sono molto incerte.' };
+    metodo: metodo('campionatoMoto', lingua) };
 }
 // Gare recenti di ogni pilota: arrivi, cadute e scarto dalla previsione del giovedì.
 function numeri(c) {
@@ -44,6 +44,6 @@ function favorevole(c, { gare = 5, pilota = null, squadra = null } = {}, lingua)
   const prossime = cal.daCorrere(c).slice(0, gare), t = schede.tendenze(c), nota = (v) => { const x = v.filter((y) => y !== null); return x.length ? arrotonda(media(x), 2) : null; }, ordine = (x, y) => (x.indiceFavore === null) - (y.indiceFavore === null) || y.indiceFavore - x.indiceFavore;
   const righe = c.viva.iscritti.map((x) => { const d = prossime.map((g) => { const v = affinita.valore(t.get(x.p) ?? [], g.circuito); return { round: g.round, circuitoId: g.circuito, gp: nomeGp(g.nome, lingua), tendenza: v.valore, sessioniOsservate: v.sessioni }; }); return { pilota: c.pilota(x.p), squadra: ufficiale(x), indiceFavore: nota(d.map((y) => y.tendenza)), gareConDati: d.filter((y) => y.tendenza !== null).length, gare: d }; }).sort(ordine);
   const team = [...Map.groupBy(righe.filter((r) => r.squadra), (r) => r.squadra.slug).values()].map((v) => ({ squadra: v[0].squadra, indiceFavore: nota(v.map((r) => r.indiceFavore)), pilotiConDati: v.filter((r) => r.indiceFavore !== null).length })).sort(ordine);
-  return { anno: c.viva.anno, prossimeGare: prossime.map((g) => ({ round: g.round, circuitoId: g.circuito, gp: nomeGp(g.nome, lingua) })), piloti: righe.filter((r) => (!pilota || r.pilota.slug === pilota) && (!squadra || r.squadra?.slug === squadra)), squadre: team.filter((r) => !squadra || r.squadra.slug === squadra), accuratezzaPercentuale: C.verifiche.tendenzaPercentuale, metodo: 'Quanto il pilota ha reso su quelle piste rispetto alla sua media della stessa stagione e con la stessa moto. Zero è neutro. È un indizio debole, non una previsione.' };
+  return { anno: c.viva.anno, prossimeGare: prossime.map((g) => ({ round: g.round, circuitoId: g.circuito, gp: nomeGp(g.nome, lingua) })), piloti: righe.filter((r) => (!pilota || r.pilota.slug === pilota) && (!squadra || r.squadra?.slug === squadra)), squadre: team.filter((r) => !squadra || r.squadra.slug === squadra), accuratezzaPercentuale: C.verifiche.tendenzaPercentuale, metodo: metodo('favorevoleMoto', lingua) };
 }
 module.exports = { corrente, weekend, simulatore, campionato, consigli, favorevole };

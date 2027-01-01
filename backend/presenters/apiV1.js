@@ -8,6 +8,7 @@ const {
   traduzioneDocumento,
   valoreLocalizzato,
 } = require("../i18n/lingue");
+const { metodo } = require("../i18n/metodi");
 const {
   localizzaEtichettaGara,
   localizzaModificheF1db,
@@ -162,6 +163,13 @@ function serializzaTestiAnnuali(contenuti) {
     .join("\n");
 }
 
+// Il metodo è salvato in italiano insieme al valore: si traduce solo quando si risponde.
+function presentaAffidabilitaNumerica(analisi, lingua) {
+  const valore = analisi.overallSemantici?.stagioneCorrente?.affidabilita;
+  if (!valore) return null;
+  return valore.metodo ? { ...valore, metodo: metodo("affidabilitaMeccanica", lingua) } : valore;
+}
+
 function presentaAnalisiBase(analisi, lingua = "it") {
   if (!analisi) return null;
 
@@ -195,7 +203,7 @@ function presentaAnalisiBase(analisi, lingua = "it") {
   const gestioneGommePerAnno = normalizzaTestiAnnuali(contenuti.gomme);
 
   return {
-    affidabilitaNumerica: analisi.overallSemantici?.stagioneCorrente?.affidabilita || null,
+    affidabilitaNumerica: presentaAffidabilitaNumerica(analisi, lingua),
     valutazioni: valutazioniNumeriche(analisi),
     valutazioniPerAnno: valutazioniPerAnno(analisi),
     gara: presentaGaraBreve(analisi.gara, lingua),
@@ -209,7 +217,7 @@ function presentaAnalisiBase(analisi, lingua = "it") {
       affidabilita: contenuti.affidabilita || "",
     },
     overall: overallCompleti(analisi, presentaOverallVerificato),
-    ...creaRecapNumerici(overallCompleti(analisi, presentaOverallVerificato)),
+    ...creaRecapNumerici(overallCompleti(analisi, presentaOverallVerificato), lingua),
     datiPerAnno: {
       risultatiGara: risultatiGaraPerAnno,
       spiegazioneRisultatiPassati: notaBenePerAnno,

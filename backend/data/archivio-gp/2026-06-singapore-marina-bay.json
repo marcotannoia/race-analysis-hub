@@ -12,7 +12,7 @@
       "posizioneQualifica": "Q4",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P3; Qualifica Q4; Griglia effettiva 4; 62 giri. Sprint: P4.",
       "passoGara": "marina-bay (2026, 17): ANT: Delta mediano -0,971% rispetto ai giri confrontabili degli altri piloti: 24 giri, indice relativo 72,2/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ANT: SOFT, giri 1–23, 23 giri di stint, età iniziale 3. ANT: MEDIUM, giri 24–39, 16 giri di stint, età iniziale 0. ANT: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,002% per giro su 1 stint confrontabili; indice descrittivo 62,5/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ANT: SOFT, giri 1–23, 23 giri di stint, età iniziale 3. ANT: MEDIUM, giri 24–39, 16 giri di stint, età iniziale 0. ANT: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,002% per giro su 1 stint confrontabile; indice descrittivo 62,5/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "mercedes",
@@ -24,37 +24,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P3; Qualifica Q4; Griglia effettiva 4; 62 giri. Sprint: P4.",
           "passoGara": "marina-bay (2026, 17): ANT: Delta mediano -0,971% rispetto ai giri confrontabili degli altri piloti: 24 giri, indice relativo 72,2/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: ANT: SOFT, giri 1–23, 23 giri di stint, età iniziale 3. ANT: MEDIUM, giri 24–39, 16 giri di stint, età iniziale 0. ANT: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,002% per giro su 1 stint confrontabili; indice descrittivo 62,5/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: ANT: SOFT, giri 1–23, 23 giri di stint, età iniziale 3. ANT: MEDIUM, giri 24–39, 16 giri di stint, età iniziale 0. ANT: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,002% per giro su 1 stint confrontabile; indice descrittivo 62,5/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P3; Qualifying Q4; Actual grid 4; 62 laps. Sprint: P4.",
           "passoGara": "marina-bay (2026, 17): ANT: Median delta -0.971% against comparable laps by other drivers: 24 laps, relative index 72.2/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: ANT: SOFT, laps 1–23, 23 stint laps, initial tyre age 3. ANT: MEDIUM, laps 24–39, 16 stint laps, initial tyre age 0. ANT: SOFT, laps 40–62, 23 stint laps, initial tyre age 3. Relative timing drift 0.002% per lap across 1 comparable stints; descriptive index 62.5/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: ANT: SOFT, laps 1–23, 23 stint laps, initial tyre age 3. ANT: MEDIUM, laps 24–39, 16 stint laps, initial tyre age 0. ANT: SOFT, laps 40–62, 23 stint laps, initial tyre age 3. Relative timing drift 0.002% per lap across 1 comparable stint; descriptive index 62.5/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P3; Qualification Q4; Grille effective 4; 62 tours. Sprint: P4.",
-          "passoGara": "marina-bay (2026, 17): ANT: Écart médian -0,971% aux tours comparables des autres pilotes : 24 tours, indice relatif 72,2/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : ANT : SOFT, tours 1–23, 23 tours de relais, âge initial 3. ANT : MEDIUM, tours 24–39, 16 tours de relais, âge initial 0. ANT : SOFT, tours 40–62, 23 tours de relais, âge initial 3. Dérive chronométrique relative 0,002% par tour sur 1 relais comparables; indice descriptif 62,5/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P3 ; Qualification Q4 ; Grille effective 4 ; 62 tours. Sprint: P4.",
+          "passoGara": "marina-bay (2026, 17): ANT: Écart médian -0,971 % aux tours comparables des autres pilotes : 24 tours, indice relatif 72,2/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : ANT : SOFT, tours 1–23, 23 tours de relais, âge initial 3. ANT : MEDIUM, tours 24–39, 16 tours de relais, âge initial 0. ANT : SOFT, tours 40–62, 23 tours de relais, âge initial 3. Dérive chronométrique relative 0,002 % par tour sur 1 relais comparable ; indice descriptif 62,5/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P3; Qualificação Q4; Grelha efetiva 4; 62 voltas. Sprint: P4.",
           "passoGara": "marina-bay (2026, 17): ANT: Diferença mediana -0,971% face a voltas comparáveis dos outros pilotos: 24 voltas, índice relativo 72,2/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: ANT: SOFT, voltas 1–23, 23 voltas de stint, idade inicial 3. ANT: MEDIUM, voltas 24–39, 16 voltas de stint, idade inicial 0. ANT: SOFT, voltas 40–62, 23 voltas de stint, idade inicial 3. Deriva cronométrica relativa 0,002% por volta em 1 stints comparáveis; índice descritivo 62,5/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: ANT: SOFT, voltas 1–23, 23 voltas de stint, idade inicial 3. ANT: MEDIUM, voltas 24–39, 16 voltas de stint, idade inicial 0. ANT: SOFT, voltas 40–62, 23 voltas de stint, idade inicial 3. Deriva cronométrica relativa 0,002% por volta em 1 stint comparável; índice descritivo 62,5/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P3; Clasificación Q4; Parrilla efectiva 4; 62 vueltas. Sprint: P4.",
           "passoGara": "marina-bay (2026, 17): ANT: Diferencia mediana -0,971% frente a vueltas comparables de otros pilotos: 24 vueltas, índice relativo 72,2/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: ANT: SOFT, vueltas 1–23, 23 vueltas de tanda, edad inicial 3. ANT: MEDIUM, vueltas 24–39, 16 vueltas de tanda, edad inicial 0. ANT: SOFT, vueltas 40–62, 23 vueltas de tanda, edad inicial 3. Deriva cronométrica relativa 0,002% por vuelta en 1 tandas comparables; índice descriptivo 62,5/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: ANT: SOFT, vueltas 1–23, 23 vueltas de tanda, edad inicial 3. ANT: MEDIUM, vueltas 24–39, 16 vueltas de tanda, edad inicial 0. ANT: SOFT, vueltas 40–62, 23 vueltas de tanda, edad inicial 3. Deriva cronométrica relativa 0,002% por vuelta en 1 tanda comparable; índice descriptivo 62,5/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P3; Qualifying Q4; Tatsächliche Startaufstellung 4; 62 Runden. Sprint: P4.",
           "passoGara": "marina-bay (2026, 17): ANT: Median der Abweichung -0,971% zu vergleichbaren Runden anderer Fahrer: 24 Runden, relativer Index 72,2/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: ANT: SOFT, Runden 1–23, 23 Stint-Runden, anfängliches Reifenalter 3. ANT: MEDIUM, Runden 24–39, 16 Stint-Runden, anfängliches Reifenalter 0. ANT: SOFT, Runden 40–62, 23 Stint-Runden, anfängliches Reifenalter 3. Relative Zeitentwicklung 0,002% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 62,5/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: ANT: SOFT, Runden 1–23, 23 Stint-Runden, anfängliches Reifenalter 3. ANT: MEDIUM, Runden 24–39, 16 Stint-Runden, anfängliches Reifenalter 0. ANT: SOFT, Runden 40–62, 23 Stint-Runden, anfängliches Reifenalter 3. Relative Zeitentwicklung 0,002% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 62,5/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -65,7 +65,7 @@
       "posizioneQualifica": "Q6",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P9; Qualifica Q6; Griglia effettiva 19; 62 giri. Sprint: DNF. Penalità FIA definitiva di 60 posizioni (40 + 20) per componenti power unit, applicata a Singapore: partenza dal fondo della griglia.",
       "passoGara": "marina-bay (2026, 17): RUS: Delta mediano -1,181% rispetto ai giri confrontabili degli altri piloti: 13 giri, indice relativo 83,3/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: RUS: MEDIUM, giri 1–39, 39 giri di stint, età iniziale 0. RUS: SOFT, giri 40–62, 23 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,024% per giro su 1 stint confrontabili; indice descrittivo 50/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: RUS: MEDIUM, giri 1–39, 39 giri di stint, età iniziale 0. RUS: SOFT, giri 40–62, 23 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,024% per giro su 1 stint confrontabile; indice descrittivo 50/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "mercedes",
@@ -77,37 +77,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P9; Qualifica Q6; Griglia effettiva 19; 62 giri. Sprint: DNF. Penalità FIA definitiva di 60 posizioni (40 + 20) per componenti power unit, applicata a Singapore: partenza dal fondo della griglia.",
           "passoGara": "marina-bay (2026, 17): RUS: Delta mediano -1,181% rispetto ai giri confrontabili degli altri piloti: 13 giri, indice relativo 83,3/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: RUS: MEDIUM, giri 1–39, 39 giri di stint, età iniziale 0. RUS: SOFT, giri 40–62, 23 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,024% per giro su 1 stint confrontabili; indice descrittivo 50/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: RUS: MEDIUM, giri 1–39, 39 giri di stint, età iniziale 0. RUS: SOFT, giri 40–62, 23 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,024% per giro su 1 stint confrontabile; indice descrittivo 50/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P9; Qualifying Q6; Actual grid 19; 62 laps. Sprint: DNF. Final FIA grid penalty of 60 places (40 + 20) for power unit components, served in Singapore: back-of-grid start.",
           "passoGara": "marina-bay (2026, 17): RUS: Median delta -1.181% against comparable laps by other drivers: 13 laps, relative index 83.3/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: RUS: MEDIUM, laps 1–39, 39 stint laps, initial tyre age 0. RUS: SOFT, laps 40–62, 23 stint laps, initial tyre age 0. Relative timing drift 0.024% per lap across 1 comparable stints; descriptive index 50/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: RUS: MEDIUM, laps 1–39, 39 stint laps, initial tyre age 0. RUS: SOFT, laps 40–62, 23 stint laps, initial tyre age 0. Relative timing drift 0.024% per lap across 1 comparable stint; descriptive index 50/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P9; Qualification Q6; Grille effective 19; 62 tours. Sprint: DNF. Pénalité FIA définitive de 60 places (40 + 20) pour des composants du groupe motopropulseur, purgée à Singapour : départ du fond de grille.",
-          "passoGara": "marina-bay (2026, 17): RUS: Écart médian -1,181% aux tours comparables des autres pilotes : 13 tours, indice relatif 83,3/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : RUS : MEDIUM, tours 1–39, 39 tours de relais, âge initial 0. RUS : SOFT, tours 40–62, 23 tours de relais, âge initial 0. Dérive chronométrique relative 0,024% par tour sur 1 relais comparables; indice descriptif 50/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P9 ; Qualification Q6 ; Grille effective 19 ; 62 tours. Sprint: DNF. Pénalité FIA définitive de 60 places (40 + 20) pour des composants du groupe motopropulseur, purgée à Singapour : départ du fond de grille.",
+          "passoGara": "marina-bay (2026, 17): RUS: Écart médian -1,181 % aux tours comparables des autres pilotes : 13 tours, indice relatif 83,3/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : RUS : MEDIUM, tours 1–39, 39 tours de relais, âge initial 0. RUS : SOFT, tours 40–62, 23 tours de relais, âge initial 0. Dérive chronométrique relative 0,024 % par tour sur 1 relais comparable ; indice descriptif 50/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P9; Qualificação Q6; Grelha efetiva 19; 62 voltas. Sprint: DNF. Penalização FIA definitiva de 60 lugares (40 + 20) por componentes da unidade de potência, cumprida em Singapura: partida do fundo da grelha.",
           "passoGara": "marina-bay (2026, 17): RUS: Diferença mediana -1,181% face a voltas comparáveis dos outros pilotos: 13 voltas, índice relativo 83,3/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: RUS: MEDIUM, voltas 1–39, 39 voltas de stint, idade inicial 0. RUS: SOFT, voltas 40–62, 23 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,024% por volta em 1 stints comparáveis; índice descritivo 50/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: RUS: MEDIUM, voltas 1–39, 39 voltas de stint, idade inicial 0. RUS: SOFT, voltas 40–62, 23 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,024% por volta em 1 stint comparável; índice descritivo 50/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P9; Clasificación Q6; Parrilla efectiva 19; 62 vueltas. Sprint: DNF. Sanción FIA definitiva de 60 posiciones (40 + 20) por componentes de la unidad de potencia, cumplida en Singapur: salida desde el fondo de la parrilla.",
           "passoGara": "marina-bay (2026, 17): RUS: Diferencia mediana -1,181% frente a vueltas comparables de otros pilotos: 13 vueltas, índice relativo 83,3/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: RUS: MEDIUM, vueltas 1–39, 39 vueltas de tanda, edad inicial 0. RUS: SOFT, vueltas 40–62, 23 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,024% por vuelta en 1 tandas comparables; índice descriptivo 50/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: RUS: MEDIUM, vueltas 1–39, 39 vueltas de tanda, edad inicial 0. RUS: SOFT, vueltas 40–62, 23 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,024% por vuelta en 1 tanda comparable; índice descriptivo 50/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P9; Qualifying Q6; Tatsächliche Startaufstellung 19; 62 Runden. Sprint: DNF. Endgültige FIA-Strafe von 60 Startplätzen (40 + 20) für Antriebskomponenten, in Singapur verbüßt: Start vom Ende der Startaufstellung.",
           "passoGara": "marina-bay (2026, 17): RUS: Median der Abweichung -1,181% zu vergleichbaren Runden anderer Fahrer: 13 Runden, relativer Index 83,3/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: RUS: MEDIUM, Runden 1–39, 39 Stint-Runden, anfängliches Reifenalter 0. RUS: SOFT, Runden 40–62, 23 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,024% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 50/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: RUS: MEDIUM, Runden 1–39, 39 Stint-Runden, anfängliches Reifenalter 0. RUS: SOFT, Runden 40–62, 23 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,024% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 50/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -118,7 +118,7 @@
       "posizioneQualifica": "Q3",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P6; Qualifica Q3; Griglia effettiva 3; 62 giri. Sprint: P2.",
       "passoGara": "marina-bay (2026, 17): HAM: Delta mediano -2,45% rispetto ai giri confrontabili degli altri piloti: 11 giri, indice relativo 100/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HAM: MEDIUM, giri 1–18, 18 giri di stint, età iniziale 0. HAM: SOFT, giri 19–62, 44 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,132% per giro su 1 stint confrontabili; indice descrittivo 0/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HAM: MEDIUM, giri 1–18, 18 giri di stint, età iniziale 0. HAM: SOFT, giri 19–62, 44 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,132% per giro su 1 stint confrontabile; indice descrittivo 0/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "non_fatale",
       "scuderiaSlug": "ferrari",
@@ -130,37 +130,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P6; Qualifica Q3; Griglia effettiva 3; 62 giri. Sprint: P2.",
           "passoGara": "marina-bay (2026, 17): HAM: Delta mediano -2,45% rispetto ai giri confrontabili degli altri piloti: 11 giri, indice relativo 100/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: HAM: MEDIUM, giri 1–18, 18 giri di stint, età iniziale 0. HAM: SOFT, giri 19–62, 44 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,132% per giro su 1 stint confrontabili; indice descrittivo 0/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: HAM: MEDIUM, giri 1–18, 18 giri di stint, età iniziale 0. HAM: SOFT, giri 19–62, 44 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,132% per giro su 1 stint confrontabile; indice descrittivo 0/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P6; Qualifying Q3; Actual grid 3; 62 laps. Sprint: P2.",
           "passoGara": "marina-bay (2026, 17): HAM: Median delta -2.45% against comparable laps by other drivers: 11 laps, relative index 100/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: HAM: MEDIUM, laps 1–18, 18 stint laps, initial tyre age 0. HAM: SOFT, laps 19–62, 44 stint laps, initial tyre age 3. Relative timing drift 0.132% per lap across 1 comparable stints; descriptive index 0/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: HAM: MEDIUM, laps 1–18, 18 stint laps, initial tyre age 0. HAM: SOFT, laps 19–62, 44 stint laps, initial tyre age 3. Relative timing drift 0.132% per lap across 1 comparable stint; descriptive index 0/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P6; Qualification Q3; Grille effective 3; 62 tours. Sprint: P2.",
-          "passoGara": "marina-bay (2026, 17): HAM: Écart médian -2,45% aux tours comparables des autres pilotes : 11 tours, indice relatif 100/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : HAM : MEDIUM, tours 1–18, 18 tours de relais, âge initial 0. HAM : SOFT, tours 19–62, 44 tours de relais, âge initial 3. Dérive chronométrique relative 0,132% par tour sur 1 relais comparables; indice descriptif 0/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P6 ; Qualification Q3 ; Grille effective 3 ; 62 tours. Sprint: P2.",
+          "passoGara": "marina-bay (2026, 17): HAM: Écart médian -2,45 % aux tours comparables des autres pilotes : 11 tours, indice relatif 100/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : HAM : MEDIUM, tours 1–18, 18 tours de relais, âge initial 0. HAM : SOFT, tours 19–62, 44 tours de relais, âge initial 3. Dérive chronométrique relative 0,132 % par tour sur 1 relais comparable ; indice descriptif 0/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P6; Qualificação Q3; Grelha efetiva 3; 62 voltas. Sprint: P2.",
           "passoGara": "marina-bay (2026, 17): HAM: Diferença mediana -2,45% face a voltas comparáveis dos outros pilotos: 11 voltas, índice relativo 100/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: HAM: MEDIUM, voltas 1–18, 18 voltas de stint, idade inicial 0. HAM: SOFT, voltas 19–62, 44 voltas de stint, idade inicial 3. Deriva cronométrica relativa 0,132% por volta em 1 stints comparáveis; índice descritivo 0/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: HAM: MEDIUM, voltas 1–18, 18 voltas de stint, idade inicial 0. HAM: SOFT, voltas 19–62, 44 voltas de stint, idade inicial 3. Deriva cronométrica relativa 0,132% por volta em 1 stint comparável; índice descritivo 0/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P6; Clasificación Q3; Parrilla efectiva 3; 62 vueltas. Sprint: P2.",
           "passoGara": "marina-bay (2026, 17): HAM: Diferencia mediana -2,45% frente a vueltas comparables de otros pilotos: 11 vueltas, índice relativo 100/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: HAM: MEDIUM, vueltas 1–18, 18 vueltas de tanda, edad inicial 0. HAM: SOFT, vueltas 19–62, 44 vueltas de tanda, edad inicial 3. Deriva cronométrica relativa 0,132% por vuelta en 1 tandas comparables; índice descriptivo 0/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: HAM: MEDIUM, vueltas 1–18, 18 vueltas de tanda, edad inicial 0. HAM: SOFT, vueltas 19–62, 44 vueltas de tanda, edad inicial 3. Deriva cronométrica relativa 0,132% por vuelta en 1 tanda comparable; índice descriptivo 0/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P6; Qualifying Q3; Tatsächliche Startaufstellung 3; 62 Runden. Sprint: P2.",
           "passoGara": "marina-bay (2026, 17): HAM: Median der Abweichung -2,45% zu vergleichbaren Runden anderer Fahrer: 11 Runden, relativer Index 100/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: HAM: MEDIUM, Runden 1–18, 18 Stint-Runden, anfängliches Reifenalter 0. HAM: SOFT, Runden 19–62, 44 Stint-Runden, anfängliches Reifenalter 3. Relative Zeitentwicklung 0,132% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 0/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: HAM: MEDIUM, Runden 1–18, 18 Stint-Runden, anfängliches Reifenalter 0. HAM: SOFT, Runden 19–62, 44 Stint-Runden, anfängliches Reifenalter 3. Relative Zeitentwicklung 0,132% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 0/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -193,9 +193,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P2; Qualification Q2; Grille effective 2; 62 tours. Sprint: P3.",
-          "passoGara": "marina-bay (2026, 17): LEC: Écart médian -1,212% aux tours comparables des autres pilotes : 34 tours, indice relatif 94,4/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : LEC : SOFT, tours 1–24, 24 tours de relais, âge initial 3. LEC : MEDIUM, tours 25–39, 15 tours de relais, âge initial 0. LEC : SOFT, tours 40–62, 23 tours de relais, âge initial 3. Dérive chronométrique relative 0,08% par tour sur 2 relais comparables; indice descriptif 6,2/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P2 ; Qualification Q2 ; Grille effective 2 ; 62 tours. Sprint: P3.",
+          "passoGara": "marina-bay (2026, 17): LEC: Écart médian -1,212 % aux tours comparables des autres pilotes : 34 tours, indice relatif 94,4/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : LEC : SOFT, tours 1–24, 24 tours de relais, âge initial 3. LEC : MEDIUM, tours 25–39, 15 tours de relais, âge initial 0. LEC : SOFT, tours 40–62, 23 tours de relais, âge initial 3. Dérive chronométrique relative 0,08 % par tour sur 2 relais comparables ; indice descriptif 6,2/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -224,7 +224,7 @@
       "posizioneQualifica": "Q5",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P4; Qualifica Q5; Griglia effettiva 5; 62 giri. Sprint: P8.",
       "passoGara": "marina-bay (2026, 17): NOR: Delta mediano -1,204% rispetto ai giri confrontabili degli altri piloti: 29 giri, indice relativo 88,9/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: NOR: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. NOR: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,019% per giro su 1 stint confrontabili; indice descrittivo 81,2/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: NOR: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. NOR: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,019% per giro su 1 stint confrontabile; indice descrittivo 81,2/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "mclaren",
@@ -236,37 +236,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P4; Qualifica Q5; Griglia effettiva 5; 62 giri. Sprint: P8.",
           "passoGara": "marina-bay (2026, 17): NOR: Delta mediano -1,204% rispetto ai giri confrontabili degli altri piloti: 29 giri, indice relativo 88,9/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: NOR: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. NOR: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,019% per giro su 1 stint confrontabili; indice descrittivo 81,2/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: NOR: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. NOR: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,019% per giro su 1 stint confrontabile; indice descrittivo 81,2/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P4; Qualifying Q5; Actual grid 5; 62 laps. Sprint: P8.",
           "passoGara": "marina-bay (2026, 17): NOR: Median delta -1.204% against comparable laps by other drivers: 29 laps, relative index 88.9/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: NOR: SOFT, laps 1–32, 32 stint laps, initial tyre age 0. NOR: MEDIUM, laps 33–62, 30 stint laps, initial tyre age 0. Relative timing drift -0.019% per lap across 1 comparable stints; descriptive index 81.2/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: NOR: SOFT, laps 1–32, 32 stint laps, initial tyre age 0. NOR: MEDIUM, laps 33–62, 30 stint laps, initial tyre age 0. Relative timing drift -0.019% per lap across 1 comparable stint; descriptive index 81.2/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P4; Qualification Q5; Grille effective 5; 62 tours. Sprint: P8.",
-          "passoGara": "marina-bay (2026, 17): NOR: Écart médian -1,204% aux tours comparables des autres pilotes : 29 tours, indice relatif 88,9/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : NOR : SOFT, tours 1–32, 32 tours de relais, âge initial 0. NOR : MEDIUM, tours 33–62, 30 tours de relais, âge initial 0. Dérive chronométrique relative -0,019% par tour sur 1 relais comparables; indice descriptif 81,2/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P4 ; Qualification Q5 ; Grille effective 5 ; 62 tours. Sprint: P8.",
+          "passoGara": "marina-bay (2026, 17): NOR: Écart médian -1,204 % aux tours comparables des autres pilotes : 29 tours, indice relatif 88,9/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : NOR : SOFT, tours 1–32, 32 tours de relais, âge initial 0. NOR : MEDIUM, tours 33–62, 30 tours de relais, âge initial 0. Dérive chronométrique relative -0,019 % par tour sur 1 relais comparable ; indice descriptif 81,2/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P4; Qualificação Q5; Grelha efetiva 5; 62 voltas. Sprint: P8.",
           "passoGara": "marina-bay (2026, 17): NOR: Diferença mediana -1,204% face a voltas comparáveis dos outros pilotos: 29 voltas, índice relativo 88,9/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: NOR: SOFT, voltas 1–32, 32 voltas de stint, idade inicial 0. NOR: MEDIUM, voltas 33–62, 30 voltas de stint, idade inicial 0. Deriva cronométrica relativa -0,019% por volta em 1 stints comparáveis; índice descritivo 81,2/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: NOR: SOFT, voltas 1–32, 32 voltas de stint, idade inicial 0. NOR: MEDIUM, voltas 33–62, 30 voltas de stint, idade inicial 0. Deriva cronométrica relativa -0,019% por volta em 1 stint comparável; índice descritivo 81,2/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P4; Clasificación Q5; Parrilla efectiva 5; 62 vueltas. Sprint: P8.",
           "passoGara": "marina-bay (2026, 17): NOR: Diferencia mediana -1,204% frente a vueltas comparables de otros pilotos: 29 vueltas, índice relativo 88,9/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: NOR: SOFT, vueltas 1–32, 32 vueltas de tanda, edad inicial 0. NOR: MEDIUM, vueltas 33–62, 30 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa -0,019% por vuelta en 1 tandas comparables; índice descriptivo 81,2/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: NOR: SOFT, vueltas 1–32, 32 vueltas de tanda, edad inicial 0. NOR: MEDIUM, vueltas 33–62, 30 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa -0,019% por vuelta en 1 tanda comparable; índice descriptivo 81,2/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P4; Qualifying Q5; Tatsächliche Startaufstellung 5; 62 Runden. Sprint: P8.",
           "passoGara": "marina-bay (2026, 17): NOR: Median der Abweichung -1,204% zu vergleichbaren Runden anderer Fahrer: 29 Runden, relativer Index 88,9/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: NOR: SOFT, Runden 1–32, 32 Stint-Runden, anfängliches Reifenalter 0. NOR: MEDIUM, Runden 33–62, 30 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung -0,019% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 81,2/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: NOR: SOFT, Runden 1–32, 32 Stint-Runden, anfängliches Reifenalter 0. NOR: MEDIUM, Runden 33–62, 30 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung -0,019% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 81,2/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -294,25 +294,25 @@
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P1; Qualifying Q1; Actual grid 1; 62 laps. Sprint: P1.",
-          "passoGara": "marina-bay (2026, 17): VER: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "passoGara": "marina-bay (2026, 17): VER: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "marina-bay (2026, 17): Observed sequence: VER: SOFT, laps 1–32, 32 stint laps, initial tyre age 0. VER: MEDIUM, laps 33–62, 30 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P1; Qualification Q1; Grille effective 1; 62 tours. Sprint: P1.",
-          "passoGara": "marina-bay (2026, 17): VER: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : VER : SOFT, tours 1–32, 32 tours de relais, âge initial 0. VER : MEDIUM, tours 33–62, 30 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P1 ; Qualification Q1 ; Grille effective 1 ; 62 tours. Sprint: P1.",
+          "passoGara": "marina-bay (2026, 17): VER: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : VER : SOFT, tours 1–32, 32 tours de relais, âge initial 0. VER : MEDIUM, tours 33–62, 30 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P1; Qualificação Q1; Grelha efetiva 1; 62 voltas. Sprint: P1.",
-          "passoGara": "marina-bay (2026, 17): VER: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "marina-bay (2026, 17): VER: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "marina-bay (2026, 17): Sequência observada: VER: SOFT, voltas 1–32, 32 voltas de stint, idade inicial 0. VER: MEDIUM, voltas 33–62, 30 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P1; Clasificación Q1; Parrilla efectiva 1; 62 vueltas. Sprint: P1.",
-          "passoGara": "marina-bay (2026, 17): VER: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "passoGara": "marina-bay (2026, 17): VER: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "marina-bay (2026, 17): Secuencia observada: VER: SOFT, vueltas 1–32, 32 vueltas de tanda, edad inicial 0. VER: MEDIUM, vueltas 33–62, 30 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
@@ -352,9 +352,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P5; Qualification Q7; Grille effective 6; 62 tours. Sprint: P14.",
-          "passoGara": "marina-bay (2026, 17): PIA: Écart médian -1,158% aux tours comparables des autres pilotes : 33 tours, indice relatif 77,8/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : PIA : SOFT, tours 1–33, 33 tours de relais, âge initial 0. PIA : MEDIUM, tours 34–41, 8 tours de relais, âge initial 0. PIA : SOFT, tours 42–62, 21 tours de relais, âge initial 0. Dérive chronométrique relative -0,027% par tour sur 2 relais comparables; indice descriptif 90,6/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P5 ; Qualification Q7 ; Grille effective 6 ; 62 tours. Sprint: P14.",
+          "passoGara": "marina-bay (2026, 17): PIA: Écart médian -1,158 % aux tours comparables des autres pilotes : 33 tours, indice relatif 77,8/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : PIA : SOFT, tours 1–33, 33 tours de relais, âge initial 0. PIA : MEDIUM, tours 34–41, 8 tours de relais, âge initial 0. PIA : SOFT, tours 42–62, 21 tours de relais, âge initial 0. Dérive chronométrique relative -0,027 % par tour sur 2 relais comparables ; indice descriptif 90,6/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -383,7 +383,7 @@
       "posizioneQualifica": "NC",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P10; Qualifica NC; Griglia effettiva PL; 62 giri. Sprint: DNF. Partenza dalla pit lane imposta dalla FIA a Singapore per modifiche in parc fermé.",
       "passoGara": "marina-bay (2026, 17): HAD: Delta mediano -0,034% rispetto ai giri confrontabili degli altri piloti: 9 giri, indice relativo 44,4/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HAD: MEDIUM, giri 1–1, 1 giri di stint, età iniziale 0. HAD: SOFT, giri 2–62, 61 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HAD: MEDIUM, giri 1–1, 1 giro di stint, età iniziale 0. HAD: SOFT, giri 2–62, 61 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "red_bull",
@@ -395,37 +395,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P10; Qualifica NC; Griglia effettiva PL; 62 giri. Sprint: DNF. Partenza dalla pit lane imposta dalla FIA a Singapore per modifiche in parc fermé.",
           "passoGara": "marina-bay (2026, 17): HAD: Delta mediano -0,034% rispetto ai giri confrontabili degli altri piloti: 9 giri, indice relativo 44,4/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: HAD: MEDIUM, giri 1–1, 1 giri di stint, età iniziale 0. HAD: SOFT, giri 2–62, 61 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: HAD: MEDIUM, giri 1–1, 1 giro di stint, età iniziale 0. HAD: SOFT, giri 2–62, 61 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P10; Qualifying NC; Actual grid PL; 62 laps. Sprint: DNF. FIA-mandated pit-lane start in Singapore following parc fermé changes.",
           "passoGara": "marina-bay (2026, 17): HAD: Median delta -0.034% against comparable laps by other drivers: 9 laps, relative index 44.4/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: HAD: MEDIUM, laps 1–1, 1 stint laps, initial tyre age 0. HAD: SOFT, laps 2–62, 61 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: HAD: MEDIUM, laps 1–1, 1 stint lap, initial tyre age 0. HAD: SOFT, laps 2–62, 61 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P10; Qualification NC; Grille effective PL; 62 tours. Sprint: DNF. Départ de la voie des stands imposé par la FIA à Singapour après des modifications sous parc fermé.",
-          "passoGara": "marina-bay (2026, 17): HAD: Écart médian -0,034% aux tours comparables des autres pilotes : 9 tours, indice relatif 44,4/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : HAD : MEDIUM, tours 1–1, 1 tours de relais, âge initial 0. HAD : SOFT, tours 2–62, 61 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P10 ; Qualification NC ; Grille effective PL ; 62 tours. Sprint: DNF. Départ de la voie des stands imposé par la FIA à Singapour après des modifications sous parc fermé.",
+          "passoGara": "marina-bay (2026, 17): HAD: Écart médian -0,034 % aux tours comparables des autres pilotes : 9 tours, indice relatif 44,4/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : HAD : MEDIUM, tours 1–1, 1 tour de relais, âge initial 0. HAD : SOFT, tours 2–62, 61 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P10; Qualificação NC; Grelha efetiva PL; 62 voltas. Sprint: DNF. Partida da via das boxes imposta pela FIA em Singapura após alterações em parque fechado.",
           "passoGara": "marina-bay (2026, 17): HAD: Diferença mediana -0,034% face a voltas comparáveis dos outros pilotos: 9 voltas, índice relativo 44,4/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: HAD: MEDIUM, voltas 1–1, 1 voltas de stint, idade inicial 0. HAD: SOFT, voltas 2–62, 61 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: HAD: MEDIUM, voltas 1–1, 1 volta de stint, idade inicial 0. HAD: SOFT, voltas 2–62, 61 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P10; Clasificación NC; Parrilla efectiva PL; 62 vueltas. Sprint: DNF. Salida desde el pit lane impuesta por la FIA en Singapur tras modificaciones en parque cerrado.",
           "passoGara": "marina-bay (2026, 17): HAD: Diferencia mediana -0,034% frente a vueltas comparables de otros pilotos: 9 vueltas, índice relativo 44,4/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: HAD: MEDIUM, vueltas 1–1, 1 vueltas de tanda, edad inicial 0. HAD: SOFT, vueltas 2–62, 61 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: HAD: MEDIUM, vueltas 1–1, 1 vuelta de tanda, edad inicial 0. HAD: SOFT, vueltas 2–62, 61 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P10; Qualifying NC; Tatsächliche Startaufstellung PL; 62 Runden. Sprint: DNF. Von der FIA vorgeschriebener Start aus der Boxengasse in Singapur nach Änderungen im Parc fermé.",
           "passoGara": "marina-bay (2026, 17): HAD: Median der Abweichung -0,034% zu vergleichbaren Runden anderer Fahrer: 9 Runden, relativer Index 44,4/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: HAD: MEDIUM, Runden 1–1, 1 Stint-Runden, anfängliches Reifenalter 0. HAD: SOFT, Runden 2–62, 61 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: HAD: MEDIUM, Runden 1–1, 1 Stint-Runde, anfängliches Reifenalter 0. HAD: SOFT, Runden 2–62, 61 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -458,9 +458,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P7; Qualification Q9; Grille effective 8; 62 tours. Sprint: P5.",
-          "passoGara": "marina-bay (2026, 17): LAW: Écart médian -0,411% aux tours comparables des autres pilotes : 46 tours, indice relatif 55,6/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : LAW : SOFT, tours 1–31, 31 tours de relais, âge initial 3. LAW : MEDIUM, tours 32–62, 31 tours de relais, âge initial 0. Dérive chronométrique relative -0,002% par tour sur 2 relais comparables; indice descriptif 75/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P7 ; Qualification Q9 ; Grille effective 8 ; 62 tours. Sprint: P5.",
+          "passoGara": "marina-bay (2026, 17): LAW: Écart médian -0,411 % aux tours comparables des autres pilotes : 46 tours, indice relatif 55,6/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : LAW : SOFT, tours 1–31, 31 tours de relais, âge initial 3. LAW : MEDIUM, tours 32–62, 31 tours de relais, âge initial 0. Dérive chronométrique relative -0,002 % par tour sur 2 relais comparables ; indice descriptif 75/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -511,9 +511,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P11; Qualification Q8; Grille effective 7; 61 tours. Sprint: P9.",
-          "passoGara": "marina-bay (2026, 17): GAS: Écart médian -0,812% aux tours comparables des autres pilotes : 16 tours, indice relatif 66,7/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : GAS : MEDIUM, tours 1–29, 29 tours de relais, âge initial 0. GAS : SOFT, tours 30–61, 32 tours de relais, âge initial 3. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P11 ; Qualification Q8 ; Grille effective 7 ; 61 tours. Sprint: P9.",
+          "passoGara": "marina-bay (2026, 17): GAS: Écart médian -0,812 % aux tours comparables des autres pilotes : 16 tours, indice relatif 66,7/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : GAS : MEDIUM, tours 1–29, 29 tours de relais, âge initial 0. GAS : SOFT, tours 30–61, 32 tours de relais, âge initial 3. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -542,7 +542,7 @@
       "posizioneQualifica": "Q10",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P15; Qualifica Q10; Griglia effettiva 9; 61 giri. Sprint: P13.",
       "passoGara": "marina-bay (2026, 17): LIN: Delta mediano 0,285% rispetto ai giri confrontabili degli altri piloti: 14 giri, indice relativo 33,3/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: LIN: MEDIUM, giri 1–26, 26 giri di stint, età iniziale 0. LIN: SOFT, giri 27–61, 35 giri di stint, età iniziale 3. Deriva cronometrica relativa -0,027% per giro su 1 stint confrontabili; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: LIN: MEDIUM, giri 1–26, 26 giri di stint, età iniziale 0. LIN: SOFT, giri 27–61, 35 giri di stint, età iniziale 3. Deriva cronometrica relativa -0,027% per giro su 1 stint confrontabile; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "rb",
@@ -554,37 +554,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P15; Qualifica Q10; Griglia effettiva 9; 61 giri. Sprint: P13.",
           "passoGara": "marina-bay (2026, 17): LIN: Delta mediano 0,285% rispetto ai giri confrontabili degli altri piloti: 14 giri, indice relativo 33,3/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: LIN: MEDIUM, giri 1–26, 26 giri di stint, età iniziale 0. LIN: SOFT, giri 27–61, 35 giri di stint, età iniziale 3. Deriva cronometrica relativa -0,027% per giro su 1 stint confrontabili; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: LIN: MEDIUM, giri 1–26, 26 giri di stint, età iniziale 0. LIN: SOFT, giri 27–61, 35 giri di stint, età iniziale 3. Deriva cronometrica relativa -0,027% per giro su 1 stint confrontabile; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P15; Qualifying Q10; Actual grid 9; 61 laps. Sprint: P13.",
           "passoGara": "marina-bay (2026, 17): LIN: Median delta 0.285% against comparable laps by other drivers: 14 laps, relative index 33.3/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: LIN: MEDIUM, laps 1–26, 26 stint laps, initial tyre age 0. LIN: SOFT, laps 27–61, 35 stint laps, initial tyre age 3. Relative timing drift -0.027% per lap across 1 comparable stints; descriptive index 90.6/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: LIN: MEDIUM, laps 1–26, 26 stint laps, initial tyre age 0. LIN: SOFT, laps 27–61, 35 stint laps, initial tyre age 3. Relative timing drift -0.027% per lap across 1 comparable stint; descriptive index 90.6/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P15; Qualification Q10; Grille effective 9; 61 tours. Sprint: P13.",
-          "passoGara": "marina-bay (2026, 17): LIN: Écart médian 0,285% aux tours comparables des autres pilotes : 14 tours, indice relatif 33,3/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : LIN : MEDIUM, tours 1–26, 26 tours de relais, âge initial 0. LIN : SOFT, tours 27–61, 35 tours de relais, âge initial 3. Dérive chronométrique relative -0,027% par tour sur 1 relais comparables; indice descriptif 90,6/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P15 ; Qualification Q10 ; Grille effective 9 ; 61 tours. Sprint: P13.",
+          "passoGara": "marina-bay (2026, 17): LIN: Écart médian 0,285 % aux tours comparables des autres pilotes : 14 tours, indice relatif 33,3/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : LIN : MEDIUM, tours 1–26, 26 tours de relais, âge initial 0. LIN : SOFT, tours 27–61, 35 tours de relais, âge initial 3. Dérive chronométrique relative -0,027 % par tour sur 1 relais comparable ; indice descriptif 90,6/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P15; Qualificação Q10; Grelha efetiva 9; 61 voltas. Sprint: P13.",
           "passoGara": "marina-bay (2026, 17): LIN: Diferença mediana 0,285% face a voltas comparáveis dos outros pilotos: 14 voltas, índice relativo 33,3/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: LIN: MEDIUM, voltas 1–26, 26 voltas de stint, idade inicial 0. LIN: SOFT, voltas 27–61, 35 voltas de stint, idade inicial 3. Deriva cronométrica relativa -0,027% por volta em 1 stints comparáveis; índice descritivo 90,6/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: LIN: MEDIUM, voltas 1–26, 26 voltas de stint, idade inicial 0. LIN: SOFT, voltas 27–61, 35 voltas de stint, idade inicial 3. Deriva cronométrica relativa -0,027% por volta em 1 stint comparável; índice descritivo 90,6/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P15; Clasificación Q10; Parrilla efectiva 9; 61 vueltas. Sprint: P13.",
           "passoGara": "marina-bay (2026, 17): LIN: Diferencia mediana 0,285% frente a vueltas comparables de otros pilotos: 14 vueltas, índice relativo 33,3/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: LIN: MEDIUM, vueltas 1–26, 26 vueltas de tanda, edad inicial 0. LIN: SOFT, vueltas 27–61, 35 vueltas de tanda, edad inicial 3. Deriva cronométrica relativa -0,027% por vuelta en 1 tandas comparables; índice descriptivo 90,6/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: LIN: MEDIUM, vueltas 1–26, 26 vueltas de tanda, edad inicial 0. LIN: SOFT, vueltas 27–61, 35 vueltas de tanda, edad inicial 3. Deriva cronométrica relativa -0,027% por vuelta en 1 tanda comparable; índice descriptivo 90,6/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P15; Qualifying Q10; Tatsächliche Startaufstellung 9; 61 Runden. Sprint: P13.",
           "passoGara": "marina-bay (2026, 17): LIN: Median der Abweichung 0,285% zu vergleichbaren Runden anderer Fahrer: 14 Runden, relativer Index 33,3/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: LIN: MEDIUM, Runden 1–26, 26 Stint-Runden, anfängliches Reifenalter 0. LIN: SOFT, Runden 27–61, 35 Stint-Runden, anfängliches Reifenalter 3. Relative Zeitentwicklung -0,027% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 90,6/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: LIN: MEDIUM, Runden 1–26, 26 Stint-Runden, anfängliches Reifenalter 0. LIN: SOFT, Runden 27–61, 35 Stint-Runden, anfängliches Reifenalter 3. Relative Zeitentwicklung -0,027% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 90,6/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -595,7 +595,7 @@
       "posizioneQualifica": "Q16",
       "notaRisultato": "Singapore 2026, classifica finale FIA: DNF; Qualifica Q16; Griglia effettiva 15; 29 giri. Sprint: DNF.",
       "passoGara": "marina-bay (2026, 17): COL: Delta mediano -0,208% rispetto ai giri confrontabili degli altri piloti: 18 giri, indice relativo 50/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: COL: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,044% per giro su 1 stint confrontabili; indice descrittivo 25/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: COL: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,044% per giro su 1 stint confrontabile; indice descrittivo 25/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Causa di ritiro riportata da F1DB: Transmission.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "alpine",
@@ -607,37 +607,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: DNF; Qualifica Q16; Griglia effettiva 15; 29 giri. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): COL: Delta mediano -0,208% rispetto ai giri confrontabili degli altri piloti: 18 giri, indice relativo 50/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: COL: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,044% per giro su 1 stint confrontabili; indice descrittivo 25/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: COL: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,044% per giro su 1 stint confrontabile; indice descrittivo 25/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Causa di ritiro riportata da F1DB: Transmission."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: DNF; Qualifying Q16; Actual grid 15; 29 laps. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): COL: Median delta -0.208% against comparable laps by other drivers: 18 laps, relative index 50/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: COL: MEDIUM, laps 1–29, 29 stint laps, initial tyre age 0. Relative timing drift 0.044% per lap across 1 comparable stints; descriptive index 25/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: COL: MEDIUM, laps 1–29, 29 stint laps, initial tyre age 0. Relative timing drift 0.044% per lap across 1 comparable stint; descriptive index 25/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Retirement reason reported by F1DB: Transmission."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: DNF; Qualification Q16; Grille effective 15; 29 tours. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): COL: Écart médian -0,208% aux tours comparables des autres pilotes : 18 tours, indice relatif 50/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : COL : MEDIUM, tours 1–29, 29 tours de relais, âge initial 0. Dérive chronométrique relative 0,044% par tour sur 1 relais comparables; indice descriptif 25/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: DNF ; Qualification Q16 ; Grille effective 15 ; 29 tours. Sprint: DNF.",
+          "passoGara": "marina-bay (2026, 17): COL: Écart médian -0,208 % aux tours comparables des autres pilotes : 18 tours, indice relatif 50/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : COL : MEDIUM, tours 1–29, 29 tours de relais, âge initial 0. Dérive chronométrique relative 0,044 % par tour sur 1 relais comparable ; indice descriptif 25/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Cause d’abandon indiquée par F1DB: Transmission."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: DNF; Qualificação Q16; Grelha efetiva 15; 29 voltas. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): COL: Diferença mediana -0,208% face a voltas comparáveis dos outros pilotos: 18 voltas, índice relativo 50/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: COL: MEDIUM, voltas 1–29, 29 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,044% por volta em 1 stints comparáveis; índice descritivo 25/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: COL: MEDIUM, voltas 1–29, 29 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,044% por volta em 1 stint comparável; índice descritivo 25/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Causa de abandono indicada pela F1DB: Transmission."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: DNF; Clasificación Q16; Parrilla efectiva 15; 29 vueltas. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): COL: Diferencia mediana -0,208% frente a vueltas comparables de otros pilotos: 18 vueltas, índice relativo 50/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: COL: MEDIUM, vueltas 1–29, 29 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,044% por vuelta en 1 tandas comparables; índice descriptivo 25/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: COL: MEDIUM, vueltas 1–29, 29 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,044% por vuelta en 1 tanda comparable; índice descriptivo 25/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Causa de abandono indicada por F1DB: Transmission."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: DNF; Qualifying Q16; Tatsächliche Startaufstellung 15; 29 Runden. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): COL: Median der Abweichung -0,208% zu vergleichbaren Runden anderer Fahrer: 18 Runden, relativer Index 50/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: COL: MEDIUM, Runden 1–29, 29 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,044% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 25/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: COL: MEDIUM, Runden 1–29, 29 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,044% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 25/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Von F1DB angegebener Ausfallgrund: Transmission."
         }
       }
@@ -648,7 +648,7 @@
       "posizioneQualifica": "Q12",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P12; Qualifica Q12; Griglia effettiva 11; 61 giri. Sprint: P6.",
       "passoGara": "marina-bay (2026, 17): BEA: Delta mediano -0,02% rispetto ai giri confrontabili degli altri piloti: 33 giri, indice relativo 38,9/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BEA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. BEA: MEDIUM, giri 34–61, 28 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,009% per giro su 1 stint confrontabili; indice descrittivo 56,2/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BEA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. BEA: MEDIUM, giri 34–61, 28 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,009% per giro su 1 stint confrontabile; indice descrittivo 56,2/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "haas",
@@ -660,37 +660,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P12; Qualifica Q12; Griglia effettiva 11; 61 giri. Sprint: P6.",
           "passoGara": "marina-bay (2026, 17): BEA: Delta mediano -0,02% rispetto ai giri confrontabili degli altri piloti: 33 giri, indice relativo 38,9/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: BEA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. BEA: MEDIUM, giri 34–61, 28 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,009% per giro su 1 stint confrontabili; indice descrittivo 56,2/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: BEA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. BEA: MEDIUM, giri 34–61, 28 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,009% per giro su 1 stint confrontabile; indice descrittivo 56,2/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P12; Qualifying Q12; Actual grid 11; 61 laps. Sprint: P6.",
           "passoGara": "marina-bay (2026, 17): BEA: Median delta -0.02% against comparable laps by other drivers: 33 laps, relative index 38.9/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: BEA: SOFT, laps 1–33, 33 stint laps, initial tyre age 0. BEA: MEDIUM, laps 34–61, 28 stint laps, initial tyre age 0. Relative timing drift 0.009% per lap across 1 comparable stints; descriptive index 56.2/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: BEA: SOFT, laps 1–33, 33 stint laps, initial tyre age 0. BEA: MEDIUM, laps 34–61, 28 stint laps, initial tyre age 0. Relative timing drift 0.009% per lap across 1 comparable stint; descriptive index 56.2/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P12; Qualification Q12; Grille effective 11; 61 tours. Sprint: P6.",
-          "passoGara": "marina-bay (2026, 17): BEA: Écart médian -0,02% aux tours comparables des autres pilotes : 33 tours, indice relatif 38,9/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : BEA : SOFT, tours 1–33, 33 tours de relais, âge initial 0. BEA : MEDIUM, tours 34–61, 28 tours de relais, âge initial 0. Dérive chronométrique relative 0,009% par tour sur 1 relais comparables; indice descriptif 56,2/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P12 ; Qualification Q12 ; Grille effective 11 ; 61 tours. Sprint: P6.",
+          "passoGara": "marina-bay (2026, 17): BEA: Écart médian -0,02 % aux tours comparables des autres pilotes : 33 tours, indice relatif 38,9/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : BEA : SOFT, tours 1–33, 33 tours de relais, âge initial 0. BEA : MEDIUM, tours 34–61, 28 tours de relais, âge initial 0. Dérive chronométrique relative 0,009 % par tour sur 1 relais comparable ; indice descriptif 56,2/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P12; Qualificação Q12; Grelha efetiva 11; 61 voltas. Sprint: P6.",
           "passoGara": "marina-bay (2026, 17): BEA: Diferença mediana -0,02% face a voltas comparáveis dos outros pilotos: 33 voltas, índice relativo 38,9/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: BEA: SOFT, voltas 1–33, 33 voltas de stint, idade inicial 0. BEA: MEDIUM, voltas 34–61, 28 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,009% por volta em 1 stints comparáveis; índice descritivo 56,2/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: BEA: SOFT, voltas 1–33, 33 voltas de stint, idade inicial 0. BEA: MEDIUM, voltas 34–61, 28 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,009% por volta em 1 stint comparável; índice descritivo 56,2/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P12; Clasificación Q12; Parrilla efectiva 11; 61 vueltas. Sprint: P6.",
           "passoGara": "marina-bay (2026, 17): BEA: Diferencia mediana -0,02% frente a vueltas comparables de otros pilotos: 33 vueltas, índice relativo 38,9/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: BEA: SOFT, vueltas 1–33, 33 vueltas de tanda, edad inicial 0. BEA: MEDIUM, vueltas 34–61, 28 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,009% por vuelta en 1 tandas comparables; índice descriptivo 56,2/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: BEA: SOFT, vueltas 1–33, 33 vueltas de tanda, edad inicial 0. BEA: MEDIUM, vueltas 34–61, 28 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,009% por vuelta en 1 tanda comparable; índice descriptivo 56,2/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P12; Qualifying Q12; Tatsächliche Startaufstellung 11; 61 Runden. Sprint: P6.",
           "passoGara": "marina-bay (2026, 17): BEA: Median der Abweichung -0,02% zu vergleichbaren Runden anderer Fahrer: 33 Runden, relativer Index 38,9/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: BEA: SOFT, Runden 1–33, 33 Stint-Runden, anfängliches Reifenalter 0. BEA: MEDIUM, Runden 34–61, 28 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,009% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 56,2/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: BEA: SOFT, Runden 1–33, 33 Stint-Runden, anfängliches Reifenalter 0. BEA: MEDIUM, Runden 34–61, 28 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,009% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 56,2/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -718,25 +718,25 @@
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: DNF; Qualifying Q15; Actual grid 14; 7 laps. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): BOR: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "passoGara": "marina-bay (2026, 17): BOR: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "marina-bay (2026, 17): Observed sequence: BOR: MEDIUM, laps 1–7, 7 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
           "affidabilita": "Retirement reason reported by F1DB: Gearbox."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: DNF; Qualification Q15; Grille effective 14; 7 tours. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): BOR: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : BOR : MEDIUM, tours 1–7, 7 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
+          "notaRisultato": "Singapour 2026, classement final FIA: DNF ; Qualification Q15 ; Grille effective 14 ; 7 tours. Sprint: DNF.",
+          "passoGara": "marina-bay (2026, 17): BOR: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : BOR : MEDIUM, tours 1–7, 7 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
           "affidabilita": "Cause d’abandon indiquée par F1DB: Gearbox."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: DNF; Qualificação Q15; Grelha efetiva 14; 7 voltas. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): BOR: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "marina-bay (2026, 17): BOR: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "marina-bay (2026, 17): Sequência observada: BOR: MEDIUM, voltas 1–7, 7 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "Causa de abandono indicada pela F1DB: Gearbox."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: DNF; Clasificación Q15; Parrilla efectiva 14; 7 vueltas. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): BOR: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "passoGara": "marina-bay (2026, 17): BOR: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "marina-bay (2026, 17): Secuencia observada: BOR: MEDIUM, vueltas 1–7, 7 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
           "affidabilita": "Causa de abandono indicada por F1DB: Gearbox."
         },
@@ -754,7 +754,7 @@
       "posizioneQualifica": "Q11",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P8; Qualifica Q11; Griglia effettiva 10; 62 giri. Sprint: P7.",
       "passoGara": "marina-bay (2026, 17): HUL: Delta mediano -0,772% rispetto ai giri confrontabili degli altri piloti: 21 giri, indice relativo 61,1/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HUL: MEDIUM, giri 1–30, 30 giri di stint, età iniziale 0. HUL: SOFT, giri 31–62, 32 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,035% per giro su 1 stint confrontabili; indice descrittivo 37,5/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HUL: MEDIUM, giri 1–30, 30 giri di stint, età iniziale 0. HUL: SOFT, giri 31–62, 32 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,035% per giro su 1 stint confrontabile; indice descrittivo 37,5/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "audi",
@@ -766,37 +766,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P8; Qualifica Q11; Griglia effettiva 10; 62 giri. Sprint: P7.",
           "passoGara": "marina-bay (2026, 17): HUL: Delta mediano -0,772% rispetto ai giri confrontabili degli altri piloti: 21 giri, indice relativo 61,1/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: HUL: MEDIUM, giri 1–30, 30 giri di stint, età iniziale 0. HUL: SOFT, giri 31–62, 32 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,035% per giro su 1 stint confrontabili; indice descrittivo 37,5/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: HUL: MEDIUM, giri 1–30, 30 giri di stint, età iniziale 0. HUL: SOFT, giri 31–62, 32 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,035% per giro su 1 stint confrontabile; indice descrittivo 37,5/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P8; Qualifying Q11; Actual grid 10; 62 laps. Sprint: P7.",
           "passoGara": "marina-bay (2026, 17): HUL: Median delta -0.772% against comparable laps by other drivers: 21 laps, relative index 61.1/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: HUL: MEDIUM, laps 1–30, 30 stint laps, initial tyre age 0. HUL: SOFT, laps 31–62, 32 stint laps, initial tyre age 0. Relative timing drift 0.035% per lap across 1 comparable stints; descriptive index 37.5/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: HUL: MEDIUM, laps 1–30, 30 stint laps, initial tyre age 0. HUL: SOFT, laps 31–62, 32 stint laps, initial tyre age 0. Relative timing drift 0.035% per lap across 1 comparable stint; descriptive index 37.5/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P8; Qualification Q11; Grille effective 10; 62 tours. Sprint: P7.",
-          "passoGara": "marina-bay (2026, 17): HUL: Écart médian -0,772% aux tours comparables des autres pilotes : 21 tours, indice relatif 61,1/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : HUL : MEDIUM, tours 1–30, 30 tours de relais, âge initial 0. HUL : SOFT, tours 31–62, 32 tours de relais, âge initial 0. Dérive chronométrique relative 0,035% par tour sur 1 relais comparables; indice descriptif 37,5/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P8 ; Qualification Q11 ; Grille effective 10 ; 62 tours. Sprint: P7.",
+          "passoGara": "marina-bay (2026, 17): HUL: Écart médian -0,772 % aux tours comparables des autres pilotes : 21 tours, indice relatif 61,1/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : HUL : MEDIUM, tours 1–30, 30 tours de relais, âge initial 0. HUL : SOFT, tours 31–62, 32 tours de relais, âge initial 0. Dérive chronométrique relative 0,035 % par tour sur 1 relais comparable ; indice descriptif 37,5/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P8; Qualificação Q11; Grelha efetiva 10; 62 voltas. Sprint: P7.",
           "passoGara": "marina-bay (2026, 17): HUL: Diferença mediana -0,772% face a voltas comparáveis dos outros pilotos: 21 voltas, índice relativo 61,1/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: HUL: MEDIUM, voltas 1–30, 30 voltas de stint, idade inicial 0. HUL: SOFT, voltas 31–62, 32 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,035% por volta em 1 stints comparáveis; índice descritivo 37,5/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: HUL: MEDIUM, voltas 1–30, 30 voltas de stint, idade inicial 0. HUL: SOFT, voltas 31–62, 32 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,035% por volta em 1 stint comparável; índice descritivo 37,5/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P8; Clasificación Q11; Parrilla efectiva 10; 62 vueltas. Sprint: P7.",
           "passoGara": "marina-bay (2026, 17): HUL: Diferencia mediana -0,772% frente a vueltas comparables de otros pilotos: 21 vueltas, índice relativo 61,1/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: HUL: MEDIUM, vueltas 1–30, 30 vueltas de tanda, edad inicial 0. HUL: SOFT, vueltas 31–62, 32 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,035% por vuelta en 1 tandas comparables; índice descriptivo 37,5/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: HUL: MEDIUM, vueltas 1–30, 30 vueltas de tanda, edad inicial 0. HUL: SOFT, vueltas 31–62, 32 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,035% por vuelta en 1 tanda comparable; índice descriptivo 37,5/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P8; Qualifying Q11; Tatsächliche Startaufstellung 10; 62 Runden. Sprint: P7.",
           "passoGara": "marina-bay (2026, 17): HUL: Median der Abweichung -0,772% zu vergleichbaren Runden anderer Fahrer: 21 Runden, relativer Index 61,1/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: HUL: MEDIUM, Runden 1–30, 30 Stint-Runden, anfängliches Reifenalter 0. HUL: SOFT, Runden 31–62, 32 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,035% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 37,5/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: HUL: MEDIUM, Runden 1–30, 30 Stint-Runden, anfängliches Reifenalter 0. HUL: SOFT, Runden 31–62, 32 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,035% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 37,5/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -829,9 +829,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P13; Qualification Q13; Grille effective 12; 61 tours. Sprint: P10.",
-          "passoGara": "marina-bay (2026, 17): OCO: Écart médian 0,464% aux tours comparables des autres pilotes : 42 tours, indice relatif 27,8/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : OCO : SOFT, tours 1–28, 28 tours de relais, âge initial 0. OCO : MEDIUM, tours 29–61, 33 tours de relais, âge initial 0. Dérive chronométrique relative 0,05% par tour sur 2 relais comparables; indice descriptif 18,8/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P13 ; Qualification Q13 ; Grille effective 12 ; 61 tours. Sprint: P10.",
+          "passoGara": "marina-bay (2026, 17): OCO: Écart médian 0,464 % aux tours comparables des autres pilotes : 42 tours, indice relatif 27,8/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : OCO : SOFT, tours 1–28, 28 tours de relais, âge initial 0. OCO : MEDIUM, tours 29–61, 33 tours de relais, âge initial 0. Dérive chronométrique relative 0,05 % par tour sur 2 relais comparables ; indice descriptif 18,8/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -860,7 +860,7 @@
       "posizioneQualifica": "Q17",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P16; Qualifica Q17; Griglia effettiva PL; 61 giri. Sprint: P11. Partenza dalla pit lane imposta dalla FIA a Singapore per modifiche in parc fermé.",
       "passoGara": "marina-bay (2026, 17): ALO: Sessione acquisita: 6 giri confrontabili; campione sotto la soglia per un indice di passo. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ALO: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. ALO: MEDIUM, giri 2–61, 60 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ALO: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. ALO: MEDIUM, giri 2–61, 60 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "aston_martin",
@@ -872,37 +872,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P16; Qualifica Q17; Griglia effettiva PL; 61 giri. Sprint: P11. Partenza dalla pit lane imposta dalla FIA a Singapore per modifiche in parc fermé.",
           "passoGara": "marina-bay (2026, 17): ALO: Sessione acquisita: 6 giri confrontabili; campione sotto la soglia per un indice di passo. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: ALO: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. ALO: MEDIUM, giri 2–61, 60 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: ALO: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. ALO: MEDIUM, giri 2–61, 60 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P16; Qualifying Q17; Actual grid PL; 61 laps. Sprint: P11. FIA-mandated pit-lane start in Singapore following parc fermé changes.",
-          "passoGara": "marina-bay (2026, 17): ALO: Session acquired: 6 comparable laps; sample below the threshold for a pace index. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: ALO: SOFT, laps 1–1, 1 stint laps, initial tyre age 0. ALO: MEDIUM, laps 2–61, 60 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
+          "passoGara": "marina-bay (2026, 17): ALO: Session recorded: 6 comparable laps; sample below the threshold for a pace index. ",
+          "gomme": "marina-bay (2026, 17): Observed sequence: ALO: SOFT, laps 1–1, 1 stint lap, initial tyre age 0. ALO: MEDIUM, laps 2–61, 60 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P16; Qualification Q17; Grille effective PL; 61 tours. Sprint: P11. Départ de la voie des stands imposé par la FIA à Singapour après des modifications sous parc fermé.",
-          "passoGara": "marina-bay (2026, 17): ALO: Session acquise : 6 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : ALO : SOFT, tours 1–1, 1 tours de relais, âge initial 0. ALO : MEDIUM, tours 2–61, 60 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P16 ; Qualification Q17 ; Grille effective PL ; 61 tours. Sprint: P11. Départ de la voie des stands imposé par la FIA à Singapour après des modifications sous parc fermé.",
+          "passoGara": "marina-bay (2026, 17): ALO: Séance enregistrée : 6 tours comparables ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : ALO : SOFT, tours 1–1, 1 tour de relais, âge initial 0. ALO : MEDIUM, tours 2–61, 60 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P16; Qualificação Q17; Grelha efetiva PL; 61 voltas. Sprint: P11. Partida da via das boxes imposta pela FIA em Singapura após alterações em parque fechado.",
-          "passoGara": "marina-bay (2026, 17): ALO: Sessão adquirida: 6 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: ALO: SOFT, voltas 1–1, 1 voltas de stint, idade inicial 0. ALO: MEDIUM, voltas 2–61, 60 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
+          "passoGara": "marina-bay (2026, 17): ALO: Sessão recolhida: 6 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "gomme": "marina-bay (2026, 17): Sequência observada: ALO: SOFT, voltas 1–1, 1 volta de stint, idade inicial 0. ALO: MEDIUM, voltas 2–61, 60 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P16; Clasificación Q17; Parrilla efectiva PL; 61 vueltas. Sprint: P11. Salida desde el pit lane impuesta por la FIA en Singapur tras modificaciones en parque cerrado.",
-          "passoGara": "marina-bay (2026, 17): ALO: Sesión adquirida: 6 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: ALO: SOFT, vueltas 1–1, 1 vueltas de tanda, edad inicial 0. ALO: MEDIUM, vueltas 2–61, 60 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
+          "passoGara": "marina-bay (2026, 17): ALO: Sesión registrada: 6 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: ALO: SOFT, vueltas 1–1, 1 vuelta de tanda, edad inicial 0. ALO: MEDIUM, vueltas 2–61, 60 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P16; Qualifying Q17; Tatsächliche Startaufstellung PL; 61 Runden. Sprint: P11. Von der FIA vorgeschriebener Start aus der Boxengasse in Singapur nach Änderungen im Parc fermé.",
           "passoGara": "marina-bay (2026, 17): ALO: Session erfasst: 6 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: ALO: SOFT, Runden 1–1, 1 Stint-Runden, anfängliches Reifenalter 0. ALO: MEDIUM, Runden 2–61, 60 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: ALO: SOFT, Runden 1–1, 1 Stint-Runde, anfängliches Reifenalter 0. ALO: MEDIUM, Runden 2–61, 60 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -935,9 +935,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P14; Qualification Q14; Grille effective 13; 61 tours. Sprint: P12.",
-          "passoGara": "marina-bay (2026, 17): SAI: Écart médian 0,924% aux tours comparables des autres pilotes : 47 tours, indice relatif 22,2/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : SAI : SOFT, tours 1–31, 31 tours de relais, âge initial 0. SAI : MEDIUM, tours 32–61, 30 tours de relais, âge initial 0. Dérive chronométrique relative 0,029% par tour sur 2 relais comparables; indice descriptif 43,8/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P14 ; Qualification Q14 ; Grille effective 13 ; 61 tours. Sprint: P12.",
+          "passoGara": "marina-bay (2026, 17): SAI: Écart médian 0,924 % aux tours comparables des autres pilotes : 47 tours, indice relatif 22,2/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : SAI : SOFT, tours 1–31, 31 tours de relais, âge initial 0. SAI : MEDIUM, tours 32–61, 30 tours de relais, âge initial 0. Dérive chronométrique relative 0,029 % par tour sur 2 relais comparables ; indice descriptif 43,8/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -988,9 +988,9 @@
           "affidabilita": "Retirement reason reported by F1DB: Overheating."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P18; Qualification Q18; Grille effective 16; 59 tours. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): ALB: Écart médian 1,588% aux tours comparables des autres pilotes : 25 tours, indice relatif 11,1/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : ALB : MEDIUM, tours 1–22, 22 tours de relais, âge initial 0. ALB : SOFT, tours 23–37, 15 tours de relais, âge initial 0. ALB : SOFT, tours 38–59, 22 tours de relais, âge initial 0. Dérive chronométrique relative 0,036% par tour sur 2 relais comparables; indice descriptif 31,2/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P18 ; Qualification Q18 ; Grille effective 16 ; 59 tours. Sprint: DNF.",
+          "passoGara": "marina-bay (2026, 17): ALB: Écart médian 1,588 % aux tours comparables des autres pilotes : 25 tours, indice relatif 11,1/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : ALB : MEDIUM, tours 1–22, 22 tours de relais, âge initial 0. ALB : SOFT, tours 23–37, 15 tours de relais, âge initial 0. ALB : SOFT, tours 38–59, 22 tours de relais, âge initial 0. Dérive chronométrique relative 0,036 % par tour sur 2 relais comparables ; indice descriptif 31,2/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Cause d’abandon indiquée par F1DB: Overheating."
         },
         "pt": {
@@ -1019,7 +1019,7 @@
       "posizioneQualifica": "Q19",
       "notaRisultato": "Singapore 2026, classifica finale FIA: DNF; Qualifica Q19; Griglia effettiva PL; 36 giri. Sprint: DNF. Partenza dalla pit lane imposta dalla FIA a Singapore per modifiche in parc fermé.",
       "passoGara": "marina-bay (2026, 17): STR: Delta mediano 1,164% rispetto ai giri confrontabili degli altri piloti: 19 giri, indice relativo 16,7/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: STR: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. STR: MEDIUM, giri 2–36, 35 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,039% per giro su 1 stint confrontabili; indice descrittivo 100/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: STR: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. STR: MEDIUM, giri 2–36, 35 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,039% per giro su 1 stint confrontabile; indice descrittivo 100/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Causa di ritiro riportata da F1DB: Clutch.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "aston_martin",
@@ -1031,37 +1031,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: DNF; Qualifica Q19; Griglia effettiva PL; 36 giri. Sprint: DNF. Partenza dalla pit lane imposta dalla FIA a Singapore per modifiche in parc fermé.",
           "passoGara": "marina-bay (2026, 17): STR: Delta mediano 1,164% rispetto ai giri confrontabili degli altri piloti: 19 giri, indice relativo 16,7/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: STR: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. STR: MEDIUM, giri 2–36, 35 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,039% per giro su 1 stint confrontabili; indice descrittivo 100/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: STR: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. STR: MEDIUM, giri 2–36, 35 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,039% per giro su 1 stint confrontabile; indice descrittivo 100/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Causa di ritiro riportata da F1DB: Clutch."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: DNF; Qualifying Q19; Actual grid PL; 36 laps. Sprint: DNF. FIA-mandated pit-lane start in Singapore following parc fermé changes.",
           "passoGara": "marina-bay (2026, 17): STR: Median delta 1.164% against comparable laps by other drivers: 19 laps, relative index 16.7/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: STR: SOFT, laps 1–1, 1 stint laps, initial tyre age 0. STR: MEDIUM, laps 2–36, 35 stint laps, initial tyre age 0. Relative timing drift -0.039% per lap across 1 comparable stints; descriptive index 100/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: STR: SOFT, laps 1–1, 1 stint lap, initial tyre age 0. STR: MEDIUM, laps 2–36, 35 stint laps, initial tyre age 0. Relative timing drift -0.039% per lap across 1 comparable stint; descriptive index 100/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Retirement reason reported by F1DB: Clutch."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: DNF; Qualification Q19; Grille effective PL; 36 tours. Sprint: DNF. Départ de la voie des stands imposé par la FIA à Singapour après des modifications sous parc fermé.",
-          "passoGara": "marina-bay (2026, 17): STR: Écart médian 1,164% aux tours comparables des autres pilotes : 19 tours, indice relatif 16,7/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : STR : SOFT, tours 1–1, 1 tours de relais, âge initial 0. STR : MEDIUM, tours 2–36, 35 tours de relais, âge initial 0. Dérive chronométrique relative -0,039% par tour sur 1 relais comparables; indice descriptif 100/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: DNF ; Qualification Q19 ; Grille effective PL ; 36 tours. Sprint: DNF. Départ de la voie des stands imposé par la FIA à Singapour après des modifications sous parc fermé.",
+          "passoGara": "marina-bay (2026, 17): STR: Écart médian 1,164 % aux tours comparables des autres pilotes : 19 tours, indice relatif 16,7/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : STR : SOFT, tours 1–1, 1 tour de relais, âge initial 0. STR : MEDIUM, tours 2–36, 35 tours de relais, âge initial 0. Dérive chronométrique relative -0,039 % par tour sur 1 relais comparable ; indice descriptif 100/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Cause d’abandon indiquée par F1DB: Clutch."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: DNF; Qualificação Q19; Grelha efetiva PL; 36 voltas. Sprint: DNF. Partida da via das boxes imposta pela FIA em Singapura após alterações em parque fechado.",
           "passoGara": "marina-bay (2026, 17): STR: Diferença mediana 1,164% face a voltas comparáveis dos outros pilotos: 19 voltas, índice relativo 16,7/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: STR: SOFT, voltas 1–1, 1 voltas de stint, idade inicial 0. STR: MEDIUM, voltas 2–36, 35 voltas de stint, idade inicial 0. Deriva cronométrica relativa -0,039% por volta em 1 stints comparáveis; índice descritivo 100/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: STR: SOFT, voltas 1–1, 1 volta de stint, idade inicial 0. STR: MEDIUM, voltas 2–36, 35 voltas de stint, idade inicial 0. Deriva cronométrica relativa -0,039% por volta em 1 stint comparável; índice descritivo 100/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Causa de abandono indicada pela F1DB: Clutch."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: DNF; Clasificación Q19; Parrilla efectiva PL; 36 vueltas. Sprint: DNF. Salida desde el pit lane impuesta por la FIA en Singapur tras modificaciones en parque cerrado.",
           "passoGara": "marina-bay (2026, 17): STR: Diferencia mediana 1,164% frente a vueltas comparables de otros pilotos: 19 vueltas, índice relativo 16,7/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: STR: SOFT, vueltas 1–1, 1 vueltas de tanda, edad inicial 0. STR: MEDIUM, vueltas 2–36, 35 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa -0,039% por vuelta en 1 tandas comparables; índice descriptivo 100/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: STR: SOFT, vueltas 1–1, 1 vuelta de tanda, edad inicial 0. STR: MEDIUM, vueltas 2–36, 35 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa -0,039% por vuelta en 1 tanda comparable; índice descriptivo 100/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Causa de abandono indicada por F1DB: Clutch."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: DNF; Qualifying Q19; Tatsächliche Startaufstellung PL; 36 Runden. Sprint: DNF. Von der FIA vorgeschriebener Start aus der Boxengasse in Singapur nach Änderungen im Parc fermé.",
           "passoGara": "marina-bay (2026, 17): STR: Median der Abweichung 1,164% zu vergleichbaren Runden anderer Fahrer: 19 Runden, relativer Index 16,7/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: STR: SOFT, Runden 1–1, 1 Stint-Runden, anfängliches Reifenalter 0. STR: MEDIUM, Runden 2–36, 35 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung -0,039% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 100/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: STR: SOFT, Runden 1–1, 1 Stint-Runde, anfängliches Reifenalter 0. STR: MEDIUM, Runden 2–36, 35 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung -0,039% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 100/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Von F1DB angegebener Ausfallgrund: Clutch."
         }
       }
@@ -1072,7 +1072,7 @@
       "posizioneQualifica": "Q21",
       "notaRisultato": "Singapore 2026, classifica finale FIA: P19; Qualifica Q21; Griglia effettiva 18; 59 giri. Sprint: DNF.",
       "passoGara": "marina-bay (2026, 17): BOT: Delta mediano 2,598% rispetto ai giri confrontabili degli altri piloti: 27 giri, indice relativo 5,6/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BOT: MEDIUM, giri 1–28, 28 giri di stint, età iniziale 0. BOT: SOFT, giri 29–59, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,068% per giro su 1 stint confrontabili; indice descrittivo 12,5/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BOT: MEDIUM, giri 1–28, 28 giri di stint, età iniziale 0. BOT: SOFT, giri 29–59, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,068% per giro su 1 stint confrontabile; indice descrittivo 12,5/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta.",
       "errorePilota": "nessuno",
       "scuderiaSlug": "cadillac",
@@ -1084,37 +1084,37 @@
         "it": {
           "notaRisultato": "Singapore 2026, classifica finale FIA: P19; Qualifica Q21; Griglia effettiva 18; 59 giri. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): BOT: Delta mediano 2,598% rispetto ai giri confrontabili degli altri piloti: 27 giri, indice relativo 5,6/100. Un delta negativo indica tempi inferiori al riferimento. ",
-          "gomme": "marina-bay (2026, 17): Sequenza osservata: BOT: MEDIUM, giri 1–28, 28 giri di stint, età iniziale 0. BOT: SOFT, giri 29–59, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,068% per giro su 1 stint confrontabili; indice descrittivo 12,5/100. Non isola usura, carburante o gestione volontaria.",
+          "gomme": "marina-bay (2026, 17): Sequenza osservata: BOT: MEDIUM, giri 1–28, 28 giri di stint, età iniziale 0. BOT: SOFT, giri 29–59, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,068% per giro su 1 stint confrontabile; indice descrittivo 12,5/100. Non isola usura, carburante o gestione volontaria.",
           "affidabilita": "Esito regolare classificato; non dimostra affidabilità meccanica assoluta."
         },
         "en": {
           "notaRisultato": "Singapore 2026, final FIA classification: P19; Qualifying Q21; Actual grid 18; 59 laps. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): BOT: Median delta 2.598% against comparable laps by other drivers: 27 laps, relative index 5.6/100. A negative delta means shorter times than the reference. ",
-          "gomme": "marina-bay (2026, 17): Observed sequence: BOT: MEDIUM, laps 1–28, 28 stint laps, initial tyre age 0. BOT: SOFT, laps 29–59, 31 stint laps, initial tyre age 0. Relative timing drift 0.068% per lap across 1 comparable stints; descriptive index 12.5/100. Does not isolate wear, fuel or deliberate management.",
+          "gomme": "marina-bay (2026, 17): Observed sequence: BOT: MEDIUM, laps 1–28, 28 stint laps, initial tyre age 0. BOT: SOFT, laps 29–59, 31 stint laps, initial tyre age 0. Relative timing drift 0.068% per lap across 1 comparable stint; descriptive index 12.5/100. Does not isolate wear, fuel or deliberate management.",
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P19; Qualification Q21; Grille effective 18; 59 tours. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): BOT: Écart médian 2,598% aux tours comparables des autres pilotes : 27 tours, indice relatif 5,6/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : BOT : MEDIUM, tours 1–28, 28 tours de relais, âge initial 0. BOT : SOFT, tours 29–59, 31 tours de relais, âge initial 0. Dérive chronométrique relative 0,068% par tour sur 1 relais comparables; indice descriptif 12,5/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P19 ; Qualification Q21 ; Grille effective 18 ; 59 tours. Sprint: DNF.",
+          "passoGara": "marina-bay (2026, 17): BOT: Écart médian 2,598 % aux tours comparables des autres pilotes : 27 tours, indice relatif 5,6/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : BOT : MEDIUM, tours 1–28, 28 tours de relais, âge initial 0. BOT : SOFT, tours 29–59, 31 tours de relais, âge initial 0. Dérive chronométrique relative 0,068 % par tour sur 1 relais comparable ; indice descriptif 12,5/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
           "notaRisultato": "Singapura 2026, classificação final FIA: P19; Qualificação Q21; Grelha efetiva 18; 59 voltas. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): BOT: Diferença mediana 2,598% face a voltas comparáveis dos outros pilotos: 27 voltas, índice relativo 5,6/100. Valor negativo indica tempos inferiores à referência. ",
-          "gomme": "marina-bay (2026, 17): Sequência observada: BOT: MEDIUM, voltas 1–28, 28 voltas de stint, idade inicial 0. BOT: SOFT, voltas 29–59, 31 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,068% por volta em 1 stints comparáveis; índice descritivo 12,5/100. Desgaste, combustível e gestão voluntária não isolados.",
+          "gomme": "marina-bay (2026, 17): Sequência observada: BOT: MEDIUM, voltas 1–28, 28 voltas de stint, idade inicial 0. BOT: SOFT, voltas 29–59, 31 voltas de stint, idade inicial 0. Deriva cronométrica relativa 0,068% por volta em 1 stint comparável; índice descritivo 12,5/100. Desgaste, combustível e gestão voluntária não isolados.",
           "affidabilita": "Resultado regular classificado; não demonstra fiabilidade mecânica absoluta."
         },
         "es": {
           "notaRisultato": "Singapur 2026, clasificación final FIA: P19; Clasificación Q21; Parrilla efectiva 18; 59 vueltas. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): BOT: Diferencia mediana 2,598% frente a vueltas comparables de otros pilotos: 27 vueltas, índice relativo 5,6/100. Un valor negativo indica tiempos inferiores a la referencia. ",
-          "gomme": "marina-bay (2026, 17): Secuencia observada: BOT: MEDIUM, vueltas 1–28, 28 vueltas de tanda, edad inicial 0. BOT: SOFT, vueltas 29–59, 31 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,068% por vuelta en 1 tandas comparables; índice descriptivo 12,5/100. Desgaste, combustible y gestión voluntaria no aislados.",
+          "gomme": "marina-bay (2026, 17): Secuencia observada: BOT: MEDIUM, vueltas 1–28, 28 vueltas de tanda, edad inicial 0. BOT: SOFT, vueltas 29–59, 31 vueltas de tanda, edad inicial 0. Deriva cronométrica relativa 0,068% por vuelta en 1 tanda comparable; índice descriptivo 12,5/100. Desgaste, combustible y gestión voluntaria no aislados.",
           "affidabilita": "Resultado regular clasificado; no demuestra fiabilidad mecánica absoluta."
         },
         "de": {
           "notaRisultato": "Singapur 2026, endgültige FIA-Klassifikation: P19; Qualifying Q21; Tatsächliche Startaufstellung 18; 59 Runden. Sprint: DNF.",
           "passoGara": "marina-bay (2026, 17): BOT: Median der Abweichung 2,598% zu vergleichbaren Runden anderer Fahrer: 27 Runden, relativer Index 5,6/100. Negativ bedeutet kürzere Zeiten als die Referenz. ",
-          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: BOT: MEDIUM, Runden 1–28, 28 Stint-Runden, anfängliches Reifenalter 0. BOT: SOFT, Runden 29–59, 31 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,068% pro Runde in 1 vergleichbaren Stints; deskriptiver Index 12,5/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
+          "gomme": "marina-bay (2026, 17): Beobachtete Abfolge: BOT: MEDIUM, Runden 1–28, 28 Stint-Runden, anfängliches Reifenalter 0. BOT: SOFT, Runden 29–59, 31 Stint-Runden, anfängliches Reifenalter 0. Relative Zeitentwicklung 0,068% pro Runde in 1 vergleichbaren Stint; deskriptiver Index 12,5/100. Verschleiß, Kraftstoff und bewusstes Management nicht isoliert.",
           "affidabilita": "Reguläres klassifiziertes Ergebnis; kein Nachweis absoluter mechanischer Zuverlässigkeit."
         }
       }
@@ -1147,9 +1147,9 @@
           "affidabilita": "Regular classified outcome; not proof of absolute mechanical reliability."
         },
         "fr": {
-          "notaRisultato": "Singapour 2026, classement final FIA: P17; Qualification Q20; Grille effective 17; 60 tours. Sprint: DNF.",
-          "passoGara": "marina-bay (2026, 17): PER: Écart médian 2,772% aux tours comparables des autres pilotes : 30 tours, indice relatif 0/100. Un écart négatif indique des temps inférieurs à la référence. ",
-          "gomme": "marina-bay (2026, 17): Séquence observée : PER : SOFT, tours 1–21, 21 tours de relais, âge initial 0. PER : MEDIUM, tours 22–38, 17 tours de relais, âge initial 0. PER : SOFT, tours 39–60, 22 tours de relais, âge initial 0. Dérive chronométrique relative -0% par tour sur 2 relais comparables; indice descriptif 68,8/100. Usure, carburant et gestion volontaire non isolés.",
+          "notaRisultato": "Singapour 2026, classement final FIA: P17 ; Qualification Q20 ; Grille effective 17 ; 60 tours. Sprint: DNF.",
+          "passoGara": "marina-bay (2026, 17): PER: Écart médian 2,772 % aux tours comparables des autres pilotes : 30 tours, indice relatif 0/100. Un écart négatif indique des temps inférieurs à la référence. ",
+          "gomme": "marina-bay (2026, 17): Séquence observée : PER : SOFT, tours 1–21, 21 tours de relais, âge initial 0. PER : MEDIUM, tours 22–38, 17 tours de relais, âge initial 0. PER : SOFT, tours 39–60, 22 tours de relais, âge initial 0. Dérive chronométrique relative -0 % par tour sur 2 relais comparables ; indice descriptif 68,8/100. Usure, carburant et gestion volontaire non isolés.",
           "affidabilita": "Résultat régulier classé ; ne prouve pas une fiabilité mécanique absolue."
         },
         "pt": {
@@ -1178,56 +1178,56 @@
       "scuderiaSlug": "mercedes",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): ANT: Delta mediano -0,971% rispetto ai giri confrontabili degli altri piloti: 24 giri, indice relativo 72,2/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): RUS: Delta mediano -1,181% rispetto ai giri confrontabili degli altri piloti: 13 giri, indice relativo 83,3/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ANT: SOFT, giri 1–23, 23 giri di stint, età iniziale 3. ANT: MEDIUM, giri 24–39, 16 giri di stint, età iniziale 0. ANT: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,002% per giro su 1 stint confrontabili; indice descrittivo 62,5/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: RUS: MEDIUM, giri 1–39, 39 giri di stint, età iniziale 0. RUS: SOFT, giri 40–62, 23 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,024% per giro su 1 stint confrontabili; indice descrittivo 50/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ANT: SOFT, giri 1–23, 23 giri di stint, età iniziale 3. ANT: MEDIUM, giri 24–39, 16 giri di stint, età iniziale 0. ANT: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,002% per giro su 1 stint confrontabile; indice descrittivo 62,5/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: RUS: MEDIUM, giri 1–39, 39 giri di stint, età iniziale 0. RUS: SOFT, giri 40–62, 23 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,024% per giro su 1 stint confrontabile; indice descrittivo 50/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "ferrari",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): HAM: Delta mediano -2,45% rispetto ai giri confrontabili degli altri piloti: 11 giri, indice relativo 100/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): LEC: Delta mediano -1,212% rispetto ai giri confrontabili degli altri piloti: 34 giri, indice relativo 94,4/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HAM: MEDIUM, giri 1–18, 18 giri di stint, età iniziale 0. HAM: SOFT, giri 19–62, 44 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,132% per giro su 1 stint confrontabili; indice descrittivo 0/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: LEC: SOFT, giri 1–24, 24 giri di stint, età iniziale 3. LEC: MEDIUM, giri 25–39, 15 giri di stint, età iniziale 0. LEC: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,08% per giro su 2 stint confrontabili; indice descrittivo 6,2/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: HAM: MEDIUM, giri 1–18, 18 giri di stint, età iniziale 0. HAM: SOFT, giri 19–62, 44 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,132% per giro su 1 stint confrontabile; indice descrittivo 0/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: LEC: SOFT, giri 1–24, 24 giri di stint, età iniziale 3. LEC: MEDIUM, giri 25–39, 15 giri di stint, età iniziale 0. LEC: SOFT, giri 40–62, 23 giri di stint, età iniziale 3. Deriva cronometrica relativa 0,08% per giro su 2 stint confrontabili; indice descrittivo 6,2/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "mclaren",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): NOR: Delta mediano -1,204% rispetto ai giri confrontabili degli altri piloti: 29 giri, indice relativo 88,9/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): PIA: Delta mediano -1,158% rispetto ai giri confrontabili degli altri piloti: 33 giri, indice relativo 77,8/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: NOR: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. NOR: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,019% per giro su 1 stint confrontabili; indice descrittivo 81,2/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: PIA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. PIA: MEDIUM, giri 34–41, 8 giri di stint, età iniziale 0. PIA: SOFT, giri 42–62, 21 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,027% per giro su 2 stint confrontabili; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: NOR: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. NOR: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,019% per giro su 1 stint confrontabile; indice descrittivo 81,2/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: PIA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. PIA: MEDIUM, giri 34–41, 8 giri di stint, età iniziale 0. PIA: SOFT, giri 42–62, 21 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,027% per giro su 2 stint confrontabili; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "red_bull",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): VER: Sessione acquisita: 0 giri confrontabili; campione sotto la soglia per un indice di passo.  marina-bay (2026, 17): HAD: Delta mediano -0,034% rispetto ai giri confrontabili degli altri piloti: 9 giri, indice relativo 44,4/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: VER: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. VER: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: HAD: MEDIUM, giri 1–1, 1 giri di stint, età iniziale 0. HAD: SOFT, giri 2–62, 61 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: VER: SOFT, giri 1–32, 32 giri di stint, età iniziale 0. VER: MEDIUM, giri 33–62, 30 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: HAD: MEDIUM, giri 1–1, 1 giro di stint, età iniziale 0. HAD: SOFT, giri 2–62, 61 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "rb",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): LAW: Delta mediano -0,411% rispetto ai giri confrontabili degli altri piloti: 46 giri, indice relativo 55,6/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): LIN: Delta mediano 0,285% rispetto ai giri confrontabili degli altri piloti: 14 giri, indice relativo 33,3/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: LAW: SOFT, giri 1–31, 31 giri di stint, età iniziale 3. LAW: MEDIUM, giri 32–62, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,002% per giro su 2 stint confrontabili; indice descrittivo 75/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: LIN: MEDIUM, giri 1–26, 26 giri di stint, età iniziale 0. LIN: SOFT, giri 27–61, 35 giri di stint, età iniziale 3. Deriva cronometrica relativa -0,027% per giro su 1 stint confrontabili; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: LAW: SOFT, giri 1–31, 31 giri di stint, età iniziale 3. LAW: MEDIUM, giri 32–62, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,002% per giro su 2 stint confrontabili; indice descrittivo 75/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: LIN: MEDIUM, giri 1–26, 26 giri di stint, età iniziale 0. LIN: SOFT, giri 27–61, 35 giri di stint, età iniziale 3. Deriva cronometrica relativa -0,027% per giro su 1 stint confrontabile; indice descrittivo 90,6/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "alpine",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): GAS: Delta mediano -0,812% rispetto ai giri confrontabili degli altri piloti: 16 giri, indice relativo 66,7/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): COL: Delta mediano -0,208% rispetto ai giri confrontabili degli altri piloti: 18 giri, indice relativo 50/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: GAS: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. GAS: SOFT, giri 30–61, 32 giri di stint, età iniziale 3. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: COL: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,044% per giro su 1 stint confrontabili; indice descrittivo 25/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: GAS: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. GAS: SOFT, giri 30–61, 32 giri di stint, età iniziale 3. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: COL: MEDIUM, giri 1–29, 29 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,044% per giro su 1 stint confrontabile; indice descrittivo 25/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "haas",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): BEA: Delta mediano -0,02% rispetto ai giri confrontabili degli altri piloti: 33 giri, indice relativo 38,9/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): OCO: Delta mediano 0,464% rispetto ai giri confrontabili degli altri piloti: 42 giri, indice relativo 27,8/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BEA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. BEA: MEDIUM, giri 34–61, 28 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,009% per giro su 1 stint confrontabili; indice descrittivo 56,2/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: OCO: SOFT, giri 1–28, 28 giri di stint, età iniziale 0. OCO: MEDIUM, giri 29–61, 33 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,05% per giro su 2 stint confrontabili; indice descrittivo 18,8/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BEA: SOFT, giri 1–33, 33 giri di stint, età iniziale 0. BEA: MEDIUM, giri 34–61, 28 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,009% per giro su 1 stint confrontabile; indice descrittivo 56,2/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: OCO: SOFT, giri 1–28, 28 giri di stint, età iniziale 0. OCO: MEDIUM, giri 29–61, 33 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,05% per giro su 2 stint confrontabili; indice descrittivo 18,8/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "audi",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): BOR: Sessione acquisita: 0 giri confrontabili; campione sotto la soglia per un indice di passo.  marina-bay (2026, 17): HUL: Delta mediano -0,772% rispetto ai giri confrontabili degli altri piloti: 21 giri, indice relativo 61,1/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BOR: MEDIUM, giri 1–7, 7 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: HUL: MEDIUM, giri 1–30, 30 giri di stint, età iniziale 0. HUL: SOFT, giri 31–62, 32 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,035% per giro su 1 stint confrontabili; indice descrittivo 37,5/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BOR: MEDIUM, giri 1–7, 7 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: HUL: MEDIUM, giri 1–30, 30 giri di stint, età iniziale 0. HUL: SOFT, giri 31–62, 32 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,035% per giro su 1 stint confrontabile; indice descrittivo 37,5/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
@@ -1241,14 +1241,14 @@
       "scuderiaSlug": "aston_martin",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): ALO: Sessione acquisita: 6 giri confrontabili; campione sotto la soglia per un indice di passo.  marina-bay (2026, 17): STR: Delta mediano 1,164% rispetto ai giri confrontabili degli altri piloti: 19 giri, indice relativo 16,7/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ALO: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. ALO: MEDIUM, giri 2–61, 60 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: STR: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. STR: MEDIUM, giri 2–36, 35 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,039% per giro su 1 stint confrontabili; indice descrittivo 100/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: ALO: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. ALO: MEDIUM, giri 2–61, 60 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. marina-bay (2026, 17): Sequenza osservata: STR: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. STR: MEDIUM, giri 2–36, 35 giri di stint, età iniziale 0. Deriva cronometrica relativa -0,039% per giro su 1 stint confrontabile; indice descrittivo 100/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     },
     {
       "scuderiaSlug": "cadillac",
       "notaRisultato": "",
       "passoGara": "marina-bay (2026, 17): BOT: Delta mediano 2,598% rispetto ai giri confrontabili degli altri piloti: 27 giri, indice relativo 5,6/100. Un delta negativo indica tempi inferiori al riferimento.  marina-bay (2026, 17): PER: Delta mediano 2,772% rispetto ai giri confrontabili degli altri piloti: 30 giri, indice relativo 0/100. Un delta negativo indica tempi inferiori al riferimento. ",
-      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BOT: MEDIUM, giri 1–28, 28 giri di stint, età iniziale 0. BOT: SOFT, giri 29–59, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,068% per giro su 1 stint confrontabili; indice descrittivo 12,5/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: PER: SOFT, giri 1–21, 21 giri di stint, età iniziale 0. PER: MEDIUM, giri 22–38, 17 giri di stint, età iniziale 0. PER: SOFT, giri 39–60, 22 giri di stint, età iniziale 0. Deriva cronometrica relativa -0% per giro su 2 stint confrontabili; indice descrittivo 68,8/100. Non isola usura, carburante o gestione volontaria.",
+      "gestioneGomme": "marina-bay (2026, 17): Sequenza osservata: BOT: MEDIUM, giri 1–28, 28 giri di stint, età iniziale 0. BOT: SOFT, giri 29–59, 31 giri di stint, età iniziale 0. Deriva cronometrica relativa 0,068% per giro su 1 stint confrontabile; indice descrittivo 12,5/100. Non isola usura, carburante o gestione volontaria. marina-bay (2026, 17): Sequenza osservata: PER: SOFT, giri 1–21, 21 giri di stint, età iniziale 0. PER: MEDIUM, giri 22–38, 17 giri di stint, età iniziale 0. PER: SOFT, giri 39–60, 22 giri di stint, età iniziale 0. Deriva cronometrica relativa -0% per giro su 2 stint confrontabili; indice descrittivo 68,8/100. Non isola usura, carburante o gestione volontaria.",
       "affidabilita": ""
     }
   ],

@@ -22,7 +22,7 @@ module.exports = Object.freeze({
   pescara: gp('di Pescara', 'Pescara', 'de Pescara', 'de Pescara', 'de Pescara', 'von Pescara'),
   russia: gp('di Russia', 'Russian', 'de Russie', 'da Rússia', 'de Rusia', 'von Russland'),
   sakhir: gp('di Sakhir', 'Sakhir', 'de Sakhir', 'de Sakhir', 'de Sakhir', 'von Sakhir'),
-  'san-marino': gp('di San Marino', 'San Marino', 'de Saint-Marin', 'de São Marino', 'de San Marino', 'von San Marino'),
+  'san-marino': gp('di San Marino', 'San Marino', 'de Saint-Marin', 'de São Marinho', 'de San Marino', 'von San Marino'),
   'south-africa': gp('del Sudafrica', 'South African', "d'Afrique du Sud", 'da África do Sul', 'de Sudáfrica', 'von Südafrika'),
   styria: gp('di Stiria', 'Styrian', 'de Styrie', 'da Estíria', 'de Estiria', 'der Steiermark'),
   sweden: gp('di Svezia', 'Swedish', 'de Suède', 'da Suécia', 'de Suecia', 'von Schweden'),

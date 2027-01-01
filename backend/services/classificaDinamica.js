@@ -8,6 +8,7 @@ const meteoGareCorrenti = () => meteoGareBase;
 const { CRITERI: CRITERI_V2 } = require("./similaritaCircuiti");
 const catalogoSomiglianzaBase = require("../data/similarita-circuiti-v3.json");
 const { VERSIONE: VERSIONE_SOMIGLIANZA, CRITERI, confrontaCircuiti } = require("./similaritaCircuitiV3");
+const { nomeCriterio, traduciDettagli } = require("../i18n/criteriCircuito");
 const { regolare } = require("./overallSemantici");
 const { testiPrevisione } = require("../i18n/previsioni");
 const { valoreLocalizzato } = require("../i18n/lingue");
@@ -455,7 +456,8 @@ function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisi
   const classificaScuderie = creaClassificaScuderie({ ctx, gp, campioni, scuderie, classificaPiloti: classificaFinale,
     valutazioniPiloti, analisiTeam, catalogo, testi, lingua, indiciQualifica });
   const confronti = [...ctx.confronti.values()].map(({ circuito, ...c }) =>
-    ({ slug: circuito.slug, circuitId: circuito.circuitId, nome: circuito.nome, round: circuito.round, ...c }))
+    ({ slug: circuito.slug, circuitId: circuito.circuitId, nome: circuito.nome, round: circuito.round, ...c,
+      dettagli: traduciDettagli(c.dettagli, lingua) }))
     .sort((x, y) => y.similaritaPercentuale - x.similaritaPercentuale);
   return {
     lingua, aggiornatoIl: new Date().toISOString(), calcolatoIl: new Date().toISOString(),
@@ -467,7 +469,7 @@ function creaClassificaDinamica({ gara, piloti, scuderie, analisiPiloti, analisi
       pesoPercentuale: pesoSabato } : { disponibile: false, fonte: null, aggiornatoIl: null, pesoPercentuale: 0 },
     circuitiSimili: confronti.filter(c => c.round !== null && c.round < gp.round).slice(0, 2),
     confrontoCircuiti: { metodo: VERSIONE_SOMIGLIANZA,
-      pesoInClassificaPercentuale: PESI_DINAMICI.compatibilitaVetturaCircuito + PESI_DINAMICI.compatibilitaPilotaCircuito, criteri: CRITERI.map(c => ({ chiave: c.chiave, nome: c.nome,
+      pesoInClassificaPercentuale: PESI_DINAMICI.compatibilitaVetturaCircuito + PESI_DINAMICI.compatibilitaPilotaCircuito, criteri: CRITERI.map(c => ({ chiave: c.chiave, nome: nomeCriterio(c.chiave, lingua),
       pesoPercentuale: arrotonda(c.pesoPercentuale, 4) })), confronti },
     pesi: [...Object.entries(PESI_DINAMICI).map(([k, p]) => [k, arrotonda(p * 100 / TOTALE_PESI * (indiciQualifica ? 1 - pesoSabato / 100 : 1))]),
       ...(indiciQualifica ? [["qualificaGp", pesoSabato]] : []), ...CHIAVI_LEGACY.map(k => [k, 0])]

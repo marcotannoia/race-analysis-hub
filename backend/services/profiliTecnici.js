@@ -1,6 +1,7 @@
 const profili = require("../data/profili-tecnici-2026.json");
 const traduzioni = require("../i18n/profiliTecnici.json");
 const circuiti = require("../data/circuiti-tecnici-2026.json");
+const { traduciProvenienza } = require("../i18n/criteriCircuito");
 
 function ordinaCapacita(capacita) {
   return profili.dimensioni
@@ -96,7 +97,7 @@ function creaProfiloCircuito(garaSlug, scuderie, datiLiveFia = null, lingua = "i
     metodo: traduzioni[lingua]?.metodoCircuito ?? circuiti.metadati.metodo,
     fp1At: circuito.fp1At,
     dati: { ...circuito.dati },
-    ...(circuito.provenienzaDati ? {provenienzaDati:circuito.provenienzaDati} : {}),
+    ...(circuito.provenienzaDati ? {provenienzaDati:traduciProvenienza(circuito.provenienzaDati,lingua)} : {}),
     caratteristiche: [...(traduzioni[lingua]?.circuiti[garaSlug] ?? circuito.caratteristiche)],
     puntiSorpassoPrincipali: circuito.puntiSorpassoPrincipali,
     richieste: circuiti.dimensioni.map((dimensione) => ({

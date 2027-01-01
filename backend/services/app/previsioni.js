@@ -2,6 +2,7 @@
 const dati = require('./dati'), cal = require('./calendario'), statoApp = require('./stato'), calcoli = require('./calcoli'), pisteAdatte = require('./pisteAdatte'), affinita = require('./affinita');
 const { ErroreApp } = require('./errore');
 const { nomeGp, nomeStorico } = require('../../i18n/app');
+const { metodo: testoMetodo } = require('../../i18n/metodi');
 const { arrotonda, media } = calcoli;
 const iscritti = require('./iscritti');
 const { ELENCO, STAGIONE, idDaSlug, idScuderiaDaSlug, idDi } = iscritti;
@@ -79,7 +80,7 @@ async function campionato(lingua) {
   return { anno, gareDisputate: corse.size, gareRestanti: restanti.length, sprintRestanti: restanti.filter((g) => g.sprint).length, puntiDisponibili: { piloti: massimo, scuderie: massimoS }, simulazioni: o.simulazioni,
     piloti: o.piloti.map((r) => ({ ...r, pilota: a.pilota(r.pilota), scuderia: a.scuderia(r.scuderia), distaccoDalPrimo: leader - r.puntiAttuali, puoAncoraVincere: r.puntiAttuali + massimo >= leader })),
     scuderie: o.scuderie.map((r) => { const x = mancanti.get(r.scuderia) || 0, ora = squadra.get(r.scuderia) || 0; return { ...r, scuderia: a.scuderia(r.scuderia), puntiAttuali: ora, puntiAttesi: r.puntiAttesi + x, puntiMinimi: r.puntiMinimi + x, puntiMassimi: r.puntiMassimi + x, distaccoDalPrimo: leaderS - ora, puoAncoraVincere: ora + massimoS >= leaderS }; }),
-    metodo: 'Ogni gara restante è simulata partendo dalla forza attesa per il prossimo GP; la forza delle scuderie cambia nel corso della stagione quanto è cambiata in media dal 2014.' };
+    metodo: testoMetodo('campionato', lingua) };
 }
 
 // Attese delle gare nuove: salvate prima della gara, completate con i risultati dopo.
@@ -95,7 +96,7 @@ async function sorprese({ anno, round }, lingua) {
   const nomi = new Map((await dati.gare(scelto)).map((g) => [g.round, nomeStorico(g.gpId, g.nomeGpBreve, lingua)]));
   const v = gare.flatMap((g) => corretti(g).map((r) => ({ ...r, round: g.round, circuitId: g.circuitId }))), per = [...Map.groupBy(v, (r) => r.pilota)].filter(([, x]) => round || x.length >= Math.min(5, gare.length)).map(([p, x]) => ({ pilota: a.pilota(p), scuderia: a.scuderia(x.at(-1).scuderia), gare: x.length, scartoMedio: arrotonda(media(x.map((r) => r.corretto)), 2), ...(round ? { atteso: x[0].attesa, arrivo: x[0].arrivo } : {}) })).sort((x, y) => y.scartoMedio - x.scartoMedio);
   const singola = (r) => ({ pilota: a.pilota(r.pilota), round: r.round, circuitoId: r.circuitId, gp: nomi.get(r.round) ?? null, atteso: r.attesa, arrivo: r.arrivo, scarto: r.scarto }), ordinate = [...v].sort((x, y) => y.corretto - x.corretto);
-  return { anno: scelto, round: round ?? null, gare: gare.length, sorprese: per.filter((r) => r.scartoMedio > 0).slice(0, 5), delusioni: per.filter((r) => r.scartoMedio < 0).reverse().slice(0, 5), migliorGara: ordinate[0] ? singola(ordinate[0]) : null, peggiorGara: ordinate.length ? singola(ordinate.at(-1)) : null, metodo: 'Posizioni guadagnate rispetto alla previsione del giovedì, confrontate con quelle tipiche di chi aveva la stessa attesa. Conta solo chi arriva regolarmente.' };
+  return { anno: scelto, round: round ?? null, gare: gare.length, sorprese: per.filter((r) => r.scartoMedio > 0).slice(0, 5), delusioni: per.filter((r) => r.scartoMedio < 0).reverse().slice(0, 5), migliorGara: ordinate[0] ? singola(ordinate[0]) : null, peggiorGara: ordinate.length ? singola(ordinate.at(-1)) : null, metodo: testoMetodo('sorprese', lingua) };
 }
 
 const GARE_MINIME = 8; // sotto questa soglia un pilota resta fra i "senza storico"
@@ -135,6 +136,6 @@ async function favorevole({ gare = 5, pilota = null, scuderia = null }, lingua) 
   const righe = STAGIONE.map(({ slug: p }) => { const mie = tendenze.get(idDaSlug[p]) || [], d = prossime.map((g) => { const x = affinita.valore(mie, g.circuitId); return { round: g.round, circuitoId: g.circuitId, gp: nomeGp(g.circuitId, lingua), tendenza: x.valore, sessioniOsservate: x.sessioni, overall: v.find((r) => r.pilota === p && r.circuitId === g.circuitId)?.overall ?? null }; }), tendenzeNote = d.map((y) => y.tendenza);
     return { slug: p, scuderia: ELENCO[p], indiceFavore: mediaNota(tendenzeNote), gareConDati: tendenzeNote.filter((y) => y !== null).length, gare: d }; }).sort(perFavore);
   const squadre = [...Map.groupBy(righe, (r) => r.scuderia)].map(([s, x]) => ({ s, indiceFavore: mediaNota(x.map((r) => r.indiceFavore)), pilotiConDati: x.filter((r) => r.indiceFavore !== null).length })).sort(perFavore);
-  return { anno: cal.stagione(), prossimeGare: prossime.map((g) => ({ round: g.round, circuitoId: g.circuitId, gp: nomeGp(g.circuitId, lingua) })), piloti: righe.filter((r) => (!sp || r.slug === sp) && (!ss || r.scuderia === ss)).map(({ slug, scuderia: s, ...r }) => ({ pilota: vista(slug), scuderiaSlug: s, ...r })), scuderie: squadre.filter((r) => !ss || r.s === ss).map((r) => ({ scuderia: a.scuderia(idScuderiaDaSlug[r.s]), indiceFavore: r.indiceFavore, pilotiConDati: r.pilotiConDati })), accuratezzaPercentuale: affinita.ACCURATEZZA, metodo: 'Quanto il pilota ha reso su quelle piste rispetto alla sua media della stessa stagione e scuderia. Zero è neutro. È un indizio debole, non una previsione.' };
+  return { anno: cal.stagione(), prossimeGare: prossime.map((g) => ({ round: g.round, circuitoId: g.circuitId, gp: nomeGp(g.circuitId, lingua) })), piloti: righe.filter((r) => (!sp || r.slug === sp) && (!ss || r.scuderia === ss)).map(({ slug, scuderia: s, ...r }) => ({ pilota: vista(slug), scuderiaSlug: s, ...r })), scuderie: squadre.filter((r) => !ss || r.s === ss).map((r) => ({ scuderia: a.scuderia(idScuderiaDaSlug[r.s]), indiceFavore: r.indiceFavore, pilotiConDati: r.pilotiConDati })), accuratezzaPercentuale: affinita.ACCURATEZZA, metodo: testoMetodo('favorevole', lingua) };
 }
 module.exports = { conPenalita, classificaTitolari, weekend, simulatore, campionato, sorprese, consigli, favorevole };

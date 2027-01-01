@@ -22,7 +22,7 @@ const testi = {
   en: {
     ignoto: "Not determinable", griglia: "grid", giri: "laps", causa: "F1DB reason",
     assente: "No documented F1 participation at this circuit in this edition.",
-    nota: "Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
+    nota: "Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
     passo: "Race pace not measured: comparable laps by compound, tyre age, traffic and neutralisations are missing. The final result does not measure lap speed.",
     gomme: "Tyre management not measured: comparable stints and times are missing. Positions gained, stops and the final result do not isolate degradation.",
     aggiornamenti: "Upgrade benefit not measured. Declared or fitted components do not prove an isolated gain; specification for this car and GP requires verification.",
@@ -41,21 +41,21 @@ const testi = {
   fr: {
     ignoto: "Non déterminable", griglia: "grille", giri: "tours", causa: "cause F1DB",
     assente: "Aucune participation F1 documentée sur ce circuit pour cette édition.",
-    nota: "Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
+    nota: "Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
     passo: "Rythme de course non mesuré : il manque des tours comparables par gomme, âge des pneus, trafic et neutralisations. Le résultat final ne mesure pas la vitesse au tour.",
     gomme: "Gestion des pneus non mesurée : relais et temps comparables manquants. Positions gagnées, arrêts et résultat final n'isolent pas la dégradation.",
-    aggiornamenti: "Bénéfice des évolutions non mesuré. Pièces déclarées ou installées ne prouvent pas un gain isolé; spécification pour cette voiture et ce GP à vérifier.",
-    stagione: "Résultats 2026 jusqu'à la limite temporelle indiquée; rendement et qualifications sont des indices de résultats, pas de rythme ou de capacités techniques.",
-    conclusione: "Indice descriptif expérimental des résultats : {indice}/100; position {posizione}/{totale} dans le modèle sémantique. Estimation, pas probabilité. Rythme, pneus et bénéfice des évolutions non mesurés.",
+    aggiornamenti: "Bénéfice des évolutions non mesuré. Pièces déclarées ou installées ne prouvent pas un gain isolé ; spécification pour cette voiture et ce GP à vérifier.",
+    stagione: "Résultats 2026 jusqu'à la limite temporelle indiquée ; rendement et qualifications sont des indices de résultats, pas de rythme ou de capacités techniques.",
+    conclusione: "Indice descriptif expérimental des résultats : {indice}/100 ; position {posizione}/{totale} dans le modèle sémantique. C'est une estimation, pas une probabilité. Rythme, pneus et bénéfice des évolutions non mesurés.",
     retro: "Calcul rétrospectif avec les données sportives antérieures à ce GP, pas une prévision sauvegardée avant la course.",
-    affidabilita: "Résultats réguliers : {completate}/{partenze} départs ({percentuale}%). Inclut incidents et disqualifications; ne mesure pas la fiabilité mécanique.",
+    affidabilita: "Résultats réguliers : {completate}/{partenze} départs ({percentuale} %). Inclut incidents et disqualifications ; ne mesure pas la fiabilité mécanique.",
     confidenza: "Non calibrée : précision évaluée par comparaison historique, sans garantie pour ce GP.",
-    strategia: "Gommes {mescole}. Stratégie et dégradation à vérifier dans les conditions du week-end; nombre d'arrêts indéterminé.",
+    strategia: "Gommes {mescole}. Stratégie et dégradation à vérifier dans les conditions du week-end ; nombre d'arrêts indéterminé.",
     compoundUnknown: "pas encore confirmées dans cette vérification",
     outsider: "Écarts possibles par rapport à l'indice : météo, pénalités, stratégie, incidents et évolutions non mesurées.",
     rischio: "Risques du week-end à vérifier : météo, neutralisations, pénalités, prescriptions pneus et fiabilité. Aucune fréquence spécifique certifiée.",
-    favorevoli: "Ordre descriptif du modèle sémantique, pas probabilités de victoire : ",
-    difficolta: "Indices descriptifs les plus faibles, pas résultats certains : ",
+    favorevoli: "Ordre descriptif du modèle sémantique, pas des probabilités de victoire : ",
+    difficolta: "Indices descriptifs les plus faibles, pas des résultats certains : ",
   },
   pt: {
     ignoto: "Não determinável", griglia: "grelha", giri: "voltas", causa: "causa F1DB",
@@ -79,11 +79,11 @@ const testi = {
   es: {
     ignoto: "No determinable", griglia: "parrilla", giri: "vueltas", causa: "causa F1DB",
     assente: "Ninguna participación F1 documentada en este circuito en esta edición.",
-    nota: "Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+    nota: "El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
     passo: "Ritmo de carrera no medido: faltan vueltas comparables por compuesto, edad de neumáticos, tráfico y neutralizaciones. El resultado final no mide la velocidad por vuelta.",
     gomme: "Gestión de neumáticos no medida: faltan tandas y tiempos comparables. Posiciones ganadas, paradas y resultado final no aíslan la degradación.",
     aggiornamenti: "Beneficio de las actualizaciones no medido. Componentes declarados o instalados no demuestran una ganancia aislada; especificación para este coche y GP por verificar.",
-    stagione: "Resultados de 2026 hasta el límite temporal indicado; rendimiento y calificación son índices de resultados, no de ritmo o capacidades técnicas.",
+    stagione: "Resultados de 2026 hasta el límite temporal indicado; rendimiento y clasificación son índices de resultados, no de ritmo o capacidades técnicas.",
     conclusione: "Índice descriptivo experimental de resultados: {indice}/100; posición {posizione}/{totale} en el modelo semántico. Estimación, no probabilidad. Ritmo, neumáticos y beneficio de actualizaciones no medidos.",
     retro: "Cálculo retrospectivo con datos deportivos anteriores a este GP, no una predicción guardada antes de la carrera.",
     affidabilita: "Resultados regulares: {completate}/{partenze} salidas ({percentuale}%). Incluye incidentes y descalificaciones; no mide la fiabilidad mecánica.",
@@ -98,7 +98,7 @@ const testi = {
   de: {
     ignoto: "Nicht bestimmbar", griglia: "Startplatz", giri: "Runden", causa: "F1DB-Ursache",
     assente: "Keine dokumentierte F1-Teilnahme auf dieser Strecke bei dieser Ausgabe.",
-    nota: "Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+    nota: "Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
     passo: "Renntempo nicht gemessen: vergleichbare Runden nach Mischung, Reifenalter, Verkehr und Neutralisationen fehlen. Das Endergebnis misst keine Rundengeschwindigkeit.",
     gomme: "Reifenmanagement nicht gemessen: vergleichbare Stints und Zeiten fehlen. Gewonnene Positionen, Stopps und Endergebnis isolieren den Reifenabbau nicht.",
     aggiornamenti: "Nutzen der Updates nicht gemessen. Gemeldete oder eingebaute Teile beweisen keinen isolierten Gewinn; Spezifikation für dieses Auto und diesen GP zu prüfen.",
@@ -115,7 +115,12 @@ const testi = {
     difficolta: "Niedrigste deskriptive Indizes, keine sicheren Ergebnisse: ",
   },
 };
+// {n} inserisce un valore; {n|uno|molti} sceglie singolare o plurale dallo stesso valore.
+// {n||uno|molti} usa il singolare anche per lo zero, come in francese.
 function formatta(testo, valori) {
-  return testo.replace(/\{(\w+)\}/g, (_, k) => String(valori[k] ?? "—"));
+  return testo
+    .replace(/\{(\w+)(\|?)\|([^|}]*)\|([^}]*)\}/g, (_, k, zero, uno, molti) =>
+      (String(valori[k]) === "1" || (zero && String(valori[k]) === "0") ? uno : molti))
+    .replace(/\{(\w+)\}/g, (_, k) => String(valori[k] ?? "—"));
 }
 module.exports = { testi, formatta };

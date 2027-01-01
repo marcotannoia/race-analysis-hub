@@ -949,7 +949,7 @@
      "fonti": [
       "https://www.the-race.com/formula-1/gary-anderson-explains-top-f1-teams-monaco-wing-packages.md"
      ],
-     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Gary Anderson: ala con piu carico e resistenza di ogni altra pista."
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Gary Anderson: ala con più carico e resistenza di ogni altra pista."
     },
     "zoneRettilineo": {
      "valore": 0,
@@ -2076,7 +2076,7 @@
      "fonti": [
       "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2025-italian-grand-prix.4HiHxhtZYqq5rxAql7JwPW"
      ],
-     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2025: configurazione col carico piu basso della stagione. Nel 2026 McLaren indica il Messico come piu basso (carico effettivo)."
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Pirelli 2025: configurazione col carico più basso della stagione. Nel 2026 McLaren indica il Messico come più basso (carico effettivo)."
     },
     "zoneRettilineo": {
      "valore": 4,
@@ -2523,7 +2523,7 @@
      "fonti": [
       "https://au.motorsport.com/f1/news/malaysian-gp-renault-engineering-preview/1209506/"
      ],
-     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. excerpt; anteprima Renault d'epoca: da medio ad alto, simile a Melbourne. Letto: Mercedes 2026, molto carico malgrado i due rettilinei."
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Anteprima Renault d'epoca: da medio ad alto, simile a Melbourne. Mercedes 2026: molto carico malgrado i due rettilinei."
     },
     "zoneRettilineo": {
      "valore": 4,
@@ -3006,7 +3006,7 @@
      "fonti": [
       "https://www.the-race.com/formula-1/gary-anderson-how-f1s-big-four-have-dealt-with-mexicos-demands.md"
      ],
-     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. CASO SPECIALE: ala da massimo carico ma carico EFFETTIVO molto basso per altitudine (circa -25% secondo The Race; McLaren 2026: circa -20%, nettamente la pista col carico piu basso)."
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Caso speciale: ala da massimo carico ma carico effettivo molto basso per altitudine (circa -25% secondo The Race; McLaren 2026: circa -20%, nettamente la pista col carico più basso)."
     },
     "zoneRettilineo": {
      "valore": 3,
@@ -3489,7 +3489,7 @@
      "fonti": [
       "https://www.mercedesamgf1.com/news/what-can-we-expect-from-the-losail-international-circuit"
      ],
-     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Mercedes 2021: curve veloci, carico elevato, fra le piste piu sensibili al carico."
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. Mercedes 2021: curve veloci, carico elevato, fra le piste più sensibili al carico."
     },
     "zoneRettilineo": {
      "valore": 4,
@@ -3932,7 +3932,7 @@
      "fonti": [
       "https://www.mclaren.com/racing/formula-1/2025/saudi-arabian-grand-prix/the-saudi-arabian-gp-briefing-powered-by-google-cloud/"
      ],
-     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: tra le ali da medio e basso carico, piu vicino al basso."
+     "metodo": "Assetto alare indicato dalla fonte, su sette livelli. McLaren 2025: tra le ali da medio e basso carico, più vicino al basso."
     }
    }
   }

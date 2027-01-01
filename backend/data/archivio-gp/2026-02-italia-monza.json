@@ -24,34 +24,34 @@
           "affidabilita": "P1; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P1 / Q7; grid 19; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): ANT: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P1 / Q7; grid 19; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): ANT: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: ANT: HARD, laps 1–3, 3 stint laps, initial tyre age 0. ANT: MEDIUM, laps 4–28, 25 stint laps, initial tyre age 0. ANT: MEDIUM, laps 29–53, 25 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P1; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P1; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P1 / Q7; grille 19; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): ANT: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : ANT : HARD, tours 1–3, 3 tours de relais, âge initial 0. ANT : MEDIUM, tours 4–28, 25 tours de relais, âge initial 0. ANT : MEDIUM, tours 29–53, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P1; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P1 / Q7 ; grille 19 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): ANT: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : ANT : HARD, tours 1–3, 3 tours de relais, âge initial 0. ANT : MEDIUM, tours 4–28, 25 tours de relais, âge initial 0. ANT : MEDIUM, tours 29–53, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P1 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P1 / Q7; grelha 19; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): ANT: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): ANT: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: ANT: HARD, voltas 1–3, 3 voltas de stint, idade inicial 0. ANT: MEDIUM, voltas 4–28, 25 voltas de stint, idade inicial 0. ANT: MEDIUM, voltas 29–53, 25 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P1; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P1 / Q7; parrilla 19; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): ANT: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P1 / Q7; parrilla 19; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): ANT: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: ANT: HARD, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. ANT: MEDIUM, vueltas 4–28, 25 vueltas de tanda, edad inicial 0. ANT: MEDIUM, vueltas 29–53, 25 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P1; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P1; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P1 / Q7; Startplatz 19; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P1 / Q7; Startplatz 19; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): ANT: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: ANT: HARD, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. ANT: MEDIUM, Runden 4–28, 25 Stint-Runden, anfängliches Reifenalter 0. ANT: MEDIUM, Runden 29–53, 25 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P1; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P1; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P1 / Q7; griglia 19; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -80,34 +80,34 @@
           "affidabilita": "P2; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P2 / Q2; grid 2; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): RUS: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P2 / Q2; grid 2; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): RUS: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: RUS: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. RUS: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P2; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P2; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P2 / Q2; grille 2; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): RUS: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : RUS : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. RUS : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P2; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P2 / Q2 ; grille 2 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): RUS: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : RUS : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. RUS : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P2 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P2 / Q2; grelha 2; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): RUS: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): RUS: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: RUS: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. RUS: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P2; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P2 / Q2; parrilla 2; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): RUS: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P2 / Q2; parrilla 2; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): RUS: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: RUS: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. RUS: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P2; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P2; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P2 / Q2; Startplatz 2; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P2 / Q2; Startplatz 2; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): RUS: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: RUS: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. RUS: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P2; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P2; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P2 / Q2; griglia 2; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -136,34 +136,34 @@
           "affidabilita": "P3; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P3 / Q6; grid 5; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): VER: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P3 / Q6; grid 5; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): VER: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: VER: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. VER: MEDIUM, laps 4–28, 25 stint laps, initial tyre age 0. VER: HARD, laps 29–53, 25 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P3; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P3; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P3 / Q6; grille 5; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): VER: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : VER : SOFT, tours 1–3, 3 tours de relais, âge initial 0. VER : MEDIUM, tours 4–28, 25 tours de relais, âge initial 0. VER : HARD, tours 29–53, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P3; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P3 / Q6 ; grille 5 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): VER: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : VER : SOFT, tours 1–3, 3 tours de relais, âge initial 0. VER : MEDIUM, tours 4–28, 25 tours de relais, âge initial 0. VER : HARD, tours 29–53, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P3 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P3 / Q6; grelha 5; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): VER: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): VER: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: VER: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. VER: MEDIUM, voltas 4–28, 25 voltas de stint, idade inicial 0. VER: HARD, voltas 29–53, 25 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P3; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P3 / Q6; parrilla 5; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): VER: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P3 / Q6; parrilla 5; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): VER: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: VER: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. VER: MEDIUM, vueltas 4–28, 25 vueltas de tanda, edad inicial 0. VER: HARD, vueltas 29–53, 25 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P3; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P3; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P3 / Q6; Startplatz 5; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P3 / Q6; Startplatz 5; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): VER: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: VER: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. VER: MEDIUM, Runden 4–28, 25 Stint-Runden, anfängliches Reifenalter 0. VER: HARD, Runden 29–53, 25 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P3; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P3; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P3 / Q6; griglia 5; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -192,34 +192,34 @@
           "affidabilita": "P4; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P4 / Q9; grid 8; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): NOR: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P4 / Q9; grid 8; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): NOR: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: NOR: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. NOR: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P4; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P4; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P4 / Q9; grille 8; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): NOR: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : NOR : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. NOR : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P4; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P4 / Q9 ; grille 8 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): NOR: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : NOR : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. NOR : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P4 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P4 / Q9; grelha 8; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): NOR: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): NOR: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: NOR: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. NOR: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P4; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P4 / Q9; parrilla 8; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): NOR: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P4 / Q9; parrilla 8; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): NOR: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: NOR: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. NOR: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P4; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P4; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P4 / Q9; Startplatz 8; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P4 / Q9; Startplatz 8; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): NOR: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: NOR: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. NOR: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P4; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P4; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P4 / Q9; griglia 8; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -248,34 +248,34 @@
           "affidabilita": "P5; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P5 / Q3; grid 6; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): PIA: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P5 / Q3; grid 6; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): PIA: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: PIA: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. PIA: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P5; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P5; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P5 / Q3; grille 6; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): PIA: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : PIA : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. PIA : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P5; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P5 / Q3 ; grille 6 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): PIA: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : PIA : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. PIA : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P5 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P5 / Q3; grelha 6; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): PIA: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): PIA: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: PIA: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. PIA: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P5; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P5 / Q3; parrilla 6; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): PIA: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P5 / Q3; parrilla 6; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): PIA: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: PIA: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. PIA: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P5; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P5; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P5 / Q3; Startplatz 6; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P5 / Q3; Startplatz 6; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): PIA: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: PIA: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. PIA: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P5; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P5; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P5 / Q3; griglia 6; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -304,34 +304,34 @@
           "affidabilita": "P6; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P6 / Q5; grid 4; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): HAM: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P6 / Q5; grid 4; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): HAM: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: HAM: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. HAM: MEDIUM, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P6; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P6; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P6 / Q5; grille 4; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): HAM: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : HAM : SOFT, tours 1–3, 3 tours de relais, âge initial 0. HAM : MEDIUM, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P6; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P6 / Q5 ; grille 4 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): HAM: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : HAM : SOFT, tours 1–3, 3 tours de relais, âge initial 0. HAM : MEDIUM, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P6 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P6 / Q5; grelha 4; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): HAM: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): HAM: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: HAM: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. HAM: MEDIUM, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P6; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P6 / Q5; parrilla 4; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): HAM: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P6 / Q5; parrilla 4; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): HAM: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: HAM: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. HAM: MEDIUM, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P6; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P6; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P6 / Q5; Startplatz 4; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P6 / Q5; Startplatz 4; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): HAM: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: HAM: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. HAM: MEDIUM, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P6; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P6; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P6 / Q5; griglia 4; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -360,34 +360,34 @@
           "affidabilita": "P7; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P7 / Q1; grid 1; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): GAS: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P7 / Q1; grid 1; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): GAS: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: GAS: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. GAS: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P7; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P7; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P7 / Q1; grille 1; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): GAS: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : GAS : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. GAS : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P7; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P7 / Q1 ; grille 1 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): GAS: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : GAS : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. GAS : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P7 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P7 / Q1; grelha 1; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): GAS: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): GAS: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: GAS: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. GAS: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P7; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P7 / Q1; parrilla 1; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): GAS: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P7 / Q1; parrilla 1; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): GAS: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: GAS: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. GAS: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P7; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P7; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P7 / Q1; Startplatz 1; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P7 / Q1; Startplatz 1; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): GAS: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: GAS: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. GAS: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P7; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P7; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P7 / Q1; griglia 1; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -416,34 +416,34 @@
           "affidabilita": "P8; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P8 / Q10; grid 9; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): LIN: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P8 / Q10; grid 9; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): LIN: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: LIN: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. LIN: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P8; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P8; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P8 / Q10; grille 9; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): LIN: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : LIN : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. LIN : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P8; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P8 / Q10 ; grille 9 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): LIN: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : LIN : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. LIN : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P8 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P8 / Q10; grelha 9; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): LIN: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): LIN: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: LIN: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. LIN: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P8; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P8 / Q10; parrilla 9; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): LIN: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P8 / Q10; parrilla 9; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): LIN: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: LIN: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. LIN: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P8; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P8; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P8 / Q10; Startplatz 9; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P8 / Q10; Startplatz 9; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): LIN: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: LIN: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. LIN: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P8; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P8; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P8 / Q10; griglia 9; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -472,34 +472,34 @@
           "affidabilita": "P9; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P9 / Q8; grid 7; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): COL: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P9 / Q8; grid 7; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): COL: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: COL: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. COL: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P9; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P9; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P9 / Q8; grille 7; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): COL: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : COL : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. COL : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P9; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P9 / Q8 ; grille 7 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): COL: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : COL : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. COL : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P9 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P9 / Q8; grelha 7; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): COL: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): COL: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: COL: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. COL: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P9; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P9 / Q8; parrilla 7; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): COL: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P9 / Q8; parrilla 7; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): COL: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: COL: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. COL: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P9; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P9; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P9 / Q8; Startplatz 7; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P9 / Q8; Startplatz 7; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): COL: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: COL: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. COL: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P9; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P9; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P9 / Q8; griglia 7; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -528,34 +528,34 @@
           "affidabilita": "P10; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P10 / Q17; grid 15; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): TSU: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P10 / Q17; grid 15; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): TSU: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: TSU: HARD, laps 1–3, 3 stint laps, initial tyre age 0. TSU: MEDIUM, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P10; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P10; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P10 / Q17; grille 15; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): TSU: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : TSU : HARD, tours 1–3, 3 tours de relais, âge initial 0. TSU : MEDIUM, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P10; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P10 / Q17 ; grille 15 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): TSU: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : TSU : HARD, tours 1–3, 3 tours de relais, âge initial 0. TSU : MEDIUM, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P10 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P10 / Q17; grelha 15; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): TSU: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): TSU: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: TSU: HARD, voltas 1–3, 3 voltas de stint, idade inicial 0. TSU: MEDIUM, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P10; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P10 / Q17; parrilla 15; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): TSU: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P10 / Q17; parrilla 15; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): TSU: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: TSU: HARD, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. TSU: MEDIUM, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P10; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P10; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P10 / Q17; Startplatz 15; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P10 / Q17; Startplatz 15; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): TSU: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: TSU: HARD, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. TSU: MEDIUM, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P10; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P10; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P10 / Q17; griglia 15; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -584,34 +584,34 @@
           "affidabilita": "P11; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P11 / Q11; grid 10; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): BOR: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P11 / Q11; grid 10; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): BOR: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: BOR: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. BOR: MEDIUM, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P11; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P11; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P11 / Q11; grille 10; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): BOR: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : BOR : SOFT, tours 1–3, 3 tours de relais, âge initial 0. BOR : MEDIUM, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P11; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P11 / Q11 ; grille 10 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): BOR: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : BOR : SOFT, tours 1–3, 3 tours de relais, âge initial 0. BOR : MEDIUM, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P11 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P11 / Q11; grelha 10; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): BOR: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): BOR: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: BOR: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. BOR: MEDIUM, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P11; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P11 / Q11; parrilla 10; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): BOR: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P11 / Q11; parrilla 10; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): BOR: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: BOR: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. BOR: MEDIUM, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P11; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P11; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P11 / Q11; Startplatz 10; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P11 / Q11; Startplatz 10; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): BOR: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: BOR: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. BOR: MEDIUM, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P11; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P11; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P11 / Q11; griglia 10; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -640,34 +640,34 @@
           "affidabilita": "P12; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P12 / Q13; grid 12; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): HUL: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P12 / Q13; grid 12; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): HUL: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: HUL: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. HUL: HARD, laps 4–27, 24 stint laps, initial tyre age 0. HUL: MEDIUM, laps 28–53, 26 stint laps, initial tyre age 3. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P12; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P12; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P12 / Q13; grille 12; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): HUL: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : HUL : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. HUL : HARD, tours 4–27, 24 tours de relais, âge initial 0. HUL : MEDIUM, tours 28–53, 26 tours de relais, âge initial 3. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P12; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P12 / Q13 ; grille 12 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): HUL: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : HUL : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. HUL : HARD, tours 4–27, 24 tours de relais, âge initial 0. HUL : MEDIUM, tours 28–53, 26 tours de relais, âge initial 3. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P12 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P12 / Q13; grelha 12; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): HUL: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): HUL: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: HUL: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. HUL: HARD, voltas 4–27, 24 voltas de stint, idade inicial 0. HUL: MEDIUM, voltas 28–53, 26 voltas de stint, idade inicial 3. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P12; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P12 / Q13; parrilla 12; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): HUL: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P12 / Q13; parrilla 12; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): HUL: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: HUL: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. HUL: HARD, vueltas 4–27, 24 vueltas de tanda, edad inicial 0. HUL: MEDIUM, vueltas 28–53, 26 vueltas de tanda, edad inicial 3. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P12; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P12; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P12 / Q13; Startplatz 12; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P12 / Q13; Startplatz 12; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): HUL: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: HUL: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. HUL: HARD, Runden 4–27, 24 Stint-Runden, anfängliches Reifenalter 0. HUL: MEDIUM, Runden 28–53, 26 Stint-Runden, anfängliches Reifenalter 3. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P12; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P12; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P12 / Q13; griglia 12; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -696,34 +696,34 @@
           "affidabilita": "P13; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P13 / Q15; grid 13; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): SAI: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P13 / Q15; grid 13; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): SAI: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: SAI: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. SAI: HARD, laps 4–27, 24 stint laps, initial tyre age 0. SAI: MEDIUM, laps 28–53, 26 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P13; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P13; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P13 / Q15; grille 13; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): SAI: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : SAI : SOFT, tours 1–3, 3 tours de relais, âge initial 0. SAI : HARD, tours 4–27, 24 tours de relais, âge initial 0. SAI : MEDIUM, tours 28–53, 26 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P13; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P13 / Q15 ; grille 13 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): SAI: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : SAI : SOFT, tours 1–3, 3 tours de relais, âge initial 0. SAI : HARD, tours 4–27, 24 tours de relais, âge initial 0. SAI : MEDIUM, tours 28–53, 26 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P13 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P13 / Q15; grelha 13; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): SAI: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): SAI: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: SAI: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. SAI: HARD, voltas 4–27, 24 voltas de stint, idade inicial 0. SAI: MEDIUM, voltas 28–53, 26 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P13; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P13 / Q15; parrilla 13; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): SAI: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P13 / Q15; parrilla 13; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): SAI: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: SAI: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. SAI: HARD, vueltas 4–27, 24 vueltas de tanda, edad inicial 0. SAI: MEDIUM, vueltas 28–53, 26 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P13; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P13; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P13 / Q15; Startplatz 13; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P13 / Q15; Startplatz 13; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): SAI: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: SAI: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. SAI: HARD, Runden 4–27, 24 Stint-Runden, anfängliches Reifenalter 0. SAI: MEDIUM, Runden 28–53, 26 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P13; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P13; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P13 / Q15; griglia 13; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -752,34 +752,34 @@
           "affidabilita": "P14; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P14 / Q14; grid PL; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): LAW: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P14 / Q14; grid PL; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): LAW: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: LAW: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. LAW: HARD, laps 4–12, 9 stint laps, initial tyre age 0. LAW: MEDIUM, laps 13–53, 41 stint laps, initial tyre age 3. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P14; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P14; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P14 / Q14; grille PL; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): LAW: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : LAW : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. LAW : HARD, tours 4–12, 9 tours de relais, âge initial 0. LAW : MEDIUM, tours 13–53, 41 tours de relais, âge initial 3. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P14; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P14 / Q14 ; grille PL ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): LAW: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : LAW : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. LAW : HARD, tours 4–12, 9 tours de relais, âge initial 0. LAW : MEDIUM, tours 13–53, 41 tours de relais, âge initial 3. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P14 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P14 / Q14; grelha PL; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): LAW: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): LAW: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: LAW: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. LAW: HARD, voltas 4–12, 9 voltas de stint, idade inicial 0. LAW: MEDIUM, voltas 13–53, 41 voltas de stint, idade inicial 3. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P14; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P14 / Q14; parrilla PL; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): LAW: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P14 / Q14; parrilla PL; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): LAW: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: LAW: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. LAW: HARD, vueltas 4–12, 9 vueltas de tanda, edad inicial 0. LAW: MEDIUM, vueltas 13–53, 41 vueltas de tanda, edad inicial 3. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P14; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P14; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P14 / Q14; Startplatz PL; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P14 / Q14; Startplatz PL; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): LAW: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: LAW: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. LAW: HARD, Runden 4–12, 9 Stint-Runden, anfängliches Reifenalter 0. LAW: MEDIUM, Runden 13–53, 41 Stint-Runden, anfängliches Reifenalter 3. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P14; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P14; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P14 / Q14; griglia PL; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -808,34 +808,34 @@
           "affidabilita": "P15; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P15 / Q12; grid 11; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): BEA: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P15 / Q12; grid 11; 53 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): BEA: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: BEA: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. BEA: HARD, laps 4–53, 50 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P15; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P15; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P15 / Q12; grille 11; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): BEA: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : BEA : SOFT, tours 1–3, 3 tours de relais, âge initial 0. BEA : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P15; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P15 / Q12 ; grille 11 ; 53 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): BEA: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : BEA : SOFT, tours 1–3, 3 tours de relais, âge initial 0. BEA : HARD, tours 4–53, 50 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P15 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P15 / Q12; grelha 11; 53 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): BEA: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): BEA: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: BEA: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. BEA: HARD, voltas 4–53, 50 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P15; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P15 / Q12; parrilla 11; 53 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): BEA: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P15 / Q12; parrilla 11; 53 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): BEA: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: BEA: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. BEA: HARD, vueltas 4–53, 50 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P15; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P15; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P15 / Q12; Startplatz 11; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P15 / Q12; Startplatz 11; 53 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): BEA: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: BEA: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. BEA: HARD, Runden 4–53, 50 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P15; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P15; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P15 / Q12; griglia 11; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -864,34 +864,34 @@
           "affidabilita": "P16; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P16 / Q16; grid 14; 52 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): OCO: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P16 / Q16; grid 14; 52 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): OCO: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: OCO: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. OCO: HARD, laps 4–27, 24 stint laps, initial tyre age 0. OCO: MEDIUM, laps 28–52, 25 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P16; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P16; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P16 / Q16; grille 14; 52 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): OCO: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : OCO : SOFT, tours 1–3, 3 tours de relais, âge initial 0. OCO : HARD, tours 4–27, 24 tours de relais, âge initial 0. OCO : MEDIUM, tours 28–52, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P16; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P16 / Q16 ; grille 14 ; 52 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): OCO: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : OCO : SOFT, tours 1–3, 3 tours de relais, âge initial 0. OCO : HARD, tours 4–27, 24 tours de relais, âge initial 0. OCO : MEDIUM, tours 28–52, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P16 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P16 / Q16; grelha 14; 52 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): OCO: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): OCO: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: OCO: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. OCO: HARD, voltas 4–27, 24 voltas de stint, idade inicial 0. OCO: MEDIUM, voltas 28–52, 25 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P16; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P16 / Q16; parrilla 14; 52 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): OCO: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P16 / Q16; parrilla 14; 52 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): OCO: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: OCO: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. OCO: HARD, vueltas 4–27, 24 vueltas de tanda, edad inicial 0. OCO: MEDIUM, vueltas 28–52, 25 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P16; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P16; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P16 / Q16; Startplatz 14; 52 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P16 / Q16; Startplatz 14; 52 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): OCO: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: OCO: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. OCO: HARD, Runden 4–27, 24 Stint-Runden, anfängliches Reifenalter 0. OCO: MEDIUM, Runden 28–52, 25 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P16; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P16; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P16 / Q16; griglia 14; 52 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -920,34 +920,34 @@
           "affidabilita": "P17; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P17 / Q18; grid 20; 52 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): ALB: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P17 / Q18; grid 20; 52 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): ALB: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: ALB: MEDIUM, laps 1–3, 3 stint laps, initial tyre age 0. ALB: HARD, laps 4–46, 43 stint laps, initial tyre age 0. ALB: SOFT, laps 47–52, 6 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P17; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P17; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P17 / Q18; grille 20; 52 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): ALB: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : ALB : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. ALB : HARD, tours 4–46, 43 tours de relais, âge initial 0. ALB : SOFT, tours 47–52, 6 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P17; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P17 / Q18 ; grille 20 ; 52 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): ALB: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : ALB : MEDIUM, tours 1–3, 3 tours de relais, âge initial 0. ALB : HARD, tours 4–46, 43 tours de relais, âge initial 0. ALB : SOFT, tours 47–52, 6 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P17 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P17 / Q18; grelha 20; 52 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): ALB: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): ALB: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: ALB: MEDIUM, voltas 1–3, 3 voltas de stint, idade inicial 0. ALB: HARD, voltas 4–46, 43 voltas de stint, idade inicial 0. ALB: SOFT, voltas 47–52, 6 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P17; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P17 / Q18; parrilla 20; 52 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): ALB: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P17 / Q18; parrilla 20; 52 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): ALB: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: ALB: MEDIUM, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. ALB: HARD, vueltas 4–46, 43 vueltas de tanda, edad inicial 0. ALB: SOFT, vueltas 47–52, 6 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P17; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P17; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P17 / Q18; Startplatz 20; 52 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P17 / Q18; Startplatz 20; 52 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): ALB: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: ALB: MEDIUM, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. ALB: HARD, Runden 4–46, 43 Stint-Runden, anfängliches Reifenalter 0. ALB: SOFT, Runden 47–52, 6 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P17; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P17; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P17 / Q18; griglia 20; 52 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -976,34 +976,34 @@
           "affidabilita": "P18; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P18 / Q20; grid 17; 52 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): PER: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P18 / Q20; grid 17; 52 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): PER: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: PER: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. PER: SOFT, laps 4–27, 24 stint laps, initial tyre age 0. PER: MEDIUM, laps 28–52, 25 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P18; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P18; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P18 / Q20; grille 17; 52 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): PER: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : PER : SOFT, tours 1–3, 3 tours de relais, âge initial 0. PER : SOFT, tours 4–27, 24 tours de relais, âge initial 0. PER : MEDIUM, tours 28–52, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P18; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P18 / Q20 ; grille 17 ; 52 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): PER: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : PER : SOFT, tours 1–3, 3 tours de relais, âge initial 0. PER : SOFT, tours 4–27, 24 tours de relais, âge initial 0. PER : MEDIUM, tours 28–52, 25 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P18 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P18 / Q20; grelha 17; 52 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): PER: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): PER: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: PER: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. PER: SOFT, voltas 4–27, 24 voltas de stint, idade inicial 0. PER: MEDIUM, voltas 28–52, 25 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P18; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P18 / Q20; parrilla 17; 52 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): PER: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P18 / Q20; parrilla 17; 52 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): PER: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: PER: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. PER: SOFT, vueltas 4–27, 24 vueltas de tanda, edad inicial 0. PER: MEDIUM, vueltas 28–52, 25 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P18; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P18; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P18 / Q20; Startplatz 17; 52 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P18 / Q20; Startplatz 17; 52 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): PER: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: PER: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. PER: SOFT, Runden 4–27, 24 Stint-Runden, anfängliches Reifenalter 0. PER: MEDIUM, Runden 28–52, 25 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P18; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P18; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P18 / Q20; griglia 17; 52 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -1032,34 +1032,34 @@
           "affidabilita": "P19; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "P19 / Q19; grid 16; 51 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): BOT: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "P19 / Q19; grid 16; 51 laps. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): BOT: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: BOT: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. BOT: MEDIUM, laps 4–27, 24 stint laps, initial tyre age 0. BOT: SOFT, laps 28–51, 24 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "P19; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "P19; F1DB reason: —. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "P19 / Q19; grille 16; 51 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): BOT: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : BOT : SOFT, tours 1–3, 3 tours de relais, âge initial 0. BOT : MEDIUM, tours 4–27, 24 tours de relais, âge initial 0. BOT : SOFT, tours 28–51, 24 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "P19; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "P19 / Q19 ; grille 16 ; 51 tours. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): BOT: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : BOT : SOFT, tours 1–3, 3 tours de relais, âge initial 0. BOT : MEDIUM, tours 4–27, 24 tours de relais, âge initial 0. BOT : SOFT, tours 28–51, 24 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "P19 ; cause F1DB: —. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "P19 / Q19; grelha 16; 51 voltas. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): BOT: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): BOT: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: BOT: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. BOT: MEDIUM, voltas 4–27, 24 voltas de stint, idade inicial 0. BOT: SOFT, voltas 28–51, 24 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "P19; causa F1DB: —. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "P19 / Q19; parrilla 16; 51 vueltas. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): BOT: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "P19 / Q19; parrilla 16; 51 vueltas. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): BOT: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: BOT: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. BOT: MEDIUM, vueltas 4–27, 24 vueltas de tanda, edad inicial 0. BOT: SOFT, vueltas 28–51, 24 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "P19; causa F1DB: —. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "P19; causa F1DB: —. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "P19 / Q19; Startplatz 16; 51 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "P19 / Q19; Startplatz 16; 51 Runden. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): BOT: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: BOT: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. BOT: MEDIUM, Runden 4–27, 24 Stint-Runden, anfängliches Reifenalter 0. BOT: SOFT, Runden 28–51, 24 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "P19; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "P19; F1DB-Ursache: —. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "P19 / Q19; griglia 16; 51 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -1088,34 +1088,34 @@
           "affidabilita": "DNF; causa F1DB: Hydraulics. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "DNF / Q22; grid 18; 26 laps; F1DB reason: Hydraulics. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): STR: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "DNF / Q22; grid 18; 26 laps; F1DB reason: Hydraulics. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): STR: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: STR: SOFT, laps 1–3, 3 stint laps, initial tyre age 0. STR: HARD, laps 4–26, 23 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "DNF; F1DB reason: Hydraulics. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "DNF; F1DB reason: Hydraulics. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "DNF / Q22; grille 18; 26 tours; cause F1DB: Hydraulics. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): STR: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : STR : SOFT, tours 1–3, 3 tours de relais, âge initial 0. STR : HARD, tours 4–26, 23 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "DNF; cause F1DB: Hydraulics. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "DNF / Q22 ; grille 18 ; 26 tours ; cause F1DB: Hydraulics. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): STR: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : STR : SOFT, tours 1–3, 3 tours de relais, âge initial 0. STR : HARD, tours 4–26, 23 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "DNF ; cause F1DB: Hydraulics. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "DNF / Q22; grelha 18; 26 voltas; causa F1DB: Hydraulics. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): STR: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): STR: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: STR: SOFT, voltas 1–3, 3 voltas de stint, idade inicial 0. STR: HARD, voltas 4–26, 23 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "DNF; causa F1DB: Hydraulics. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "DNF / Q22; parrilla 18; 26 vueltas; causa F1DB: Hydraulics. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): STR: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "DNF / Q22; parrilla 18; 26 vueltas; causa F1DB: Hydraulics. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): STR: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: STR: SOFT, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. STR: HARD, vueltas 4–26, 23 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "DNF; causa F1DB: Hydraulics. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "DNF; causa F1DB: Hydraulics. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "DNF / Q22; Startplatz 18; 26 Runden; F1DB-Ursache: Hydraulics. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "DNF / Q22; Startplatz 18; 26 Runden; F1DB-Ursache: Hydraulics. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): STR: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: STR: SOFT, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. STR: HARD, Runden 4–26, 23 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "DNF; F1DB-Ursache: Hydraulics. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "DNF; F1DB-Ursache: Hydraulics. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "DNF / Q22; griglia 18; 26 giri; causa F1DB: Hydraulics. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -1144,34 +1144,34 @@
           "affidabilita": "DNF; causa F1DB: Mechanical. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "DNF / Q21; grid PL; 23 laps; F1DB reason: Mechanical. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): ALO: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
+          "notaRisultato": "DNF / Q21; grid PL; 23 laps; F1DB reason: Mechanical. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): ALO: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
           "gomme": "monza (2026, 13): Observed sequence: ALO: HARD, laps 1–3, 3 stint laps, initial tyre age 0. ALO: SOFT, laps 4–23, 20 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "DNF; F1DB reason: Mechanical. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "affidabilita": "DNF; F1DB reason: Mechanical. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "DNF / Q21; grille PL; 23 tours; cause F1DB: Mechanical. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): ALO: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : ALO : HARD, tours 1–3, 3 tours de relais, âge initial 0. ALO : SOFT, tours 4–23, 20 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "DNF; cause F1DB: Mechanical. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "DNF / Q21 ; grille PL ; 23 tours ; cause F1DB: Mechanical. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): ALO: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : ALO : HARD, tours 1–3, 3 tours de relais, âge initial 0. ALO : SOFT, tours 4–23, 20 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "DNF ; cause F1DB: Mechanical. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
           "notaRisultato": "DNF / Q21; grelha PL; 23 voltas; causa F1DB: Mechanical. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): ALO: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "passoGara": "monza (2026, 13): ALO: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
           "gomme": "monza (2026, 13): Sequência observada: ALO: HARD, voltas 1–3, 3 voltas de stint, idade inicial 0. ALO: SOFT, voltas 4–23, 20 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "DNF; causa F1DB: Mechanical. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "DNF / Q21; parrilla PL; 23 vueltas; causa F1DB: Mechanical. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): ALO: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "notaRisultato": "DNF / Q21; parrilla PL; 23 vueltas; causa F1DB: Mechanical. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): ALO: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
           "gomme": "monza (2026, 13): Secuencia observada: ALO: HARD, vueltas 1–3, 3 vueltas de tanda, edad inicial 0. ALO: SOFT, vueltas 4–23, 20 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "DNF; causa F1DB: Mechanical. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "affidabilita": "DNF; causa F1DB: Mechanical. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "DNF / Q21; Startplatz PL; 23 Runden; F1DB-Ursache: Mechanical. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "DNF / Q21; Startplatz PL; 23 Runden; F1DB-Ursache: Mechanical. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): ALO: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
           "gomme": "monza (2026, 13): Beobachtete Abfolge: ALO: HARD, Runden 1–3, 3 Stint-Runden, anfängliches Reifenalter 0. ALO: SOFT, Runden 4–23, 20 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "DNF; F1DB-Ursache: Mechanical. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "affidabilita": "DNF; F1DB-Ursache: Mechanical. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
       "notaRisultato": "DNF / Q21; griglia PL; 23 giri; causa F1DB: Mechanical. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
@@ -1194,45 +1194,45 @@
       "giri": 1,
       "traduzioni": {
         "it": {
-          "notaRisultato": "DNF / Q4; griglia 3; 1 giri; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
+          "notaRisultato": "DNF / Q4; griglia 3; 1 giro; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
           "passoGara": "monza (2026, 13): LEC: Sessione acquisita: 0 giri confrontabili; campione sotto la soglia per un indice di passo. ",
-          "gomme": "monza (2026, 13): Sequenza osservata: LEC: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+          "gomme": "monza (2026, 13): Sequenza osservata: LEC: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
           "affidabilita": "DNF; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
         },
         "en": {
-          "notaRisultato": "DNF / Q4; grid 3; 1 laps; F1DB reason: Accident. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents.",
-          "passoGara": "monza (2026, 13): LEC: Session acquired: 0 comparable laps; sample below the threshold for a pace index. ",
-          "gomme": "monza (2026, 13): Observed sequence: LEC: SOFT, laps 1–1, 1 stint laps, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
-          "affidabilita": "DNF; F1DB reason: Accident. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; no recorded cause does not rule out other incidents."
+          "notaRisultato": "DNF / Q4; grid 3; 1 lap; F1DB reason: Accident. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents.",
+          "passoGara": "monza (2026, 13): LEC: Session recorded: 0 comparable laps; sample below the threshold for a pace index. ",
+          "gomme": "monza (2026, 13): Observed sequence: LEC: SOFT, laps 1–1, 1 stint lap, initial tyre age 0. Too few filtered stints for a robust slope; length and compound are observed data, not a management rating.",
+          "affidabilita": "DNF; F1DB reason: Accident. Classification and qualifying differ from the starting grid. Retirements and disqualifications do not prove poor pace or degradation; the absence of a recorded cause does not rule out other incidents."
         },
         "fr": {
-          "notaRisultato": "DNF / Q4; grille 3; 1 tours; cause F1DB: Accident. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents.",
-          "passoGara": "monza (2026, 13): LEC: Session acquise : 0 tours comparables; échantillon sous le seuil pour un indice de rythme. ",
-          "gomme": "monza (2026, 13): Séquence observée : LEC : SOFT, tours 1–1, 1 tours de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste; longueur et gomme observées, pas une note de gestion.",
-          "affidabilita": "DNF; cause F1DB: Accident. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation; aucune cause enregistrée n'exclut d'autres incidents."
+          "notaRisultato": "DNF / Q4 ; grille 3 ; 1 tour ; cause F1DB: Accident. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents.",
+          "passoGara": "monza (2026, 13): LEC: Séance enregistrée : 0 tour comparable ; échantillon sous le seuil pour un indice de rythme. ",
+          "gomme": "monza (2026, 13): Séquence observée : LEC : SOFT, tours 1–1, 1 tour de relais, âge initial 0. Trop peu de relais filtrés pour une pente robuste ; longueur et gomme observées, pas une note de gestion.",
+          "affidabilita": "DNF ; cause F1DB: Accident. Classement et qualifications diffèrent de la grille de départ. Abandons et disqualifications ne prouvent pas un mauvais rythme ou une dégradation ; l'absence de cause enregistrée n'exclut pas d'autres incidents."
         },
         "pt": {
-          "notaRisultato": "DNF / Q4; grelha 3; 1 voltas; causa F1DB: Accident. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
-          "passoGara": "monza (2026, 13): LEC: Sessão adquirida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
-          "gomme": "monza (2026, 13): Sequência observada: LEC: SOFT, voltas 1–1, 1 voltas de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
+          "notaRisultato": "DNF / Q4; grelha 3; 1 volta; causa F1DB: Accident. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes.",
+          "passoGara": "monza (2026, 13): LEC: Sessão recolhida: 0 voltas comparáveis; amostra abaixo do limiar para um índice de ritmo. ",
+          "gomme": "monza (2026, 13): Sequência observada: LEC: SOFT, voltas 1–1, 1 volta de stint, idade inicial 0. Poucos stints filtrados para uma inclinação robusta; duração e composto observados, não uma nota de gestão.",
           "affidabilita": "DNF; causa F1DB: Accident. Classificação e qualificação diferem da grelha de partida. Abandonos e desclassificações não demonstram mau ritmo ou degradação; a falta de uma causa registada não exclui outros incidentes."
         },
         "es": {
-          "notaRisultato": "DNF / Q4; parrilla 3; 1 vueltas; causa F1DB: Accident. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
-          "passoGara": "monza (2026, 13): LEC: Sesión adquirida: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
-          "gomme": "monza (2026, 13): Secuencia observada: LEC: SOFT, vueltas 1–1, 1 vueltas de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
-          "affidabilita": "DNF; causa F1DB: Accident. Clasificación y calificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
+          "notaRisultato": "DNF / Q4; parrilla 3; 1 vuelta; causa F1DB: Accident. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes.",
+          "passoGara": "monza (2026, 13): LEC: Sesión registrada: 0 vueltas comparables; muestra inferior al umbral para un índice de ritmo. ",
+          "gomme": "monza (2026, 13): Secuencia observada: LEC: SOFT, vueltas 1–1, 1 vuelta de tanda, edad inicial 0. Pocas tandas filtradas para una pendiente robusta; duración y compuesto observados, no una nota de gestión.",
+          "affidabilita": "DNF; causa F1DB: Accident. El resultado de carrera y la clasificación difieren de la parrilla de salida. Abandonos y descalificaciones no demuestran mal ritmo o degradación; la ausencia de una causa registrada no excluye otros incidentes."
         },
         "de": {
-          "notaRisultato": "DNF / Q4; Startplatz 3; 1 Runden; F1DB-Ursache: Accident. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus.",
+          "notaRisultato": "DNF / Q4; Startplatz 3; 1 Runde; F1DB-Ursache: Accident. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus.",
           "passoGara": "monza (2026, 13): LEC: Session erfasst: 0 vergleichbare Runden; Stichprobe unter der Schwelle für einen Tempoindex. ",
-          "gomme": "monza (2026, 13): Beobachtete Abfolge: LEC: SOFT, Runden 1–1, 1 Stint-Runden, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
-          "affidabilita": "DNF; F1DB-Ursache: Accident. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; keine erfasste Ursache schließt andere Zwischenfälle nicht aus."
+          "gomme": "monza (2026, 13): Beobachtete Abfolge: LEC: SOFT, Runden 1–1, 1 Stint-Runde, anfängliches Reifenalter 0. Zu wenige gefilterte Stints für eine robuste Steigung; Länge und Mischung beobachtet, keine Managementnote.",
+          "affidabilita": "DNF; F1DB-Ursache: Accident. Klassifikation und Qualifying unterscheiden sich von der Startaufstellung. Ausfälle und Disqualifikationen beweisen kein schlechtes Tempo oder hohen Abbau; fehlt eine erfasste Ursache, schließt das andere Zwischenfälle nicht aus."
         }
       },
-      "notaRisultato": "DNF / Q4; griglia 3; 1 giri; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
+      "notaRisultato": "DNF / Q4; griglia 3; 1 giro; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
       "passoGara": "monza (2026, 13): LEC: Sessione acquisita: 0 giri confrontabili; campione sotto la soglia per un indice di passo. ",
-      "gestioneGomme": "monza (2026, 13): Sequenza osservata: LEC: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+      "gestioneGomme": "monza (2026, 13): Sequenza osservata: LEC: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
       "affidabilita": "DNF; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
     }
   ],
@@ -1246,9 +1246,9 @@
     },
     {
       "scuderiaSlug": "ferrari",
-      "notaRisultato": "HAM: P6 / Q5; griglia 4; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi. LEC: DNF / Q4; griglia 3; 1 giri; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
+      "notaRisultato": "HAM: P6 / Q5; griglia 4; 53 giri. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi. LEC: DNF / Q4; griglia 3; 1 giro; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi.",
       "passoGara": "monza (2026, 13): HAM: Sessione acquisita: 0 giri confrontabili; campione sotto la soglia per un indice di passo.  monza (2026, 13): LEC: Sessione acquisita: 0 giri confrontabili; campione sotto la soglia per un indice di passo. ",
-      "gestioneGomme": "monza (2026, 13): Sequenza osservata: HAM: SOFT, giri 1–3, 3 giri di stint, età iniziale 0. HAM: MEDIUM, giri 4–53, 50 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. monza (2026, 13): Sequenza osservata: LEC: SOFT, giri 1–1, 1 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
+      "gestioneGomme": "monza (2026, 13): Sequenza osservata: HAM: SOFT, giri 1–3, 3 giri di stint, età iniziale 0. HAM: MEDIUM, giri 4–53, 50 giri di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione. monza (2026, 13): Sequenza osservata: LEC: SOFT, giri 1–1, 1 giro di stint, età iniziale 0. Stint filtrati insufficienti per una pendenza robusta; lunghezza e mescola sono dati osservati, non un voto di gestione.",
       "affidabilita": "HAM: P6; causa F1DB: —. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi. LEC: DNF; causa F1DB: Accident. Classificazione e qualifica sono distinte dalla griglia. Ritiri e squalifiche non dimostrano scarso passo o degrado; l'assenza di una causa non esclude altri episodi."
     },
     {

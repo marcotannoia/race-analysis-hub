@@ -2,7 +2,7 @@
   "metadati": {
     "stagione": 2026,
     "versione": "profilo-tecnico-v2",
-    "metodo": "Stime editoriali 0-100 delle singole capacita, non misure telemetriche o probabilita. Revisione prudente per dimensione: sviluppi installati e riscontri in pista; nessun bonus automatico per annunci, punti, incidenti o penalita. Valori invariati quando manca evidenza specifica. Accuratezza predittiva non ancora validata fuori campione.",
+    "metodo": "Stime editoriali da 0 a 100 delle singole capacità, riviste in base agli sviluppi installati e ai riscontri in pista. Non sono misure telemetriche né probabilità; nessun bonus automatico per annunci, punti, incidenti o penalità. I valori restano invariati quando manca un'evidenza specifica; l'accuratezza predittiva non è ancora stata validata fuori campione.",
     "aggiornatoIl": "2026-09-28T00:00:00Z",
     "riferimento": "Riesame degli sviluppi documentati fino a Baku per tutte le 11 scuderie. Componenti e aree mirate sono descritti nelle analisi del GP del Bahrain a Sepang; capacità numeriche invariate perché le fonti non isolano guadagni per dimensione. Risultati recenti e circuiti simili sono già fattori separati della previsione."
   },

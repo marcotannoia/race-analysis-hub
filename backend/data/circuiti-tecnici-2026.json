@@ -2,7 +2,7 @@
   "metadati": {
     "stagione": 2026,
     "versione": "circuiti-tecnici-v2",
-    "metodo": "I dati geometrici provengono dalle pagine ufficiali Formula 1. Gli indici di richiesta da 0 a 100 sono una lettura editoriale tecnica della pista: servono a calcolare sia l'aderenza macchina-circuito sia la similarita tra circuiti sulle dieci dimensioni. La distanza assoluta per dimensione e pesata sulle richieste del GP corrente; le zone Straight Mode vengono aggiunte solo dopo l'acquisizione della mappa ufficiale FIA dell'evento."
+    "metodo": "I dati geometrici provengono dalle pagine ufficiali Formula 1. Gli indici di richiesta da 0 a 100 sono una valutazione tecnica editoriale della pista: servono a calcolare la compatibilità tra vettura e circuito e, nelle revisioni dopo la gara, la somiglianza tra circuiti. Le zone Straight Mode vengono aggiunte solo dopo l'acquisizione della mappa ufficiale FIA dell'evento."
   },
   "dimensioni": [
     "efficienzaAerodinamica",
